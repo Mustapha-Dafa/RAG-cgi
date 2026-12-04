@@ -1,0 +1,2547 @@
+[
+ {
+  "qid": "D01",
+  "index": 0,
+  "segment": "I.-[^111] Ne sont pas considérés comme produits imposables, les produits de cession résultant des opérations suivantes :\n1°- les opérations de pension prévues par la loi n° 24-01 promulguée par le dahir n° 1-04-04 du 1er rabii I 1425 (21 avril 2004) ;\n2°- les opérations de prêt de titres réalisées conformément à la législation et à la réglementation en vigueur, portant sur les titres suivants :\n- les valeurs mobilières inscrites à la cote de la Bourse des valeurs ;\n- les titres de créances négociables prévus par la loi n° 35-94 relative à certains titres de créances négociables ;\n- les titres émis par le Trésor ;\n- les certificats de sukuk émis par les fonds de placements collectifs en titrisation conformément aux dispositions de la loi n°33-06 relative à la titrisation des actifs lorsque l'Etat est l'initiateur.\n3°- les opérations de cession d'actifs réalisées entre l'établissement initiateur et les fonds de placements collectifs en titrisation dans le cadre d'une opération de titrisation régie par la loi n° 33-06 précitée ;\n4°- les opérations de cession et de rétrocession d'immeubles figurant à l'actif, réalisées entre les entreprises dans le cadre d'un contrat de vente à réméré, sous réserve du respect des conditions suivantes :\n- le contrat de vente à réméré doit être établi sous forme d'un acte authentique, conformément à la législation en vigueur ;\n- le rachat doit être effectué dans le terme stipulé au contrat qui ne peut excéder trois ans, à compter de la date de la conclusion du contrat ;\n- la réinscription des immeubles à l'actif de l'entreprise, après le retrait de réméré, doit être effectuée à leur valeur d'origine.\nToutefois, lorsque l'une des parties aux contrats relatifs aux opérations prévues au 1°, 2°, 3° et 4° ci-dessus est défaillante, le produit de la cession des valeurs, des titres, des effets ou des immeubles est compris dans le résultat imposable du cédant au titre de l'exercice au cours duquel la défaillance est intervenue.\nOn entend par produit de la cession des valeurs, des titres, des effets ou immeubles, la différence entre leur valeur réelle au jour de la défaillance et leur valeur comptable dans les écritures du cédant.\nPour la détermination dudit résultat, il y a lieu de retenir les valeurs, titres, effets ou éléments d'actif acquis ou souscrits à la date la plus récente antérieure à la date de la défaillance.\nII.-[^112] Ne sont pas également considérés comme produits imposables, les produits des cessions des participations des établissements et entreprises publics et de leurs filiales, réalisés dans le cadre des opérations de transfert prévues par l'article premier de la loi n° 39-89 autorisant le transfert d'entreprises publiques au secteur privé, promulguée par le dahir n° 1-90-01 du 15 ramadan 1410 (11 avril 1990).",
+  "quotes": [
+   "I.-[^111] Ne sont pas considérés comme produits imposables, les produits de cession résultant des opérations suivantes :\n1°- les opérations de pension prévues par la loi n° 24-01 promulguée par le dahir n° 1-04-04 du 1er rabii I 1425 (21 avril 2004) ;\n2°- les opérations de prêt de titres réalisées conformément à la législation et à la réglementation en vigueur, portant sur les titres suivants :\n- les valeurs mobilières inscrites à la cote de la Bourse des valeurs ;\n- les titres de créances négociables prévus par la loi n° 35-94 relative à certains titres de créances négociables ;\n- les titres émis par le Trésor ;\n- les certificats de sukuk émis par les fonds de placements collectifs en titrisation conformément aux dispositions de la loi n°33-06 relative à la titrisation des actifs lorsque l'Etat est l'initiateur.\n3°- les opérations de cession d'actifs réalisées entre l'établissement initiateur et les fonds de placements collectifs en titrisation dans le cadre d'une opération de titrisation régie par la loi n° 33-06 précitée ;\n4°- les opérations de cession et de rétrocession d'immeubles figurant à l'actif, réalisées entre les entreprises dans le cadre d'un contrat de vente à réméré, sous réserve du respect des conditions suivantes :\n- le contrat de vente à réméré doit être établi sous forme d'un acte authentique, conformément à la législation en vigueur ;\n- le rachat doit être effectué dans le terme stipulé au contrat qui ne peut excéder trois ans, à compter de la date de la conclusion du contrat ;\n- la réinscription des immeubles à l'actif de l'entreprise, après le retrait de réméré, doit être effectuée à leur valeur d'origine.\nToutefois, lorsque l'une des parties aux contrats relatifs aux opérations prévues au 1°, 2°, 3° et 4° ci-dessus est défaillante, le produit de la cession des valeurs, des titres, des effets ou des immeubles est compris dans le résultat imposable du cédant au titre de l'exercice au cours duquel la défaillance est intervenue.\nOn entend par produit de la cession des valeurs, des titres, des effets ou immeubles, la différence entre leur valeur réelle au jour de la défaillance et leur valeur comptable dans les écritures du cédant.\nPour la détermination dudit résultat, il y a lieu de retenir les valeurs, titres, effets ou éléments d'actif acquis ou souscrits à la date la plus récente antérieure à la date de la défaillance.\nII.-[^112] Ne sont pas également considérés comme produits imposables, les produits des cessions des participations des établissements et entreprises publics et de leurs filiales, réalisés dans le cadre des opérations de transfert prévues par l'article premier de la loi n° 39-89 autorisant le transfert d'entreprises publiques au secteur privé, promulguée par le dahir n° 1-90-01 du 15 ramadan 1410 (11 avril 1990)."
+  ],
+  "articles": [
+   "9 bis"
+  ],
+  "judge": "supported",
+  "reason": "B reprend intégralement les opérations, conditions et conséquences décrites dans A.",
+  "figures": {
+   "checkable": 12,
+   "missing": 0,
+   "negated_skipped": [
+    "01",
+    "1",
+    "11",
+    "111",
+    "112",
+    "1410",
+    "15",
+    "1990",
+    "39",
+    "89",
+    "90"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "D03",
+  "index": 0,
+  "segment": "I.- Le contribuable dont le revenu professionnel est déterminé selon le régime de la contribution professionnelle unique prévu à l'article 40 ci-dessus, est tenu de souscrire une déclaration annuelle au titre du chiffre d'affaires réalisé correspondant à chaque activité ou profession exercée, avec le versement spontané de l'impôt prévu à l'article 173-I ci-dessous, par procédé électronique ou sur support papier, sur ou d'après un imprimé-modèle établi par l'administration fiscale, et ce avant le 1er avril de l'année suivant celle au cours de laquelle le chiffre d'affaires a été réalisé.\nCette déclaration doit être souscrite auprès de l'inspecteur des impôts du lieu du domicile fiscal ou du principal établissement du contribuable.\nLa déclaration doit comporter :\n1°- les nom, prénom et adresse du domicile fiscal du contribuable ou le lieu de situation de son principal établissement ;\n2°- la nature des activités ou professions qu'il exerce ;\n3°- le lieu d'exercice des activités ou professions ;\n4°- le numéro de la carte nationale d'identité ou de la carte de séjour ;\n5°- le numéro d'identification fiscale qui lui est attribué par l'administration ;\n6°- l'option pour le paiement annuel ou trimestriel ;\n7°- le numéro d'affiliation au régime d'assurance maladie obligatoire de base visé à l'article 41-II-b ci-dessus, le cas échéant ;\n8°[^493]- le montant du chiffre d'affaires annuel au titre des prestations de service réalisées pour le compte du même client qui dépasse quatre-vingt mille (80 000) dirhams.\nII.- Ces contribuables sont également tenus de déclarer par procédé électronique ou de remettre, contre récépissé en même temps que le versement spontané de l'impôt, une déclaration récapitulant les plus-values et indemnités visées à l'article 40-II ci-dessus dans un délai de quarante-cinq (45) jours à compter de la date de cession de tout ou partie de leur entreprise ou de leur clientèle ou de cessation de leur activité.\nLa déclaration doit être souscrite auprès du receveur de l'administration fiscale du lieu du domicile fiscal ou du principal établissement du contribuable sur ou d'après un imprimé-modèle établi par l'administration. Elle doit être accompagnée de toutes les pièces justificatives relatives au prix de cessions et d'acquisitions des biens cédés.",
+  "quotes": [
+   "I.- Le contribuable dont le revenu professionnel est déterminé selon le régime de la contribution professionnelle unique prévu à l'article 40 ci-dessus, est tenu de souscrire une déclaration annuelle au titre du chiffre d'affaires réalisé correspondant à chaque activité ou profession exercée, avec le versement spontané de l'impôt prévu à l'article 173-I ci-dessous, par procédé électronique ou sur support papier, sur ou d'après un imprimé-modèle établi par l'administration fiscale, et ce avant le 1er avril de l'année suivant celle au cours de laquelle le chiffre d'affaires a été réalisé.\nCette déclaration doit être souscrite auprès de l'inspecteur des impôts du lieu du domicile fiscal ou du principal établissement du contribuable.\nLa déclaration doit comporter :\n1°- les nom, prénom et adresse du domicile fiscal du contribuable ou le lieu de situation de son principal établissement ;\n2°- la nature des activités ou professions qu'il exerce ;\n3°- le lieu d'exercice des activités ou professions ;\n4°- le numéro de la carte nationale d'identité ou de la carte de séjour ;\n5°- le numéro d'identification fiscale qui lui est attribué par l'administration ;\n6°- l'option pour le paiement annuel ou trimestriel ;\n7°- le numéro d'affiliation au régime d'assurance maladie obligatoire de base visé à l'article 41-II-b ci-dessus, le cas échéant ;\n8°[^493]- le montant du chiffre d'affaires annuel au titre des prestations de service réalisées pour le compte du même client qui dépasse quatre-vingt mille (80 000) dirhams.\nII.- Ces contribuables sont également tenus de déclarer par procédé électronique ou de remettre, contre récépissé en même temps que le versement spontané de l'impôt, une déclaration récapitulant les plus-values et indemnités visées à l'article 40-II ci-dessus dans un délai de quarante-cinq (45) jours à compter de la date de cession de tout ou partie de leur entreprise ou de leur clientèle ou de cessation de leur activité.\nLa déclaration doit être souscrite auprès du receveur de l'administration fiscale du lieu du domicile fiscal ou du principal établissement du contribuable sur ou d'après un imprimé-modèle établi par l'administration. Elle doit être accompagnée de toutes les pièces justificatives relatives au prix de cessions et d'acquisitions des biens cédés."
+  ],
+  "articles": [
+   "82 quater"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les obligations, délais et seuils mentionnés dans A.",
+  "figures": {
+   "checkable": 17,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "D07",
+  "index": 0,
+  "segment": "II.- Il faut entendre au sens du présent article :\n1°- par entrepreneurs de manufacture et fabricants[^532]:\na) les personnes qui, habituellement ou occasionnellement, à titre principal ou à titre accessoire, fabriquent les produits, les extraient, les transforment, en modifient l'état ou procèdent à des manipulations, tels qu'assemblage, assortiment, coupage, montage, morcellement ou présentation commerciale, que ces opérations comportent ou non l'emploi d'autres matières et que les produits obtenus soient ou non vendus à leur marque ou à leur nom ;\nb) les personnes qui font effectuer par des tiers les mêmes opérations:\n- soit en fournissant à un fabricant ou à un façonnier tout ou partie du matériel ou des matières premières nécessaires à l'élaboration de produits ;\n- soit en leur imposant des techniques résultant de brevets, dessins, marques, plans, procédés ou formules dont elles ont la jouissance;\n2°- par commerçants revendeurs en l'état :\n- les grossistes inscrits à la taxe professionnelle en tant que marchands en gros ;\n- les détaillants revendeurs.\n3°- par entrepreneurs de travaux immobiliers, les personnes qui édifient des ouvrages immobiliers au profit de tiers ;\n4°- par lotisseurs, les personnes qui procèdent à des travaux d'aménagement ou de viabilisation de terrains à bâtir ;\n5°- par promoteurs immobiliers, les personnes, à l'exclusion des personnes visées à l'article 274 ci-dessous[^533], qui procèdent ou font procéder à l'édification d'un ou plusieurs immeubles destinés à la vente ou à la location, y compris les constructions inachevées[^534].",
+  "quotes": [
+   "II.- Il faut entendre au sens du présent article :\n1°- par entrepreneurs de manufacture et fabricants[^532]:\na) les personnes qui, habituellement ou occasionnellement, à titre principal ou à titre accessoire, fabriquent les produits, les extraient, les transforment, en modifient l'état ou procèdent à des manipulations, tels qu'assemblage, assortiment, coupage, montage, morcellement ou présentation commerciale, que ces opérations comportent ou non l'emploi d'autres matières et que les produits obtenus soient ou non vendus à leur marque ou à leur nom ;\nb) les personnes qui font effectuer par des tiers les mêmes opérations:\n- soit en fournissant à un fabricant ou à un façonnier tout ou partie du matériel ou des matières premières nécessaires à l'élaboration de produits ;\n- soit en leur imposant des techniques résultant de brevets, dessins, marques, plans, procédés ou formules dont elles ont la jouissance;\n2°- par commerçants revendeurs en l'état :\n- les grossistes inscrits à la taxe professionnelle en tant que marchands en gros ;\n- les détaillants revendeurs.\n3°- par entrepreneurs de travaux immobiliers, les personnes qui édifient des ouvrages immobiliers au profit de tiers ;\n4°- par lotisseurs, les personnes qui procèdent à des travaux d'aménagement ou de viabilisation de terrains à bâtir ;\n5°- par promoteurs immobiliers, les personnes, à l'exclusion des personnes visées à l'article 274 ci-dessous[^533], qui procèdent ou font procéder à l'édification d'un ou plusieurs immeubles destinés à la vente ou à la location, y compris les constructions inachevées[^534]."
+  ],
+  "articles": [
+   "89"
+  ],
+  "judge": "supported",
+  "reason": "Les définitions et catégories de A figurent intégralement dans B.",
+  "figures": {
+   "checkable": 10,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "D09",
+  "index": 0,
+  "segment": "Des majorations de 5%, 15% et 20% sont applicables en matière de déclaration du résultat fiscal, des plus-values, du revenu global, des profits immobiliers[^1321], des profits de capitaux mobiliers, des revenus et profits de capitaux mobiliers de source étrangère[^1322], du chiffre d'affaires, de la taxe sur les contrats d'assurances[^1323] et des actes et conventions, dans les cas suivants[^1324] :\n- 5% :\n• dans le cas de dépôt des déclarations, des actes et conventions, dans un délai ne dépassant pas trente (30) jours de retard ;\n• et dans le cas de dépôt d'une déclaration rectificative hors délai, donnant lieu au paiement de droits complémentaires ;\n- 15%, dans le cas de dépôt des déclarations, des actes et conventions, après ledit délai de trente (30) jours ;\n- 20%, dans le cas d'imposition d'office pour défaut de dépôt de déclaration, déclaration incomplète ou insuffisante.\nLes majorations précitées sont calculées sur le montant :\n1°- soit des droits correspondant au bénéfice, au revenu global, aux plus-values[^1325], aux profits immobiliers [^1326] ou de capitaux mobiliers, aux revenus et profits de capitaux mobiliers de source étrangère[^1327] ou au chiffre d'affaires de l'exercice comptable, soit des droits complémentaires dus[^1328];\n2°- soit de la cotisation minimale prévue à l'article 144 ci-dessus lorsqu'elle est supérieure à ces droits, ou lorsque la déclaration incomplète ou déposée hors délai fait ressortir un résultat nul ou déficitaire ;\n3°- soit de la taxe fraudée, éludée ou compromise ;\n4°- soit des droits simples exigibles ;\n5°- soit des droits théoriques correspondant aux revenus et profits exonérés.\nLe montant de la majoration précitée ne peut être inférieur à :\n• cinq cents (500) dirhams dans les cas visés aux 1°, 2°, 3° et 5° ci-dessus ;\n• cent (100) dirhams pour la déclaration du chiffre d'affaires de l'auto-entrepreneur[^1329] ;\n• cent (100) dirhams dans le cas visé au 4° ci-dessus.\nToutefois, en cas de déclaration incomplète ou insuffisante, une amende de cinq cents (500) dirhams est appliquée[^1330] lorsque les éléments manquants ou discordants n'ont pas d'incidence sur la base de l'impôt ou sur son recouvrement. Cette amende est fixée à cent (100) dirhams en cas de déclaration incomplète ou insuffisante du chiffre d'affaires de l'auto-entrepreneur[^1331].\nUne majoration de 0,5% est appliquée en cas de défaut de dépôt ou de dépôt en dehors des délais prévus à l'article 128 ci-dessus, des actes et conventions exonérés des droits d'enregistrement et se rapportant aux opérations visées à l'article 127 (I- A- 1°, 2°, 3° et B- 2° et 6°) ci-dessus.\nToutefois, la majoration de 0.5% est ramenée à 0.25% dans le cas de dépôt des actes et conventions visés ci-dessus dans un délai ne dépassant pas trente (30) jours de retard.\nLa majoration est calculée sur la base imposable prévue à l'article 131 ci-dessus. Le montant de ladite majoration ne peut être inférieur à cinq cents (500) dirhams et ne doit pas dépasser cent mille (100.000) dirhams[^1332].",
+  "quotes": [
+   "Des majorations de 5%, 15% et 20% sont applicables en matière de déclaration du résultat fiscal, des plus-values, du revenu global, des profits immobiliers[^1321], des profits de capitaux mobiliers, des revenus et profits de capitaux mobiliers de source étrangère[^1322], du chiffre d'affaires, de la taxe sur les contrats d'assurances[^1323] et des actes et conventions, dans les cas suivants[^1324] :\n- 5% :\n• dans le cas de dépôt des déclarations, des actes et conventions, dans un délai ne dépassant pas trente (30) jours de retard ;\n• et dans le cas de dépôt d'une déclaration rectificative hors délai, donnant lieu au paiement de droits complémentaires ;\n- 15%, dans le cas de dépôt des déclarations, des actes et conventions, après ledit délai de trente (30) jours ;\n- 20%, dans le cas d'imposition d'office pour défaut de dépôt de déclaration, déclaration incomplète ou insuffisante.\nLes majorations précitées sont calculées sur le montant :\n1°- soit des droits correspondant au bénéfice, au revenu global, aux plus-values[^1325], aux profits immobiliers [^1326] ou de capitaux mobiliers, aux revenus et profits de capitaux mobiliers de source étrangère[^1327] ou au chiffre d'affaires de l'exercice comptable, soit des droits complémentaires dus[^1328];\n2°- soit de la cotisation minimale prévue à l'article 144 ci-dessus lorsqu'elle est supérieure à ces droits, ou lorsque la déclaration incomplète ou déposée hors délai fait ressortir un résultat nul ou déficitaire ;\n3°- soit de la taxe fraudée, éludée ou compromise ;\n4°- soit des droits simples exigibles ;\n5°- soit des droits théoriques correspondant aux revenus et profits exonérés.\nLe montant de la majoration précitée ne peut être inférieur à :\n• cinq cents (500) dirhams dans les cas visés aux 1°, 2°, 3° et 5° ci-dessus ;\n• cent (100) dirhams pour la déclaration du chiffre d'affaires de l'auto-entrepreneur[^1329] ;\n• cent (100) dirhams dans le cas visé au 4° ci-dessus.\nToutefois, en cas de déclaration incomplète ou insuffisante, une amende de cinq cents (500) dirhams est appliquée[^1330] lorsque les éléments manquants ou discordants n'ont pas d'incidence sur la base de l'impôt ou sur son recouvrement. Cette amende est fixée à cent (100) dirhams en cas de déclaration incomplète ou insuffisante du chiffre d'affaires de l'auto-entrepreneur[^1331].\nUne majoration de 0,5% est appliquée en cas de défaut de dépôt ou de dépôt en dehors des délais prévus à l'article 128 ci-dessus, des actes et conventions exonérés des droits d'enregistrement et se rapportant aux opérations visées à l'article 127 (I- A- 1°, 2°, 3° et B- 2° et 6°) ci-dessus.\nToutefois, la majoration de 0.5% est ramenée à 0.25% dans le cas de dépôt des actes et conventions visés ci-dessus dans un délai ne dépassant pas trente (30) jours de retard.\nLa majoration est calculée sur la base imposable prévue à l'article 131 ci-dessus. Le montant de ladite majoration ne peut être inférieur à cinq cents (500) dirhams et ne doit pas dépasser cent mille (100.000) dirhams[^1332]."
+  ],
+  "articles": [
+   "184"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les taux, délais, montants et conditions indiqués dans A.",
+  "figures": {
+   "checkable": 31,
+   "missing": 0,
+   "negated_skipped": [
+    "100",
+    "1330",
+    "25%",
+    "30",
+    "500"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "D11",
+  "index": 0,
+  "segment": "I.- Les sociétés qu'elles soient imposables à l'impôt sur les sociétés ou qu'elles en soient exonérées, à l'exception des sociétés non résidentes visées au II et III [^165] du présent article, doivent adresser à l'inspecteur des impôts du lieu de leur siège social ou de leur principal établissement au Maroc, dans les trois (3) mois qui suivent la date de clôture de chaque exercice comptable, une déclaration de leur résultat fiscal établie sur ou d'après un imprimé - modèle de l'administration.\nCette déclaration doit comporter les références des paiements déjà effectués en vertu des dispositions des articles 169 et 170 ci-dessous et doit être accompagnée des pièces annexes dont la liste est établie par voie réglementaire et d'un état des ventes indiquant l'identifiant commun de l'entreprise par client, selon un modèle établi par l'administration[^166].\nLes sociétés à prépondérance immobilière visées à l'article 61-II ci-dessous et non cotées en bourse[^167], doivent en outre, joindre à leur déclaration du résultat fiscal, la liste nominative de l'ensemble des détenteurs de leurs actions ou parts sociales, telle que définie à l'article 83 ci-dessous.\nLes groupements d'intérêt économique doivent, en outre, joindre à leur déclaration du résultat fiscal l'état de répartition du résultat net entre les membres faisant ressortir pour chacun d'eux :\n- le prénom et le nom ou la raison sociale ;\n- l'adresse du siège social ou du domicile fiscal ou du principal établissement ;\n- le numéro d'identification fiscale ;\n- la part du membre dans le résultat net réalisé par le groupement d'intérêt économique[^168].\nII.- Les sociétés non résidentes imposées forfaitairement, en application des dispositions de l'article 16 ci-dessus, doivent produire, avant le 1er avril de chaque année, une déclaration de leur chiffre d'affaires établie sur ou d'après un imprimé-modèle de l'administration comportant, outre leur raison sociale, la nature de leur activité et le lieu de leur principal établissement au Maroc :\n- le nom ou la raison sociale, la profession ou la nature de l'activité et l'adresse de leurs clients au Maroc ;\n- le montant de chacun des marchés en cours d'exécution ;\n- le montant des sommes encaissées au titre de chaque marché, au cours de l'année civile précédente, en distinguant les avances financières des encaissements correspondant à des travaux ayant fait l'objet de décomptes définitifs ;\n- le montant des sommes pour lesquelles une autorisation de transfert a été obtenue de l'Office de changes avec les références de cette autorisation ;\n- les références des paiements de l'impôt exigible.\nIII.- Les sociétés non résidentes, n'ayant pas d'établissement au Maroc, sont tenues de déposer une déclaration du résultat fiscal au titre des plus-values résultant des cessions d'immeubles[^169] et des valeurs mobilières réalisées au Maroc, selon un modèle établi[^170] par l'administration.\nCette déclaration doit être déposée dans les trente (30) jours qui suivent le mois au cours duquel lesdites cessions ont été réalisées.\nIV.- Les sociétés sont tenues de joindre à toute déclaration de résultat fiscal nul ou déficitaire un état explicatif de l'origine du déficit ou du résultat nul déclaré, établi sur ou d'après un imprimé-modèle de l'administration et signé par le représentant légal de la société concernée, sous peine de l'application des dispositions de l'article 198 bis ci-dessous[^171].",
+  "quotes": [
+   "I.- Les sociétés qu'elles soient imposables à l'impôt sur les sociétés ou qu'elles en soient exonérées, à l'exception des sociétés non résidentes visées au II et III [^165] du présent article, doivent adresser à l'inspecteur des impôts du lieu de leur siège social ou de leur principal établissement au Maroc, dans les trois (3) mois qui suivent la date de clôture de chaque exercice comptable, une déclaration de leur résultat fiscal établie sur ou d'après un imprimé - modèle de l'administration.\nCette déclaration doit comporter les références des paiements déjà effectués en vertu des dispositions des articles 169 et 170 ci-dessous et doit être accompagnée des pièces annexes dont la liste est établie par voie réglementaire et d'un état des ventes indiquant l'identifiant commun de l'entreprise par client, selon un modèle établi par l'administration[^166].\nLes sociétés à prépondérance immobilière visées à l'article 61-II ci-dessous et non cotées en bourse[^167], doivent en outre, joindre à leur déclaration du résultat fiscal, la liste nominative de l'ensemble des détenteurs de leurs actions ou parts sociales, telle que définie à l'article 83 ci-dessous.\nLes groupements d'intérêt économique doivent, en outre, joindre à leur déclaration du résultat fiscal l'état de répartition du résultat net entre les membres faisant ressortir pour chacun d'eux :\n- le prénom et le nom ou la raison sociale ;\n- l'adresse du siège social ou du domicile fiscal ou du principal établissement ;\n- le numéro d'identification fiscale ;\n- la part du membre dans le résultat net réalisé par le groupement d'intérêt économique[^168].\nII.- Les sociétés non résidentes imposées forfaitairement, en application des dispositions de l'article 16 ci-dessus, doivent produire, avant le 1er avril de chaque année, une déclaration de leur chiffre d'affaires établie sur ou d'après un imprimé-modèle de l'administration comportant, outre leur raison sociale, la nature de leur activité et le lieu de leur principal établissement au Maroc :\n- le nom ou la raison sociale, la profession ou la nature de l'activité et l'adresse de leurs clients au Maroc ;\n- le montant de chacun des marchés en cours d'exécution ;\n- le montant des sommes encaissées au titre de chaque marché, au cours de l'année civile précédente, en distinguant les avances financières des encaissements correspondant à des travaux ayant fait l'objet de décomptes définitifs ;\n- le montant des sommes pour lesquelles une autorisation de transfert a été obtenue de l'Office de changes avec les références de cette autorisation ;\n- les références des paiements de l'impôt exigible.\nIII.- Les sociétés non résidentes, n'ayant pas d'établissement au Maroc, sont tenues de déposer une déclaration du résultat fiscal au titre des plus-values résultant des cessions d'immeubles[^169] et des valeurs mobilières réalisées au Maroc, selon un modèle établi[^170] par l'administration.\nCette déclaration doit être déposée dans les trente (30) jours qui suivent le mois au cours duquel lesdites cessions ont été réalisées.\nIV.- Les sociétés sont tenues de joindre à toute déclaration de résultat fiscal nul ou déficitaire un état explicatif de l'origine du déficit ou du résultat nul déclaré, établi sur ou d'après un imprimé-modèle de l'administration et signé par le représentant légal de la société concernée, sous peine de l'application des dispositions de l'article 198 bis ci-dessous[^171]."
+  ],
+  "articles": [
+   "20"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les obligations déclaratives, délais et catégories présentés dans A.",
+  "figures": {
+   "checkable": 17,
+   "missing": 0,
+   "negated_skipped": [
+    "169",
+    "170"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "D13",
+  "index": 0,
+  "segment": "I. - Par dérogation aux dispositions des articles 87, 89 et 91 ci-dessus, le client assujetti, à l'exclusion des entreprises industrielles de transformation visées au II ci-dessous[^853], peut déclarer et acquitter la taxe sur la valeur ajoutée au titre des achats de biens et services effectués auprès de fournisseurs situés hors champ d'application de la taxe ou qui en sont exonérés sans droit à déduction, à l'exclusion des opérations d'achat de terrains et des produits agricoles.\nDans ce cas, le client assujetti est tenu de déclarer, selon son régime d'imposition, le montant hors taxe de l'opération sur sa propre déclaration du chiffre d'affaires du mois ou du trimestre au cours duquel le paiement de l'opération a été effectué, de calculer la taxe exigible et de procéder à la déduction du montant de ladite taxe exigible ainsi déclarée, conformément aux dispositions de l'article 101 ci-dessus.\nII.[^854]- Par dérogation aux dispositions des articles 87, 89 et 91-I-C-5° ci-dessus, les entreprises industrielles de transformation assujetties doivent déclarer et acquitter la taxe sur la valeur ajoutée au titre des achats des déchets neufs d'industrie et des métaux et autres matières de récupération, dans les mêmes conditions prévues au deuxième alinéa du paragraphe I ci-dessus.",
+  "quotes": [
+   "I. - Par dérogation aux dispositions des articles 87, 89 et 91 ci-dessus, le client assujetti, à l'exclusion des entreprises industrielles de transformation visées au II ci-dessous[^853], peut déclarer et acquitter la taxe sur la valeur ajoutée au titre des achats de biens et services effectués auprès de fournisseurs situés hors champ d'application de la taxe ou qui en sont exonérés sans droit à déduction, à l'exclusion des opérations d'achat de terrains et des produits agricoles.\nDans ce cas, le client assujetti est tenu de déclarer, selon son régime d'imposition, le montant hors taxe de l'opération sur sa propre déclaration du chiffre d'affaires du mois ou du trimestre au cours duquel le paiement de l'opération a été effectué, de calculer la taxe exigible et de procéder à la déduction du montant de ladite taxe exigible ainsi déclarée, conformément aux dispositions de l'article 101 ci-dessus.\nII.[^854]- Par dérogation aux dispositions des articles 87, 89 et 91-I-C-5° ci-dessus, les entreprises industrielles de transformation assujetties doivent déclarer et acquitter la taxe sur la valeur ajoutée au titre des achats des déchets neufs d'industrie et des métaux et autres matières de récupération, dans les mêmes conditions prévues au deuxième alinéa du paragraphe I ci-dessus."
+  ],
+  "articles": [
+   "125 quinquies"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les règles et exclusions de déclaration de TVA décrites dans A.",
+  "figures": {
+   "checkable": 5,
+   "missing": 0,
+   "negated_skipped": [
+    "853",
+    "87",
+    "89",
+    "91"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "F02",
+  "index": 0,
+  "segment": "L’extrait de l’article 92 cite notamment les exonérations suivantes avec droit à déduction :",
+  "quotes": [
+   "Exonérations avec droit à déduction"
+  ],
+  "articles": [
+   "92"
+  ],
+  "judge": "partial",
+  "reason": "La catégorie est citée, mais l’article 92 n’apparaît pas dans B.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "F02",
+  "index": 1,
+  "segment": "Les marchandises ou objets placés sous les régimes suspensifs en douane, ainsi que les engrais.",
+  "quotes": [
+   "2°- les marchandises ou objets placés sous les régimes suspensifs en douane.",
+   "4°- les engrais."
+  ],
+  "articles": [
+   "92",
+   "92"
+  ],
+  "judge": "supported",
+  "reason": "Les marchandises sous régimes suspensifs et les engrais figurent tous deux dans B.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "F02",
+  "index": 2,
+  "segment": "Les biens d’investissement à inscrire dans un compte d’immobilisation et ouvrant droit à la déduction prévue à l’article 101, acquis par les entreprises assujetties pendant une durée de trente six (36) mois à compter du début d’activité, sous les conditions énoncées dans l’extrait.",
+  "quotes": [
+   "les biens d'investissement à inscrire dans un compte d'immobilisation et ouvrant droit à la déduction prévue à l'article 101 ci-dessous, acquis par les entreprises assujetties à la taxe sur la valeur ajoutée pendant une durée de trente six (36) mois"
+  ],
+  "articles": [
+   "92"
+  ],
+  "judge": "partial",
+  "reason": "B indique trente-six mois, mais pas « à compter du début d’activité ».",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "F02",
+  "index": 3,
+  "segment": "Les biens, marchandises, travaux et prestations de services financés ou livrés à titre de don dans le cadre de la coopération internationale à certains bénéficiaires publics ou associations reconnues d’utilité publique ; ceux destinés à être livrés à titre de don aux gouvernements étrangers par le gouvernement marocain ; ainsi que ceux financés ou livrés à titre de don par l’Union Européenne.",
+  "quotes": [
+   "21°- les biens, marchandises, travaux et prestations de services financés[^598] ou livrés à titre de don dans le cadre de la coopération internationale à l'Etat, aux collectivités territoriales, aux établissements publics et aux associations reconnues d'utilité publique, par les gouvernements étrangers ou par les organisations internationales ;",
+   "22°- les biens, marchandises, travaux et prestations de services destinés à être livrés à titre de don aux gouvernements étrangers, par le gouvernement du Royaume du Maroc ;",
+   "23°- les biens, marchandises, travaux et prestations de services financés ou livrés à titre de don[^599]par l'Union Européenne ;"
+  ],
+  "articles": [
+   "92",
+   "92",
+   "92"
+  ],
+  "judge": "supported",
+  "reason": "Les trois catégories de dons et leurs bénéficiaires sont repris dans B.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "F02",
+  "index": 4,
+  "segment": "Les biens et services acquis ou loués par les entreprises étrangères de productions audiovisuelles, cinématographiques et télévisuelles à l’occasion de tournages au Maroc, sous la condition de dépense et de paiement indiquée dans l’extrait.",
+  "quotes": [
+   "38°- les biens et services acquis ou loués par les entreprises étrangères de productions audiovisuelles, cinématographiques et télévisuelles, à l'occasion de tournage de films au Maroc.",
+   "Cette exonération s'applique à toute dépense égale ou supérieure à cinq mille (5.000) dirhams et payée sur un compte bancaire en devises convertibles ouvert au nom desdites entreprises ;"
+  ],
+  "articles": [
+   "92",
+   "92"
+  ],
+  "judge": "supported",
+  "reason": "B indique la dépense minimale et son paiement sur un compte bancaire en devises.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "F02",
+  "index": 5,
+  "segment": "Les opérations d’acquisition des biens et services nécessaires à l’activité des titulaires d’autorisations de reconnaissances, de permis de recherches ou de concessionnaires d’exploitation, ainsi que de leurs contractants et sous-contractants, conformément au texte cité.",
+  "quotes": [
+   "40°- les opérations d'acquisition des biens et services nécessaires à l'activité des titulaires d'autorisations de reconnaissances, de permis de recherches ou de concessionnaires d'exploitation, ainsi que leurs contractants et sous-contractants, conformément aux dispositions de la loi n° 21-90 précitée relative à la recherche et à l'exploitation des gisements d'hydrocarbures ;"
+  ],
+  "articles": [
+   "92"
+  ],
+  "judge": "supported",
+  "reason": "Les opérations, bénéficiaires et renvoi à la loi n° 21-90 figurent dans B.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "F02",
+  "index": 6,
+  "segment": "Les véhicules neufs acquis par des personnes physiques et destinés exclusivement à être exploités comme voiture de location (taxi), ainsi que les opérations de construction de mosquées.",
+  "quotes": [
+   "43°- les opérations de construction de mosquées"
+  ],
+  "articles": [
+   "92"
+  ],
+  "judge": "partial",
+  "reason": "La construction de mosquées est citée, mais les véhicules neufs destinés à la location comme taxi sont absents.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "F02",
+  "index": 7,
+  "segment": "À usage exclusivement aquacole : les aliments destinés à l’alimentation des poissons et autres animaux aquatiques, les alevins et larves d’animaux aquatiques, ainsi que les naissains de coquillages.",
+  "quotes": [
+   "50°- lorsqu'ils sont destinés à usage exclusivement aquacole [^615]:",
+   "- les aliments destinés à l'alimentation des poissons et des autres animaux aquatiques ;",
+   "- les alevins de poissons et les larves des autres animaux aquatiques ;",
+   "- les naissains de coquillages ;"
+  ],
+  "articles": [
+   "92",
+   "92",
+   "92",
+   "92"
+  ],
+  "judge": "supported",
+  "reason": "Les aliments, alevins, larves et naissains destinés à l’usage exclusivement aquacole sont cités.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "F02",
+  "index": 8,
+  "segment": "Sous réserve de réciprocité, sont aussi visés les marchandises, travaux ou prestations acquis auprès d’assujettis par les missions diplomatiques ou consulaires et leurs membres accrédités au Maroc ayant le statut diplomatique, ainsi que par les organisations internationales et régionales et leurs membres accrédités bénéficiant de ce statut.",
+  "quotes": [
+   "II.- Sont exonérés de la taxe sur la valeur ajoutée, sous réserve de la réciprocité, les marchandises, travaux ou prestations qu'acquièrent ou dont bénéficient, auprès d'assujettis à la taxe, les missions diplomatiques ou consulaires et leurs membres accrédités au Maroc, ayant le statut diplomatique.",
+   "Cette exonération profite également aux organisations internationales et régionales ainsi qu'à leurs membres accrédités au Maroc qui bénéficient du statut diplomatique."
+  ],
+  "articles": [
+   "92",
+   "92"
+  ],
+  "judge": "partial",
+  "reason": "Les catégories sont citées, mais « au Maroc » pour les membres des organisations est omis.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "F02",
+  "index": 9,
+  "segment": "L’extrait mentionne également le 41° comme « abrogé » ; il ne le présente donc pas comme une exonération en vigueur.",
+  "quotes": [
+   "41°- (abrogé)"
+  ],
+  "articles": [
+   "92"
+  ],
+  "judge": "supported",
+  "reason": "B indique explicitement « abrogé », ce qui confirme que l’extrait ne le présente pas comme en vigueur.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "F03",
+  "index": 0,
+  "segment": "Pour une déclaration mensuelle de TVA déposée auprès du receveur, elle doit être déposée avant le 20 de chaque mois et porte sur le chiffre d’affaires du mois précédent. Pour une déclaration effectuée par procédé électronique, elle doit être souscrite avant l’expiration de chaque mois.",
+  "quotes": [
+   "Les contribuables imposés sous le régime de la déclaration mensuelle doivent déposer avant le vingt (20) de chaque mois auprès du receveur de l'administration fiscale, une déclaration du chiffre d'affaires réalisé au cours du mois précédent et verser, en même temps, la taxe correspondante.",
+   "Toutefois, pour les contribuables qui effectuent leur déclaration par procédé électronique prévue à l'article 155 ci-dessous, celle-ci doit être souscrite avant l'expiration de chaque mois[^737]."
+  ],
+  "articles": [
+   "110",
+   "110"
+  ],
+  "judge": "supported",
+  "reason": "B indique les deux délais et la période de chiffre d’affaires correspondante.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "F06",
+  "index": 0,
+  "segment": "Pour la contribution professionnelle unique, l’article 43 prévoit que, si les professions ou sources de revenus relèvent de plusieurs limites, l’option n’est valable que si le chiffre d’affaires ne dépasse pas la limite de chaque catégorie, ou si le chiffre d’affaires total ne dépasse pas la limite correspondant à l’activité exercée à titre principal.",
+  "quotes": [
+   "▪ lorsque le chiffre d'affaires réalisé dans chacune des catégories de professions ou d'activités ne dépasse pas la limite prévue pour chacune d'elles ;\n▪ ou lorsque le chiffre d'affaires total réalisé dans les professions ou activités précitées ne dépasse pas la limite correspondant à la profession ou à l'activité exercée à titre principal."
+  ],
+  "articles": [
+   "43"
+  ],
+  "judge": "partial",
+  "reason": "Les conditions sont citées, mais l’article « 43 » et la contribution professionnelle unique ne figurent pas dans B.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [
+    "43"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "F06",
+  "index": 1,
+  "segment": "Pour passer du régime du résultat net simplifié ou du résultat net réel à la contribution professionnelle unique, le chiffre d’affaires doit être resté inférieur, pendant trois exercices consécutifs, à la limite correspondant à la profession. Les extraits ne donnent pas le montant de cette limite.",
+  "quotes": [
+   "Les contribuables dont les revenus professionnels sont déterminés selon le régime du résultat net simplifié ne peuvent opter pour le régime de la contribution professionnelle unique[^273] que lorsque leur chiffre d'affaires est resté, pendant trois exercices consécutifs, inférieur à la limite prévue à l'article 39 ci-dessus correspondant à leur profession.",
+   "Les contribuables dont le revenu[^274] professionnel est déterminé selon le régime du résultat net réel ne peuvent opter pour le régime du résultat net simplifié ou celui de la contribution professionnelle unique[^275] que lorsque leur chiffre d'affaires est resté, pendant trois exercices consécutifs, inférieur à l'une des limites prévues aux articles 39 et 41 ci-dessus correspondant à leur profession."
+  ],
+  "articles": [
+   "43",
+   "43"
+  ],
+  "judge": "supported",
+  "reason": "Les deux régimes et la condition de trois exercices consécutifs sous la limite correspondante figurent dans B.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "F07",
+  "index": 0,
+  "segment": "Oui. Les entreprises exportatrices de produits peuvent demander à recevoir certains biens et services en suspension de la TVA, dans la limite du chiffre d’affaires réalisé à l’exportation au cours de l’année écoulée. Les entreprises exportatrices de services peuvent également demander ce régime pour les produits et services nécessaires à leurs opérations d’exportation.",
+  "quotes": [
+   "Les entreprises exportatrices de produits peuvent, sur leur demande et dans la limite du montant du chiffre d'affaires réalisé au cours de l'année écoulée au titre de leurs opérations d'exportation, être autorisées à recevoir en suspension de la taxe sur la valeur ajoutée à l'intérieur, les marchandises, les matières premières, les emballages irrécupérables et les services nécessaires auxdites opérations",
+   "Les entreprises exportatrices de services peuvent sur leur demande et dans la limite du montant du chiffre d'affaires réalisé au cours de l'année écoulée au titre de leurs opérations d'exportation, être autorisées à recevoir en suspension de la taxe sur la valeur ajoutée à l'intérieur, les produits et les services nécessaires auxdites opérations"
+  ],
+  "articles": [
+   "94",
+   "94"
+  ],
+  "judge": "supported",
+  "reason": "B indique la suspension pour les exportateurs de produits et de services, dans la limite du chiffre d’affaires exporté de l’année écoulée.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "F07",
+  "index": 1,
+  "segment": "Le régime est prévu pour les entreprises catégorisées remplissant les conditions applicables. L’extrait du décret indique notamment qu’elles doivent être en situation régulière pour leurs déclarations et paiements d’impôts, droits et taxes, justifier leur chiffre d’affaires à l’exportation de l’année n-1, adresser une demande au service local des impôts et tenir une comptabilité régulière ainsi qu’un compte matières.",
+  "quotes": [
+   "Bénéficient de ce régime, les entreprises catégorisées qui remplissent les conditions prévues par le décret pris pour l'application de la taxe sur la valeur ajoutée",
+   "être en situation régulière vis à vis des déclarations et des paiements des impôts, droits et taxes prévus à l'article 164 du Code Général des Impôts",
+   "justifier du chiffre d'affaires réalisé à l'exportation au cours de l'année n-1",
+   "lesdites entreprises doivent adresser au service local des impôts, une demande sur ou d'après un imprimé établi par l'Administration et tenir une comptabilité régulière et un compte matières."
+  ],
+  "articles": [
+   "94"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les conditions citées : régularité fiscale, chiffre d’affaires exporté de l’année n-1, demande, comptabilité et compte matières.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "F09",
+  "index": 0,
+  "segment": "En règle générale, la taxe doit être payée au mois de janvier de chaque année d’imposition.",
+  "quotes": [
+   "la taxe doit être payée au mois de janvier de chaque année d'imposition"
+  ],
+  "articles": [
+   "261"
+  ],
+  "judge": "supported",
+  "reason": "B indique exactement un paiement au mois de janvier de chaque année d’imposition.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "F09",
+  "index": 1,
+  "segment": "Pour un véhicule mis en circulation en cours d’année, elle doit être payée dans les soixante (60) jours suivant la date du récépissé de dépôt du dossier pour la délivrance de la carte grise. Le même délai s’applique aux véhicules qui cessent, en cours de période d’imposition, de bénéficier de l’exonération.",
+  "quotes": [
+   "pour les véhicules mis en circulation en cours d'année, la taxe doit être payée dans les soixante (60) [^1887] jours qui suivent[^1888] la date du récépissé de dépôt du dossier pour la délivrance de la carte grise",
+   "Il en est de même en ce qui concerne les véhicules qui cessent, en cours de période d'imposition, d'être en situation de bénéficier de l'exonération de la taxe."
+  ],
+  "articles": [
+   "261",
+   "261"
+  ],
+  "judge": "supported",
+  "reason": "B mentionne le délai de soixante jours et l’application de la même règle aux véhicules cessant de bénéficier de l’exonération.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "F09",
+  "index": 2,
+  "segment": "Pour les véhicules dont le poids total en charge ou le poids total maximum en charge tracté est supérieur à 9.000 kilos, le paiement peut être effectué en deux versements égaux : avant l’expiration du mois de février et avant l’expiration du mois d’août. Des délais particuliers s’appliquent si ces véhicules sont mis en circulation en cours d’année.",
+  "quotes": [
+   "Pour les véhicules dont le poids total en charge ou le poids total maximum en charge tracté est supérieur à 9.000 kilos, le paiement de la taxe peut être effectué en deux versements égaux à acquitter respectivement avant l'expiration du mois de février et avant l'expiration du mois d'août de chaque année",
+   "Pour les véhicules mis en circulation au cours du premier semestre de l'année, le premier versement de la taxe doit être effectué dans les trente (30) jours qui suivent la date du récépissé de dépôt du dossier pour la délivrance de la carte grise, et le deuxième versement au plus tard à la fin du mois d'août de la même année.",
+   "Pour les véhicules mis en circulation au cours du deuxième semestre de l'année, la taxe doit être acquittée dans les trente (30) jours qui suivent la date du récépissé de dépôt du dossier pour la délivrance de la carte grise."
+  ],
+  "articles": [
+   "261",
+   "261",
+   "261"
+  ],
+  "judge": "supported",
+  "reason": "B énonce les deux versements avant fin février et août, puis précise les délais applicables aux véhicules mis en circulation en cours d’année.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K02",
+  "index": 0,
+  "segment": "Les pourboires remis directement aux bénéficiaires sans intervention de l’employeur sont exonérés de l’impôt.",
+  "quotes": [
+   "25°[^327]- les pourboires remis directement à leurs bénéficiaires sans aucune intervention de l'employeur ;"
+  ],
+  "articles": [
+   "57"
+  ],
+  "judge": "partial",
+  "reason": "B reprend les pourboires concernés, mais ne précise pas qu’ils sont exonérés de l’impôt.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K02",
+  "index": 1,
+  "segment": "Lorsque l’employeur perçoit les pourboires auprès des clients ou se charge de leur collecte, l’impôt dû est retenu à la source sur leur montant global et sur le salaire auquel ils s’ajoutent, le cas échéant.",
+  "quotes": [
+   "L'impôt dû au titre des pourboires est retenu à la source, lorsqu'ils sont perçus par l'employeur auprès des clients ou se charge de leur collecte. Dans ce cas, il doit retenir l'impôt dû sur le montant global des pourboires et du salaire auquel ils s'ajoutent, le cas échéant[^330]."
+  ],
+  "articles": [
+   "58"
+  ],
+  "judge": "supported",
+  "reason": "B établit la retenue à la source et son assiette, y compris le salaire ajouté le cas échéant.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K02",
+  "index": 2,
+  "segment": "Ces dispositions s’appliquent aux pourboires remis à compter du 1er janvier 2023.",
+  "quotes": [
+   "11. Les dispositions des articles 57-25° et 58-II-A du code général des impôts, telles que modifiées et complétées par le paragraphe I ci-dessus, sont applicables aux pourboires remis à compter du 1er janvier 2023."
+  ],
+  "articles": [],
+  "judge": "supported",
+  "reason": "B indique la date du 1er janvier 2023 et l’application aux pourboires remis à compter de cette date.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K03",
+  "index": 0,
+  "segment": "La cotisation minimale est un minimum d'imposition dû même en l'absence de bénéfice. Elle concerne notamment les contribuables soumis à l'impôt sur les sociétés et, sous les régimes du résultat net réel ou simplifié, les revenus professionnels et/ou agricoles.",
+  "quotes": [
+   "La cotisation minimale est un minimum d'imposition que les contribuables soumis à l'impôt sur les sociétés ou à l'impôt sur le revenu sont tenus de verser, même en l'absence de bénéfice.",
+   "Les contribuables soumis à l'impôt sur le revenu selon le régime du résultat net réel ou du résultat net simplifié sont également soumis à une cotisation minimale au titre de leurs revenus professionnels et/ou agricoles[^1040] se rapportant à l'année précédente."
+  ],
+  "articles": [
+   "144",
+   "144"
+  ],
+  "judge": "supported",
+  "reason": "B précise l’absence de bénéfice, les contribuables concernés et les régimes de résultat net réel ou simplifié.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K03",
+  "index": 1,
+  "segment": "Pour les activités relevant de la partie I de l'article 144, la base est constituée de certains produits hors taxe sur la valeur ajoutée. Les taux indiqués sont 0,25 %, 0,15 % pour certaines ventes commerciales de produits énumérés, et 4 % pour certaines professions exercées par des personnes soumises à l'impôt sur le revenu.",
+  "quotes": [
+   "La base de calcul de la cotisation minimale est constituée par le montant, hors taxe sur la valeur ajoutée, des produits suivants :\n- le chiffre d'affaires et les autres produits d'exploitation, visés à l'article 9 (I-A-1° et 5°) ci-dessus ;\n- les produits financiers visés à l'article 9 (I-B-1°-2° et 3°) ci-dessus ;\n- les subventions et dons reçus de l'Etat, des collectivités locales et des tiers figurant parmi les produits d'exploitation visés à l'article 9 (I-A-\n4°) ci-dessus et/ou les produits non courants visés à l'article 9 (I-C-2° et 4°) ci-dessus.",
+   "Le taux de la cotisation minimale est fixé à :\n- 0,25%[^1044] ;\n- 0,15%[^1045] pour les opérations effectuées par les entreprises commerciales au titre des ventes portant sur :\n- les produits pétroliers ;\n- le gaz ;\n- le beurre ;\n- l'huile ;\n- le sucre ;\n- la farine ;\n- l'eau ;\n- l'électricité ;\n- les médicaments[^1046].\n- 4%[^1047], pour les professions définies aux articles 89-I-12° et 91-VI-1° ci-dessus, exercées par les personnes soumises à l'impôt sur le revenu."
+  ],
+  "articles": [
+   "144",
+   "144"
+  ],
+  "judge": "partial",
+  "reason": "B confirme la base et les taux, mais ne mentionne pas la condition relative à la partie I de l’article 144.",
+  "figures": {
+   "checkable": 5,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K03",
+  "index": 2,
+  "segment": "Même en l'absence de chiffre d'affaires, le minimum ne peut être inférieur à 3 000 dirhams pour les contribuables soumis à l'impôt sur les sociétés, ni à 1 500 dirhams pour les contribuables visés dans le passage relatif à l'impôt sur le revenu.",
+  "quotes": [
+   "Le montant[^1048] de la cotisation minimale, même en l'absence de chiffre d'affaires, ne peut être inférieur à :\n- trois mille (3 000) dirhams pour les contribuables soumis à l'impôt sur les sociétés ;\n- mille cinq cents (1 500) dirhams pour les contribuables soumis à l'impôt sur le revenu au titre des revenus professionnels déterminés selon le régime du résultat net réel ou celui du résultat net simplifié ainsi que pour les contribuables soumis à l'impôt sur le revenu au titre des revenus agricoles déterminés d'après le régime du résultat net réel."
+  ],
+  "articles": [
+   "144"
+  ],
+  "judge": "supported",
+  "reason": "B donne les seuils de 3 000 et 1 500 dirhams ainsi que les catégories visées.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [
+    "1500",
+    "3000"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K03",
+  "index": 3,
+  "segment": "L'article prévoit des exonérations temporaires : notamment, pour certaines sociétés pendant les trente-six premiers mois suivant le début de leur exploitation, sous la limite indiquée dans le texte, et pour les contribuables soumis à l'impôt sur le revenu pendant les trois premiers exercices comptables suivant le début de leur activité professionnelle et/ou agricole.",
+  "quotes": [
+   "1°- Les sociétés, autres que les sociétés concessionnaires de service public, sont exonérées de la cotisation minimale telle que prévue au A ci-dessus pendant les trente-six (36) premiers mois suivant la date du début de leur exploitation.\nToutefois, cette exonération cesse d'être appliquée à l'expiration des soixante (60) premiers mois qui suivent la date de constitution des sociétés concernées.",
+   "2°- Les contribuables soumis à l'impôt sur le revenu sont exonérés de la cotisation minimale prévue au I ci-dessus pendant les trois (3) premiers exercices comptables suivant la date du début de leur activité professionnelle et/ou agricole[^1041]."
+  ],
+  "articles": [
+   "144",
+   "144"
+  ],
+  "judge": "supported",
+  "reason": "Les périodes de 36 mois et de trois exercices, ainsi que la limite de 60 mois, figurent dans B.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K03",
+  "index": 4,
+  "segment": "En matière de profits fonciers, le texte prévoit un minimum de 3 % du prix de cession pour les opérations visées à l'article 61-II, ainsi qu'un minimum de 3 % sur la fraction du prix de cession supérieure à quatre millions de dirhams pour certaines cessions visées à l'article 63-II-B.",
+  "quotes": [
+   "1° [^1052]- Les contribuables qui réalisent les opérations imposables visées à l'article 61-II ci-dessus sont tenus d'acquitter un minimum d'imposition, même en l'absence de profit, qui ne peut être inférieur à 3 % du prix de cession.",
+   "2°- Les contribuables qui réalisent des opérations de cession d'immeuble ou partie d'immeuble visées à l'article 63-II-B ci-dessus, dont le prix de cession excède quatre millions (4 000 000) de dirhams, sont tenus d'acquitter un minimum d'imposition de 3 % au titre de la fraction du prix de cession supérieure audit montant [^1053]."
+  ],
+  "articles": [
+   "144",
+   "144"
+  ],
+  "judge": "supported",
+  "reason": "B indique les deux minima de 3 % et le seuil de quatre millions de dirhams.",
+  "figures": {
+   "checkable": 5,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K05",
+  "index": 0,
+  "segment": "Pour les opérations d’exportation, les entreprises exportatrices de produits ou de services peuvent demander à recevoir en suspension de la TVA à l’intérieur les marchandises, produits ou services nécessaires à ces opérations, dans la limite du chiffre d’affaires réalisé à l’exportation au cours de l’année écoulée. Le texte vise les biens et services susceptibles d’ouvrir droit à déduction et au remboursement. Les entreprises catégorisées peuvent bénéficier de ce régime si elles remplissent les conditions prévues par le décret d’application.",
+  "quotes": [
+   "Les entreprises exportatrices de produits peuvent, sur leur demande et dans la limite du montant du chiffre d'affaires réalisé au cours de l'année écoulée au titre de leurs opérations d'exportation, être autorisées à recevoir en suspension de la taxe sur la valeur ajoutée à l'intérieur, les marchandises, les matières premières, les emballages irrécupérables et les services nécessaires auxdites opérations et susceptibles d'ouvrir droit à déduction et au remboursement prévus aux articles 101 à 104 ci-dessous.",
+   "Les entreprises exportatrices de services peuvent sur leur demande et dans la limite du montant du chiffre d'affaires réalisé au cours de l'année écoulée au titre de leurs opérations d'exportation, être autorisées à recevoir en suspension de la taxe sur la valeur ajoutée à l'intérieur, les produits et les services nécessaires auxdites opérations et susceptibles d'ouvrir droit à déduction et au remboursement prévus aux articles 101 à 104 ci-dessous.",
+   "Bénéficient de ce régime, les entreprises catégorisées qui remplissent les conditions prévues par le décret pris pour l'application de la taxe sur la valeur ajoutée[^640]."
+  ],
+  "articles": [
+   "94",
+   "94",
+   "94"
+  ],
+  "judge": "supported",
+  "reason": "B mentionne les exportateurs de produits et services, la limite du chiffre d’affaires et les entreprises catégorisées.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K05",
+  "index": 1,
+  "segment": "Le décret prévoit notamment que les entreprises catégorisées doivent être en situation régulière concernant les déclarations et paiements des impôts, droits et taxes visés à l’article 164, présenter une attestation de catégorisation, justifier leur chiffre d’affaires à l’exportation de l’année n-1, adresser une demande au service local des impôts et tenir une comptabilité régulière ainsi qu’un compte matières. La demande doit être accompagnée de justificatifs du chiffre d’affaires à l’exportation et d’une liste des fournisseurs. L’attestation d’achat en exonération est valable pour l’année de sa délivrance.",
+  "quotes": [
+   "- être en situation régulière vis à vis des déclarations et des paiements des impôts, droits et taxes prévus à l'article 164 du Code Général des Impôts, pour bénéficier desdits achats en suspension de la TVA et opérer, le cas échéant, le remboursement y afférent, et en conséquence présenter une attestation de catégorisation délivrée par l'administration fiscale;",
+   "- justifier du chiffre d'affaires réalisé à l'exportation au cours de l'année n-1 ;",
+   "En outre, lesdites entreprises doivent adresser au service local des impôts, une demande sur ou d'après un imprimé établi par l'Administration et tenir une comptabilité régulière et un compte matières.",
+   "Les bénéficiaires de ce régime sont tenus, en outre, de fournir à l'appui de leur demande les pièces justificatives de leur chiffre d'affaires réalisé au cours de l'année au titre de leurs opérations d'exportation."
+  ],
+  "articles": [],
+  "judge": "partial",
+  "reason": "B ne mentionne ni la liste des fournisseurs ni la validité annuelle de l’attestation.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K05",
+  "index": 2,
+  "segment": "Les extraits mentionnent par ailleurs, au titre des exonérations avec droit à déduction, les marchandises ou objets placés sous les régimes suspensifs en douane. En cas de mise à la consommation, les ventes et livraisons des produits fabriqués ou transformés ainsi que des déchets sont passibles de la taxe.",
+  "quotes": [
+   "2°- les marchandises ou objets placés sous les régimes suspensifs en douane.\nToutefois, en cas de mise à la consommation, par les bénéficiaires de ces régimes, les ventes et livraisons des produits fabriqués ou transformés ainsi que des déchets, sont passibles de la taxe."
+  ],
+  "articles": [
+   "92"
+  ],
+  "judge": "supported",
+  "reason": "B reprend l’exonération et l’imposition des ventes et livraisons en cas de mise à la consommation.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K07",
+  "index": 0,
+  "segment": "Pour l’acquisition ou la construction d’un logement destiné à l’habitation principale, l’article 28 prévoit une déduction, dans la limite de 10 % du revenu global imposable, de la marge locative payée dans le cadre d’un contrat « Ijara Mountahia Bitamlik ». Le logement acquis sous ce contrat doit être affecté à l’habitation principale durant la période de location ; à défaut, la situation fiscale est régularisée selon les dispositions citées par l’article.",
+  "quotes": [
+   "Dans la limite de 10% du revenu global imposable, en vue de l'acquisition ou de la construction de logements à usage d'habitation principale :",
+   "ou le montant de « la marge locative » défini dans le cadre du contrat « Ijara Mountahia Bitamlik », payé par les contribuables aux établissements de crédit et aux organismes assimilés.",
+   "Lorsque le contribuable n'affecte pas le logement, acquis dans le cadre du contrat « Ijara Mountahia Bitamlik », à son habitation principale durant la période de location, sa situation fiscale est régularisée conformément aux dispositions des articles 208 et 232 (VIII-8°) ci-dessous[^200]."
+  ],
+  "articles": [
+   "28",
+   "28",
+   "28"
+  ],
+  "judge": "supported",
+  "reason": "B précise la limite de 10 %, la marge locative, l’affectation à l’habitation principale et la régularisation fiscale.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K07",
+  "index": 1,
+  "segment": "Pour les contribuables salariés et assimilés imposés par retenue à la source, l’extrait subordonne la déduction à la retenue et au versement mensuels par l’employeur ou le débirentier des montants visés. Pour les autres contribuables, il prévoit la production du contrat et des justificatifs de versement, joints à la déclaration annuelle.",
+  "quotes": [
+   "en ce qui concerne les titulaires de revenus salariaux et assimilés, imposés par voie de retenue à la source, à ce que les montants des remboursements en principal et intérêts des prêts, ou du coût d'acquisition et de la rémunération convenue d'avance versée au titre du contrat « Mourabaha » ou du coût d'acquisition et de la marge locative payée dans le cadre du contrat « Ijara Mountahia Bitamlik [^201]» soient retenus et versés mensuellement par l'employeur ou le débirentier aux organismes prêteurs ;",
+   "en ce qui concerne les autres contribuables, à la production de la copie certifiée conforme du contrat de prêt ou de « Mourabaha » ou « d'Ijara Mountahia Bitamlik [^202]» et des quittances de versement ou des avis de débit établis par les établissements de crédit et organismes assimilés. Ces documents doivent être joints à la déclaration annuelle prévue à l'article 82 ci-dessous[^203]."
+  ],
+  "articles": [
+   "28",
+   "28"
+  ],
+  "judge": "supported",
+  "reason": "Les deux modalités, les retenues mensuelles et les pièces jointes à la déclaration annuelle figurent dans B.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K07",
+  "index": 2,
+  "segment": "En matière de logement social, les établissements de crédit et organismes assimilés peuvent acquérir le logement pour le compte de leurs clients dans le cadre d’un contrat « Ijara Mountahia Bitamlik ». L’extrait prévoit notamment que les contrats concernés soient établis par notaire et que le contrat d’Ijara indique l’engagement d’affecter le logement à l’habitation principale pendant quatre ans à compter de sa conclusion.",
+  "quotes": [
+   "Les établissements de crédit et les organismes assimilés peuvent acquérir le logement social visé à l'article 92-I-28° ci-dessus, pour le compte de leurs clients, dans le cadre des contrats « Ijara Mountahia Bitamlik ».",
+   "Le compromis de vente, la promesse unilatérale de location, le contrat de vente et le contrat « Ijara Mountahia Bitamlik » doivent être établis par notaire ;",
+   "Le contrat « Ijara Mountahia Bitamlik » doit indiquer l'engagement de l'acquéreur à affecter le logement social à son habitation principale pendant une durée de quatre (4) années à compter de la date de conclusion de ce contrat ;"
+  ],
+  "articles": [
+   "93",
+   "93",
+   "93"
+  ],
+  "judge": "supported",
+  "reason": "B indique l’acquisition pour les clients, l’établissement par notaire et l’engagement d’habitation principale pendant quatre ans.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K07",
+  "index": 3,
+  "segment": "L’article 135-II-13° vise le droit fixe pour les contrats par lesquels des établissements de crédit ou organismes assimilés mettent des immeubles ou fonds de commerce à la disposition de leurs clients dans le cadre, entre autres, de l’« Ijara Mountahia Bitamlik », ainsi que pour certaines résiliations et cessions.",
+  "quotes": [
+   "les contrats par lesquels les établissements de crédit et organismes assimilés mettent à la disposition de leurs clients, des immeubles ou des fonds de commerce, dans le cadre des opérations de crédit-bail, «Mourabaha» ou d'«Ijara Mountahia Bitamlik» ou « Moucharaka Moutanakissa »[^1006], leurs résiliations en cours de location par consentement mutuel des parties, ainsi que les cessions des biens précités au profit des preneurs et acquéreurs figurant dans les contrats précités ;"
+  ],
+  "articles": [
+   "135"
+  ],
+  "judge": "partial",
+  "reason": "Le contenu est repris, mais B ne mentionne ni l’article 135-II-13° ni le « droit fixe ».",
+  "figures": {
+   "checkable": 3,
+   "missing": 1,
+   "negated_skipped": [],
+   "missing_numbers": [
+    "13"
+   ],
+   "missing_refs": [],
+   "ok": false,
+   "verdict": "partial"
+  }
+ },
+ {
+  "qid": "K07",
+  "index": 4,
+  "segment": "Pour la détermination du chiffre d’affaires imposable des banques et des changeurs, l’extrait inclut la marge locative fixée dans un contrat « Ijara Mountahia Bitamlik » relatif à la location de logements à usage d’habitation, et le loyer payé à chaque échéance pour les autres opérations de location visées.",
+  "quotes": [
+   "le montant de la marge locative fixé dans le cadre du contrat « Ijara Mountahia Bitamlik»[^645] relatif à la location de logements à usage d'habitation [^646];",
+   "le montant du loyer payé à chaque échéance défini dans le contrat « Ijara Mountahia Bitamlik» relatif aux opérations de locations autres que celles relatives aux logements à usage d'habitation précitées [^647];"
+  ],
+  "articles": [
+   "96",
+   "96"
+  ],
+  "judge": "supported",
+  "reason": "B énonce la marge locative pour les logements et le loyer à chaque échéance pour les autres locations.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K07",
+  "index": 5,
+  "segment": "Une réduction des droits d’enregistrement était prévue pour certaines acquisitions réalisées dans le cadre d’un contrat « Ijara Mountahia Bitamlik » : 100 % pour les actes portant première acquisition de logements sociaux ou à faible valeur immobilière par les établissements concernés, et 50 % pour certaines acquisitions de terrains nus ou de locaux construits, sous la limite de base imposable indiquée. Cette disposition citée était limitée aux actes établis jusqu’au 30 juin 2021.",
+  "quotes": [
+   "de 100%, les actes portant première vente de logements sociaux et de logements à faible valeur immobilière tels que définis, respectivement, aux articles 92 (I-28°) et 247 (XII-A) ci-dessus ainsi que les actes portant première acquisition desdits logements par les établissements de crédit et organismes assimilés, objet d'opérations commerciales ou financières, dans le cadre d'un contrat «Mourabaha », « Ijara Mountahia Bitamlik » ou « Moucharaka Moutanakissa » ;",
+   "de 50%, les actes portant acquisition, à titre onéreux de terrains nus destinés à la construction de logements ou de locaux construits destinés à usage d'habitation ainsi que l'acquisition desdits terrains et locaux par les établissements de crédit ou organismes assimilés, objet d'opérations commerciales ou financières, dans le cadre d'un contrat «Mourabaha », « Ijara Mountahia Bitamlik » ou « Moucharaka Moutanakissa », sans que le montant de la base imposable totale ne dépasse quatre millions (4.000.000) de dirhams[^1820].",
+   "Lesdites réductions sont accordées aux actes d'acquisition précités établis durant la période allant de la date de publication de la présente loi de finances rectificative au \" Bulletin officiel \" jusqu'au 30 juin 2021[^1821]."
+  ],
+  "articles": [
+   "247 bis",
+   "247 bis",
+   "247 bis"
+  ],
+  "judge": "supported",
+  "reason": "B indique les réductions de 100 % et 50 %, le plafond de 4.000.000 de dirhams et la limite du 30 juin 2021.",
+  "figures": {
+   "checkable": 4,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K09",
+  "index": 0,
+  "segment": "L’article 155 prévoit que les contribuables peuvent souscrire les déclarations par procédés électroniques, selon les conditions fixées par arrêté. Il prévoit également que la télédéclaration est obligatoire pour toutes les entreprises à compter du 1er janvier 2017 et, pour les contribuables soumis à l’impôt sur le revenu, pour les déclarations relatives à cet impôt.",
+  "quotes": [
+   "Les contribuables soumis à l'impôt peuvent souscrire auprès de l'Administration fiscale par procédés électroniques les déclarations visées au présent code et ce, dans les conditions fixées par arrêté du Ministre chargé des finances.",
+   "à compter du 1er janvier 2017 par toutes les entreprises, selon les modalités fixées par voie règlementaire",
+   "Les contribuables soumis à l'impôt sur le revenu, doivent souscrire auprès de l'administration fiscale, par procédé électronique, les déclarations prévues par le présent code en matière dudit impôt"
+  ],
+  "articles": [
+   "155",
+   "155",
+   "155"
+  ],
+  "judge": "partial",
+  "reason": "Les modalités et obligations sont reprises, mais B ne mentionne pas l’article 155.",
+  "figures": {
+   "checkable": 4,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K09",
+  "index": 1,
+  "segment": "Pour les droits d’enregistrement et de timbre, la formalité peut être effectuée électroniquement dans les conditions prévues. L’article 155 indique que les télédéclarations et formalités visées produisent les mêmes effets juridiques que les déclarations écrites et les formalités accomplies sur support papier.",
+  "quotes": [
+   "Pour les droits d'enregistrement et de timbre, la formalité peut également être accomplie par procédé électronique et ce, dans les conditions fixées par arrêté du ministre chargé des finances",
+   "Ces télédéclarations et cette formalité produisent les mêmes effets juridiques que :\n- les déclarations souscrites par écrit sur ou d'après un imprimé-modèle de l'administration et prévues par le présent code ;\n- la formalité d'enregistrement et de timbre accomplie sur les actes établis sur support papier"
+  ],
+  "articles": [
+   "155",
+   "155"
+  ],
+  "judge": "partial",
+  "reason": "Le contenu est repris, mais le numéro « 155 » n’apparaît pas dans B.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K09",
+  "index": 2,
+  "segment": "Le non-respect des obligations de télédéclaration prévues à l’article 155 entraîne une majoration de 1 % sur les droits dus ou qui auraient été dus en l’absence d’exonération ; celle-ci ne peut être inférieure à mille dirhams.",
+  "quotes": [
+   "Une majoration de 1% est applicable sur les droits dus ou qui auraient été dus en l'absence d'exonération, en cas de non respect des obligations de télédéclaration prévues à l'article 155 ci-dessus.",
+   "Le montant de la majoration précitée ne peut être inférieur à mille (1 000) dirhams."
+  ],
+  "articles": [
+   "187 bis",
+   "187 bis"
+  ],
+  "judge": "supported",
+  "reason": "B reprend la majoration de 1 %, son application et le minimum de 1 000 dirhams.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K09",
+  "index": 3,
+  "segment": "Les extraits mentionnent aussi des obligations particulières : les personnes non résidentes visées à l’article 115 bis doivent notamment s’enregistrer sur la plateforme dédiée et y déclarer leur chiffre d’affaires selon le délai prévu ; les sociétés et personnes physiques visées à l’article 267 doivent également souscrire par procédé électronique les déclarations décrites à l’article 270.",
+  "quotes": [
+   "doit s'enregistrer sur la plateforme électronique dédiée à cet effet et obtenir un identifiant fiscal.",
+   "Elle doit également souscrire, sur ladite plateforme, avant l'expiration du premier mois de chaque trimestre",
+   "Les sociétés visées à l'article 267 ci-dessus doivent souscrire une déclaration, par procédé électronique",
+   "Les personnes physiques visées à l'article 267 ci-dessus doivent souscrire une déclaration, par procédé électronique"
+  ],
+  "articles": [
+   "115 bis",
+   "115 bis",
+   "270",
+   "270"
+  ],
+  "judge": "partial",
+  "reason": "B appuie l’enregistrement et les déclarations électroniques, mais ne mentionne pas « 115 bis » ni « 270 ».",
+  "figures": {
+   "checkable": 6,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K11",
+  "index": 0,
+  "segment": "La taxe sur les contrats d’assurances est une taxe spéciale applicable aux contrats d’assurances passés par les entreprises d’assurances et de réassurance, ainsi qu’aux actes ayant exclusivement pour objet leur formation, leur modification ou leur résiliation amiable.",
+  "quotes": [
+   "Les contrats d'assurances passés par les entreprises d'assurances et de réassurance ainsi que tous actes ayant exclusivement pour objet la formation, la modification ou la résiliation amiable desdits contrats, sont soumis, à une taxe spéciale, dite « taxe sur les contrats d'assurances »."
+  ],
+  "articles": [
+   "280"
+  ],
+  "judge": "supported",
+  "reason": "B établit la taxe spéciale et reprend les contrats et actes concernés.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K11",
+  "index": 1,
+  "segment": "Dans le Code, les contrats d’assurances comprennent ceux établis par les entreprises d’assurances et de réassurance, ainsi que les contrats d’assurances Takaful établis par les entreprises d’assurances et de réassurance Takaful pour le compte du fonds d’assurances Takaful.",
+  "quotes": [
+   "- contrats d'assurances, les contrats d'assurances établis par les entreprises d'assurances et de réassurance ainsi que les contrats d'assurances Takaful, établis par les entreprises d'assurances et de réassurance Takaful pour le compte du fonds d'assurances Takaful ;"
+  ],
+  "articles": [
+   "280"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les contrats d’assurance et les contrats Takaful décrits dans A.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "M01",
+  "index": 0,
+  "segment": "La différence indiquée par les extraits tient au droit à déduction : l’article 91 regroupe les « Exonérations sans droit à déduction », tandis que l’article 92 regroupe les « Exonérations avec droit à déduction ». Les extraits donnent des exemples d’opérations ou de biens relevant de ces catégories, mais ne précisent pas davantage le fonctionnement concret de la déduction.",
+  "quotes": [
+   "Exonérations sans droit à déduction",
+   "Exonérations avec droit à déduction",
+   "E) Les opérations de ventes portant sur :",
+   "4°- les engrais."
+  ],
+  "articles": [
+   "91",
+   "92",
+   "91",
+   "92"
+  ],
+  "judge": "partial",
+  "reason": "Les intitulés sont repris, mais les numéros d’articles « 91 » et « 92 » manquent dans B.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [
+    "91",
+    "92"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M07",
+  "index": 0,
+  "segment": "L’auto-entrepreneur doit souscrire une déclaration d’existence auprès de l’organisme désigné à cet effet.",
+  "quotes": [
+   "Les contribuables soumis à l'impôt sur le revenu selon le régime de l'auto-entrepreneur prévu à l'article 42 bis ci-dessus, doivent souscrire une déclaration d'existence auprès de l'organisme désigné à cet effet conformément à la législation et la réglementation en vigueur, et dans les mêmes conditions visées au IV ci-dessus."
+  ],
+  "articles": [
+   "148"
+  ],
+  "judge": "partial",
+  "reason": "B vise les contribuables soumis à l’impôt sur le revenu sous ce régime, pas tous les auto-entrepreneurs.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "M07",
+  "index": 1,
+  "segment": "Il doit déclarer son chiffre d’affaires encaissé mensuellement ou trimestriellement, selon l’option formulée, et effectuer la déclaration ainsi que le versement dans les délais prévus : avant la fin du mois suivant le mois d’encaissement, ou avant la fin du mois suivant le trimestre d’encaissement.",
+  "quotes": [
+   "Le contribuable soumis à l'impôt sous le régime de l'auto-entrepreneur prévu à l'article 42 bis ci-dessus est tenu de déclarer, selon l'option formulée, mensuellement ou trimestriellement son chiffre d'affaires encaissé",
+   "▪ mensuellement : avant la fin du mois qui suit le mois au cours duquel le chiffre d'affaires a été encaissé ;\n▪ trimestriellement : avant la fin du mois qui suit le trimestre au cours duquel le chiffre d'affaires a été encaissé."
+  ],
+  "articles": [
+   "82 bis",
+   "82 bis"
+  ],
+  "judge": "partial",
+  "reason": "Les modalités et délais de déclaration sont présents, mais le versement n’est pas mentionné.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "M07",
+  "index": 2,
+  "segment": "Les télédéclarations sont possibles auprès de l’organisme désigné et produisent les mêmes effets juridiques que les déclarations écrites.",
+  "quotes": [
+   "Les contribuables exerçant une activité en tant qu'auto-entrepreneur tel que défini à l'article 42 bis ci-dessus, peuvent souscrire auprès de l'organisme visé à l'article 82 bis ci-dessus, par procédé électronique les déclarations prévues au présent code.\nCes télédéclarations produisent les mêmes effets juridiques que les déclarations souscrites par écrit sur ou d'après un imprimé-modèle de l'administration et prévues par le présent code."
+  ],
+  "articles": [
+   "155"
+  ],
+  "judge": "supported",
+  "reason": "B confirme la télédéclaration auprès de l’organisme désigné et ses mêmes effets juridiques.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "M07",
+  "index": 3,
+  "segment": "L’option pour ce régime est subordonnée à l’adhésion au régime de sécurité sociale prévu par la législation en vigueur.",
+  "quotes": [
+   "B- Le contribuable est tenu d'adhérer au régime de sécurité sociale prévu par la législation en vigueur."
+  ],
+  "articles": [
+   "42 ter"
+  ],
+  "judge": "partial",
+  "reason": "B impose l’adhésion, mais ne précise pas que l’option pour le régime y est subordonnée.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "M07",
+  "index": 4,
+  "segment": "Les personnes physiques exerçant une activité professionnelle en tant qu’auto-entrepreneurs sont soumises à l’impôt sur le revenu calculé en appliquant au chiffre d’affaires annuel encaissé l’un des taux visés à l’article 73-III.",
+  "quotes": [
+   "Les personnes physiques exerçant une activité professionnelle, à titre individuel en tant qu'auto-entrepreneurs conformément à la législation et la réglementation en vigueur, sont soumises à l'impôt sur le revenu en appliquant au chiffre d'affaires annuel encaissé l'un des taux visés à l'article 73-III ci-dessous."
+  ],
+  "articles": [
+   "42 bis"
+  ],
+  "judge": "supported",
+  "reason": "B confirme l’imposition sur le chiffre d’affaires annuel encaissé selon l’un des taux de l’article 73-III.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M08",
+  "index": 0,
+  "segment": "Le profit foncier imposable est déterminé en calculant la différence entre le prix de cession, diminué le cas échéant des frais de cession, et le prix d’acquisition augmenté des frais d’acquisition. Les frais de cession comprennent notamment les annonces publicitaires, le courtage et l’établissement d’actes, lorsqu’ils sont normalement à la charge du cédant et dûment justifiés.",
+  "quotes": [
+   "Le profit net imposable est égal à la différence entre le prix de cession diminué, le cas échéant, des frais de cession et le prix d'acquisition augmenté des frais d'acquisition.",
+   "Les frais de cession s'entendent des frais d'annonces publicitaires, des frais de courtage et des frais d'établissement d'actes, normalement à la charge du cédant, ainsi que des indemnités d'éviction, dûment justifiés"
+  ],
+  "articles": [
+   "65",
+   "65"
+  ],
+  "judge": "partial",
+  "reason": "La formule et les frais cités sont établis, mais B ne précise pas qu’il s’agit du profit foncier.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "M08",
+  "index": 1,
+  "segment": "Le prix de cession correspond au prix de vente ou à la valeur estimative déclarée ou reconnue par les parties dans le contrat, ou à celle déterminée selon l'article 224. Le prix d’acquisition est augmenté des frais d’acquisition, des dépenses d’investissement réalisés ainsi que de certains intérêts ou rémunérations payés par le cédant. Les frais d’acquisition sont évalués forfaitairement à 15 % du prix d’acquisition, sauf si le contribuable justifie un montant supérieur. Le prix ainsi augmenté est réévalué au moyen du coefficient correspondant à l’année d’acquisition.",
+  "quotes": [
+   "Le prix de cession s'entend du prix de vente ou de la valeur estimative déclarée ou reconnue par les ou l'une des parties dans le contrat ou celle déterminée selon l'article 224 ci-dessous.",
+   "II.- le prix d'acquisition est augmenté des frais d'acquisition, des dépenses d'investissements réalisés, ainsi que des intérêts ou de la rémunération convenue d'avance ou de la marge locative",
+   "Ils sont évalués forfaitairement à 15% du prix d'acquisition, sauf dans le cas où le contribuable peut justifier que ces frais s'élèvent à un montant supérieur.",
+   "Le prix d'acquisition, augmenté comme il est dit ci-dessus, est réévalué en multipliant ce prix par le coefficient correspondant à l'année d'acquisition, calculé par l'administration sur la base de l'indice national du coût de la vie."
+  ],
+  "articles": [
+   "65",
+   "65",
+   "65",
+   "65"
+  ],
+  "judge": "partial",
+  "reason": "Le B ne précise pas que les intérêts ou rémunérations sont « payés par le cédant ».",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M08",
+  "index": 2,
+  "segment": "Après la cession, le contribuable souscrit sa déclaration et procède, le cas échéant, au paiement de l’impôt sur la base des éléments de l’attestation de liquidation, conformément aux articles 83 et 173. L’extrait indique que, dans ce cas, il est dispensé du contrôle fiscal en matière d’impôt sur le revenu au titre des profits fonciers.",
+  "quotes": [
+   "Après cession, si le contribuable souscrit sa déclaration et procède, le cas échéant, au paiement de l'impôt sur la base des éléments de l'attestation de liquidation précitée, conformément aux dispositions des articles 83 et 173 ci-dessus, il sera dispensé du contrôle fiscal en matière d'impôt sur le revenu au titre des profits fonciers."
+  ],
+  "articles": [
+   "234 quinquies"
+  ],
+  "judge": "supported",
+  "reason": "Tous les éléments de A figurent dans B.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M08",
+  "index": 3,
+  "segment": "Avant la cession, le contribuable peut demander un avis préalable à l’administration sur les éléments de détermination du profit net imposable, le montant de l’impôt ou le droit à l’exonération. La demande doit être déposée par voie électronique dans les trente jours suivant la date du compromis de vente ; la réponse doit être communiquée dans les soixante jours suivant la réception de la demande et reste valable six mois.",
+  "quotes": [
+   "Les contribuables soumis à l'impôt sur le revenu au titre des profits fonciers peuvent demander à l'administration fiscale un avis préalable concernant les éléments de détermination du profit foncier net imposable et le montant de l'impôt correspondant ou, le cas échéant, concernant le droit au bénéfice de l'exonération dudit impôt.",
+   "Cette demande doit être souscrite, par voie électronique selon un modèle établi par l'administration, dans les trente (30) jours suivant la date du compromis de vente",
+   "La réponse de l'administration qui vaut attestation de liquidation de l'impôt ou d'exonération doit être communiquée au demandeur dans un délai de soixante (60) jours suivant la date de la réception de la demande précitée. Elle demeure valable pour une période de six (6) mois."
+  ],
+  "articles": [
+   "234 quinquies",
+   "234 quinquies",
+   "234 quinquies"
+  ],
+  "judge": "partial",
+  "reason": "Le B ne précise pas que la demande doit être faite « avant la cession ».",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "M09",
+  "index": 0,
+  "segment": "Les coopératives et leurs unions légalement constituées peuvent bénéficier d’une exonération totale de l’impôt sur les sociétés si leurs statuts, leur fonctionnement et leurs opérations sont conformes à la législation et à la réglementation qui régissent leur catégorie. L’exonération est accordée dans les conditions prévues à l’article 7.",
+  "quotes": [
+   "Sont totalement exonérés de l'impôt sur les sociétés :",
+   "9°- les coopératives et leurs unions légalement constituées dont les statuts, le fonctionnement et les opérations sont reconnus conformes à la législation et à la réglementation en vigueur régissant la catégorie à laquelle elles appartiennent.\nCette exonération est accordée dans les conditions prévues à l'article 7-I ci-après ;"
+  ],
+  "articles": [
+   "6",
+   "6"
+  ],
+  "judge": "supported",
+  "reason": "Le B confirme l’exonération et renvoie aux conditions de l’article 7-I.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M09",
+  "index": 1,
+  "segment": "Les conditions de l’article 7-I sont remplies dans l’un ou l’autre des cas suivants : soit les activités se limitent à collecter des matières premières auprès des adhérents et à les commercialiser ; soit le chiffre d’affaires annuel est inférieur à dix millions (10.000.000) de dirhams hors taxe sur la valeur ajoutée, et la coopérative transforme des matières premières collectées auprès de ses adhérents ou des intrants avec des moyens de production similaires à ceux des entreprises industrielles soumises à l’IS, puis commercialise les produits transformés.",
+  "quotes": [
+   "A- des coopératives et leurs unions :\n- lorsque leurs activités se limitent à la collecte de matières premières auprès des adhérents et à leur commercialisation ;\n- ou lorsque leur chiffre d'affaires annuel est inférieur à dix millions (10.000.000)[^88] de dirhams hors taxe sur la valeur ajoutée, si elles exercent une activité de transformation de matières premières collectées auprès de leurs adhérents ou d'intrants à l'aide d'équipements, matériel et autres moyens de production similaires à ceux utilisés par les entreprises industrielles soumises à l'impôt sur les sociétés et de commercialisation des produits qu'elles ont transformés."
+  ],
+  "articles": [
+   "7"
+  ],
+  "judge": "supported",
+  "reason": "Les deux cas et le seuil de 10.000.000 dirhams figurent dans B.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M10",
+  "index": 0,
+  "segment": "Oui, les produits livrés et les prestations de services rendues à l’exportation par des assujettis sont exonérés de TVA avec bénéfice du droit à déduction. Cette exonération est subordonnée à la justification de l’exportation selon les modalités prévues pour les produits ou les services.",
+  "quotes": [
+   "Sont exonérés de la taxe sur la valeur ajoutée avec bénéfice du droit à déduction prévu à l'article 101 ci-dessous :",
+   "les produits livrés et les prestations de services rendues à l'exportation par les assujettis.",
+   "Le bénéfice de cette exonération est subordonné à la condition qu'il soit justifié de l'exportation :"
+  ],
+  "articles": [
+   "92",
+   "92",
+   "92"
+  ],
+  "judge": "partial",
+  "reason": "Le B ne précise pas les modalités de justification propres aux produits ou aux services.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "M10",
+  "index": 1,
+  "segment": "Un régime suspensif peut également être accordé, sur demande et dans la limite du chiffre d’affaires réalisé à l’exportation au cours de l’année écoulée, pour les marchandises, matières premières, emballages irrécupérables et services nécessaires aux opérations d’exportation, selon qu’il s’agit d’exportations de produits ou de services. Il ne s’agit donc pas d’un bénéfice automatique : l’article vise des entreprises autorisées et catégorisées remplissant les conditions applicables.",
+  "quotes": [
+   "Les entreprises exportatrices de produits peuvent, sur leur demande et dans la limite du montant du chiffre d'affaires réalisé au cours de l'année écoulée au titre de leurs opérations d'exportation, être autorisées à recevoir en suspension de la taxe sur la valeur ajoutée à l'intérieur, les marchandises, les matières premières, les emballages irrécupérables et les services nécessaires auxdites opérations",
+   "Les entreprises exportatrices de services peuvent sur leur demande et dans la limite du montant du chiffre d'affaires réalisé au cours de l'année écoulée au titre de leurs opérations d'exportation, être autorisées à recevoir en suspension de la taxe sur la valeur ajoutée à l'intérieur, les produits et les services nécessaires auxdites opérations",
+   "Bénéficient de ce régime, les entreprises catégorisées qui remplissent les conditions prévues par le décret pris pour l'application de la taxe sur la valeur ajoutée"
+  ],
+  "articles": [
+   "94",
+   "94",
+   "94"
+  ],
+  "judge": "supported",
+  "reason": "La demande, la limite du chiffre d’affaires, les biens ou services concernés et les conditions de catégorisation figurent dans B.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "M10",
+  "index": 2,
+  "segment": "Les conditions mentionnées dans le décret comprennent notamment une situation régulière au regard des déclarations et paiements concernés, une attestation de catégorisation, la justification du chiffre d’affaires réalisé à l’exportation au cours de l’année n-1, une demande au service local des impôts, ainsi qu’une comptabilité régulière et un compte matières.",
+  "quotes": [
+   "être en situation régulière vis à vis des déclarations et des paiements des impôts, droits et taxes prévus à l'article 164 du Code Général des Impôts, pour bénéficier desdits achats en suspension de la TVA et opérer, le cas échéant, le remboursement y afférent, et en conséquence présenter une attestation de catégorisation délivrée par l'administration fiscale;",
+   "justifier du chiffre d'affaires réalisé à l'exportation au cours de l'année n-1 ;",
+   "une demande sur ou d'après un imprimé établi par l'Administration et tenir une comptabilité régulière et un compte matières."
+  ],
+  "articles": [],
+  "judge": "partial",
+  "reason": "Les autres conditions sont reprises, mais B ne précise pas que la demande est adressée au service local des impôts.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "P01",
+  "index": 0,
+  "segment": "Oui, une société sans siège au Maroc est imposable sur les produits, bénéfices et revenus qui se rapportent à des biens qu’elle possède, à une activité qu’elle exerce ou à des opérations lucratives qu’elle réalise au Maroc, même à titre occasionnel. Elle est également imposable lorsque le droit d’imposition est attribué au Maroc par une convention tendant à éviter la double imposition.",
+  "quotes": [
+   "I.- Les sociétés, qu'elles aient ou non un siège au Maroc, sont imposables à raison de l'ensemble des produits, bénéfices et revenus :\n▪ se rapportant aux biens qu'elles possèdent, à l'activité qu'elles exercent et aux opérations lucratives qu'elles réalisent au Maroc, même à titre occasionnel ;\n▪ dont le droit d'imposition est attribué au Maroc en vertu des conventions tendant à éviter la double imposition en matière d'impôts sur le revenu."
+  ],
+  "articles": [
+   "5"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les critères d’imposition au Maroc, y compris les opérations occasionnelles et les conventions fiscales.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "P01",
+  "index": 1,
+  "segment": "En outre, les sociétés non résidentes sont imposables sur les produits bruts énumérés à l’article 15 qu’elles perçoivent en contrepartie de travaux exécutés ou de services rendus dans les conditions indiquées par l’article 5. L’extrait prévoit une exception lorsque les travaux ou services sont exécutés ou rendus au Maroc par une succursale ou un établissement marocain, sans intervention du siège étranger ; les rémunérations sont alors comprises dans le résultat fiscal de cette succursale ou de cet établissement.",
+  "quotes": [
+   "II.- Les sociétés n'ayant pas leur siège au Maroc, appelées « sociétés non résidentes » dans le présent code sont en outre, imposables à raison des produits bruts énumérés à l'article 15 ci-dessous qu'elles perçoivent en contrepartie de travaux qu'elles exécutent ou de services qu'elles rendent, soit pour le compte de leurs propres succursales ou leurs établissements au Maroc, soit pour le compte de personnes physiques ou morales indépendantes, domiciliées ou exerçant une activité au Maroc.\nToutefois, les dispositions de l'alinéa précédent ne sont pas applicables lorsque les travaux sont exécutés ou les services sont rendus au Maroc par une succursale ou un établissement au Maroc de la société non résidente, sans intervention du siège étranger. Les rémunérations perçues à ce titre sont comprises dans le résultat fiscal de la succursale ou de l'établissement qui est, dans ce cas, imposé comme une société de droit marocain."
+  ],
+  "articles": [
+   "5"
+  ],
+  "judge": "partial",
+  "reason": "L’exception et l’imposition sont reprises, mais B ne mentionne pas les conditions indiquées par l’article 5.",
+  "figures": {
+   "checkable": 4,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "P02",
+  "index": 0,
+  "segment": "Une personne physique est considérée comme ayant son domicile fiscal au Maroc si elle y a son foyer d’habitation permanent, si le centre de ses intérêts économiques s’y trouve, ou si la durée continue ou discontinue de ses séjours au Maroc dépasse 183 jours sur toute période de 365 jours. Les agents de l’État exerçant leurs fonctions ou chargés de mission à l’étranger sont également considérés comme ayant leur domicile fiscal au Maroc lorsqu’ils y sont exonérés de l’impôt personnel sur le revenu dans le pays où ils résident.",
+  "quotes": [
+   "II.- Au sens du présent code, une personne physique a son domicile fiscal au Maroc lorsqu'elle a au Maroc son foyer d'habitation permanent, le centre de ses intérêts économiques ou lorsque la durée continue ou discontinue de ses séjours au Maroc dépasse 183 jours pour toute période de 365 jours.\nSont considérés comme ayant leur domicile fiscal au Maroc les agents de l'Etat qui exercent leurs fonctions ou sont chargés de mission à l'étranger lorsqu'ils sont exonérés de l'impôt personnel sur le revenu dans le pays étranger où ils résident."
+  ],
+  "articles": [
+   "23"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les critères de domicile fiscal, le seuil de 183 jours et le cas des agents de l’État à l’étranger.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "P06",
+  "index": 0,
+  "segment": "Si l’imposition est déjà mise à votre charge, vous pouvez adresser une réclamation au directeur général des impôts ou à la personne qu’il a déléguée. Le délai est de six mois : à compter de l’expiration des délais prescrits en cas de paiement spontané, ou à compter de la date de mise en recouvrement en cas d’imposition par voie de rôle, état de produits ou ordre de recettes.",
+  "quotes": [
+   "Les contribuables qui contestent tout ou partie du montant des impôts, droits et taxes mis à leur charge doivent adresser, au directeur général des impôts ou à la personne déléguée par lui à cet effet, leurs réclamations :",
+   "a) en cas de paiement spontané de l'impôt, dans les six (6) mois qui suivent l'expiration des délais prescrits ;",
+   "b) en cas d'imposition par voie de rôle, état de produits ou ordre de recettes dans les six (6) mois suivant celui de la date de leur mise en recouvrement."
+  ],
+  "articles": [
+   "235",
+   "235",
+   "235"
+  ],
+  "judge": "partial",
+  "reason": "Le délai de six mois est établi, mais B indique « suivant celui de la date », et non un délai à compter de cette date.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "P06",
+  "index": 1,
+  "segment": "Après instruction, l’administration statue sur la réclamation. Si vous n’acceptez pas sa décision, ou si elle ne répond pas dans les trois mois suivant la réclamation, la procédure se poursuit conformément à l’article 243, dont le contenu n’est pas fourni ici.",
+  "quotes": [
+   "Après instruction par le service compétent, il est statué sur la réclamation par le ministre chargé des finances ou la personne déléguée par lui à cet effet.",
+   "Si le contribuable n'accepte pas la décision rendue par l'administration ou à défaut de réponse de celle-ci dans le délai de trois (3)[^1712] mois suivant la date de la réclamation, la procédure est poursuivie conformément aux dispositions de l'article 243 ci-après."
+  ],
+  "articles": [
+   "235",
+   "235"
+  ],
+  "judge": "supported",
+  "reason": "Les délais, conditions et renvoi à l’article 243 figurent dans B.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [
+    "243"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "P06",
+  "index": 2,
+  "segment": "La réclamation n’empêche pas le recouvrement immédiat des sommes exigibles. L’extrait prévoit une restitution totale ou partielle après décision ou jugement, s’il y a lieu.",
+  "quotes": [
+   "La réclamation ne fait pas obstacle au recouvrement immédiat des sommes exigibles et, s'il y a lieu, à l'engagement de la procédure de recouvrement forcé, sous réserve de restitution totale ou partielle desdites sommes après décision ou jugement."
+  ],
+  "articles": [
+   "235"
+  ],
+  "judge": "supported",
+  "reason": "B confirme le recouvrement immédiat et la restitution totale ou partielle après décision ou jugement.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "P06",
+  "index": 3,
+  "segment": "Si vous êtes encore dans une procédure de rectification, l’extrait de l’article 220 prévoit un délai de trente jours pour présenter vos observations après réception de la notification. Si l’administration rejette tout ou partie de vos observations, vous pouvez saisir la commission compétente selon le cas dans les trente jours suivant la réception de la deuxième lettre de notification.",
+  "quotes": [
+   "L'administration[^1499] invite les contribuables à produire leurs observations dans un délai de trente (30) jours suivant la date de réception de la lettre de notification.",
+   "dans un délai de trente (30) jours suivant la date de réception de cette deuxième lettre de notification."
+  ],
+  "articles": [
+   "220",
+   "220"
+  ],
+  "judge": "partial",
+  "reason": "B confirme les délais de trente jours, mais ne précise pas le rejet des observations ni la saisine de la commission.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "P06",
+  "index": 4,
+  "segment": "Pour la procédure accélérée décrite à l’article 221, l’extrait indique également un délai de trente jours pour contester les bases devant la commission compétente, à compter de la réception de la deuxième lettre de notification.",
+  "quotes": [
+   "dans un délai de trente (30) jours suivant la date de réception de la deuxième lettre de notification."
+  ],
+  "articles": [
+   "221"
+  ],
+  "judge": "partial",
+  "reason": "B donne le délai de trente jours après la deuxième lettre, mais ne mentionne ni l’article 221 ni la contestation devant la commission.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "P06",
+  "index": 5,
+  "segment": "Les décisions des commissions visées à l’article 242 peuvent être contestées par voie judiciaire dans les soixante jours suivant leur notification. Pour les impositions établies dans le cadre des procédures des articles 221 ou 224, l’extrait prévoit également un délai de soixante jours suivant la notification de la décision de la commission compétente.",
+  "quotes": [
+   "peuvent être contestées par l'administration[^1726] et le contribuable, par voie judiciaire, dans le délai de soixante (60) jours suivant la date de notification des décisions desdites commissions[^1727].",
+   "Les rectifications des impositions établies dans le cadre de la procédure prévue à l'article 221 ou 224 ci-dessus peuvent être contestées, par voie judiciaire, dans les soixante (60) jours suivant la date de notification de la décision émise, selon le cas, par la commission locale de taxation[^1732], la commission régionale du recours fiscal[^1733] ou par la commission nationale du recours fiscal."
+  ],
+  "articles": [
+   "242",
+   "242"
+  ],
+  "judge": "partial",
+  "reason": "B confirme les délais de soixante jours, mais ne mentionne pas l’article 242.",
+  "figures": {
+   "checkable": 5,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "P06",
+  "index": 6,
+  "segment": "L’extrait précise que le recours judiciaire ne peut pas être intenté en même temps que le recours devant la commission nationale du recours fiscal.",
+  "quotes": [
+   "Le recours par voie judiciaire ne peut être intenté en même temps que le recours devant la commission nationale du recours fiscal[^1636]."
+  ],
+  "articles": [
+   "226"
+  ],
+  "judge": "supported",
+  "reason": "B énonce la même interdiction de recours simultanés.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "P11",
+  "index": 0,
+  "segment": "Pour les assujettis, les produits livrés à l’exportation et les prestations de services rendues à l’exportation sont exonérés de TVA avec bénéfice du droit à déduction. L’exonération concerne la dernière vente ou prestation réalisée au Maroc qui a pour effet direct et immédiat de réaliser l’exportation.",
+  "quotes": [
+   "I.- Sont exonérés de la taxe sur la valeur ajoutée avec bénéfice du droit à déduction prévu à l'article 101 ci-dessous :\n1°- les produits livrés et les prestations de services rendues à l'exportation par les assujettis.",
+   "L'exonération s'applique à la dernière vente effectuée et à la dernière prestation de service rendue sur le territoire du Maroc et ayant pour effet direct et immédiat de réaliser l'exportation elle-même."
+  ],
+  "articles": [
+   "92",
+   "92"
+  ],
+  "judge": "supported",
+  "reason": "B établit l’exonération avec droit à déduction et vise la dernière vente ou prestation au Maroc réalisant l’exportation.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "P11",
+  "index": 1,
+  "segment": "L’exonération est subordonnée à la justification de l’exportation : pour les produits, par la production de documents qui les accompagnent ; pour les services, notamment par la facture au nom du client à l’étranger et les pièces justificatives de règlement en devises dûment visées par l’organisme compétent, ou tout autre document en tenant lieu.",
+  "quotes": [
+   "Le bénéfice de cette exonération est subordonné à la condition qu'il soit justifié de l'exportation :\n- des produits par la production des titres de transport, bordereaux, feuilles de gros, récépissés de douane ou autres documents qui accompagnent les produits exportés ;\n- des services par la production de la facture établie au nom du client à l'étranger et des pièces justificatives de règlement en devises dûment visées par l'organisme compétent ou tout autre document en tenant lieu."
+  ],
+  "articles": [
+   "92"
+  ],
+  "judge": "supported",
+  "reason": "B précise les justificatifs des produits et des services, dont la facture, le règlement en devises et tout document équivalent.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "P12",
+  "index": 0,
+  "segment": "Les sociétés visées par la règle doivent déposer leur déclaration de résultat fiscal dans les trois mois qui suivent la clôture de chaque exercice comptable.",
+  "quotes": [
+   "Les sociétés qu'elles soient imposables à l'impôt sur les sociétés ou qu'elles en soient exonérées, à l'exception des sociétés non résidentes visées au II et III [^165] du présent article, doivent adresser à l'inspecteur des impôts du lieu de leur siège social ou de leur principal établissement au Maroc, dans les trois (3) mois qui suivent la date de clôture de chaque exercice comptable, une déclaration de leur résultat fiscal établie sur ou d'après un imprimé - modèle de l'administration."
+  ],
+  "articles": [
+   "20"
+  ],
+  "judge": "supported",
+  "reason": "B prévoit le dépôt de la déclaration du résultat fiscal dans les trois mois suivant la clôture de l’exercice.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "P12",
+  "index": 1,
+  "segment": "Si une société ne dépose pas la déclaration dans le délai prescrit, elle est d’abord invitée par lettre à la déposer dans les trente jours suivant la réception de cette lettre.",
+  "quotes": [
+   "il est invité, par lettre notifiée, dans les formes prévues à l'article 219 ci-dessus, à déposer ou à compléter sa déclaration ou son acte ou à verser les retenues effectuées ou qui auraient dû être retenues dans le délai de trente (30) jours suivant la date de réception de ladite lettre.",
+   "la déclaration du résultat fiscal prévue aux articles 20 et 150 ci-dessus ;"
+  ],
+  "articles": [
+   "228",
+   "228"
+  ],
+  "judge": "supported",
+  "reason": "B prévoit une invitation à déposer la déclaration dans les trente jours suivant la réception de la lettre.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "P12",
+  "index": 2,
+  "segment": "Si elle ne dépose toujours pas sa déclaration dans ce délai, l’administration l’informe des bases qu’elle a évaluées et sur lesquelles la société sera imposée d’office si elle ne dépose pas sa déclaration dans un deuxième délai de trente jours suivant la réception de cette lettre d’information.",
+  "quotes": [
+   "Si le contribuable ne dépose pas ou ne complète pas sa déclaration ou son acte ou ne verse pas les retenues à la source précitées dans le délai de trente (30) jours prévu ci-dessus, l'administration l'informe, dans les formes prévues à l'article 219 ci-dessus des bases qu'elle a évaluées et sur lesquelles le contribuable sera imposé d'office ou des droits d'enregistrement, qui seront établis, si ce dernier ne dépose pas ou ne complète pas sa déclaration ou son acte dans un deuxième délai de trente (30) jours suivant la date de réception de ladite lettre d'information."
+  ],
+  "articles": [
+   "228"
+  ],
+  "judge": "supported",
+  "reason": "B mentionne les bases évaluées et un deuxième délai de trente jours à compter de la réception de la lettre d’information.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "P12",
+  "index": 3,
+  "segment": "En l’absence de dépôt à l’issue du deuxième délai, les droits résultant de cette taxation d’office, ainsi que les majorations, amendes et pénalités applicables, sont émis par voie de rôle, état de produits ou ordre de recettes.",
+  "quotes": [
+   "Les droits résultant de cette taxation d'office, ainsi que les majorations, amendes et pénalités y afférentes sont émis par voie de rôle, état de produits ou ordre de recettes"
+  ],
+  "articles": [
+   "228"
+  ],
+  "judge": "partial",
+  "reason": "B confirme l’émission des droits et pénalités, mais ne précise pas la condition d’absence de dépôt à l’issue du deuxième délai.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "P13",
+  "index": 0,
+  "segment": "Oui. Les bénéfices provenant d’activités inhérentes à une exploitation d’un cycle de production animale peuvent être considérés comme des revenus agricoles, lorsque les produits sont destinés à l’alimentation humaine et/ou animale. Le texte inclut expressément l’apiculture ainsi que l’élevage de volailles, de bovins, d’ovins, de caprins, de camélidés et d’équins.",
+  "quotes": [
+   "Sont considérés comme revenus agricoles, les bénéfices réalisés par un agriculteur et/ou éleveur et provenant de toute activité inhérente à l'exploitation d'un cycle de production végétale et/ou animale dont les produits sont destinés à l'alimentation humaine et/ou animale, ainsi que des activités de traitement desdits produits à l'exception des activités de transformation réalisées par des moyens industriels.",
+   "Au sens du présent code, est considérée comme production animale celle relative à l'apiculture[^286], à l'élevage de volailles[^287], des bovins, ovins, caprins, camélidés et équins[^288]."
+  ],
+  "articles": [
+   "46",
+   "46"
+  ],
+  "judge": "supported",
+  "reason": "Les revenus agricoles, la destination alimentaire et les catégories d’élevage citées figurent dans B.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "S01",
+  "index": 0,
+  "segment": "Le taux normal de l’impôt sur les sociétés est de 20 %. Le taux est de 35 % pour les sociétés dont le bénéfice net est égal ou supérieur à 100 000 000 dirhams, sous réserve des exclusions prévues par l’article. Un taux de 40 % est prévu pour certaines entités, notamment les établissements de crédit et organismes assimilés.",
+  "quotes": [
+   "A.- 20%",
+   "B.- 35%[^150], en ce qui concerne les sociétés dont le montant du bénéfice net est égal ou supérieur à cent millions (100 000 000) dirhams, à l'exclusion :",
+   "C.- 40%[^152], en ce qui concerne les établissements de crédit et organismes assimilés, Bank Al Maghrib, la Caisse de dépôt et de gestion et les entreprises[^153] d'assurances et de réassurance."
+  ],
+  "articles": [
+   "19",
+   "19",
+   "19"
+  ],
+  "judge": "partial",
+  "reason": "Les taux et le seuil sont présents, mais « normal » et « impôt sur les sociétés » ne figurent pas dans B.",
+  "figures": {
+   "checkable": 4,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S02",
+  "index": 0,
+  "segment": "Le taux indiqué est de 35 % lorsque le bénéfice net est égal ou supérieur à 100 000 000 dirhams, sous réserve des exclusions prévues par le texte.",
+  "quotes": [
+   "B.- 35%[^150], en ce qui concerne les sociétés dont le montant du bénéfice net est égal ou supérieur à cent millions (100 000 000) dirhams"
+  ],
+  "articles": [
+   "19"
+  ],
+  "judge": "partial",
+  "reason": "Le taux et le seuil sont présents, mais les « exclusions » ne figurent pas dans l’extrait B.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S02",
+  "index": 1,
+  "segment": "L’extrait prévoit toutefois un taux de 40 % pour certains établissements et entreprises, notamment les établissements de crédit et organismes assimilés.",
+  "quotes": [
+   "C.- 40%[^152], en ce qui concerne les établissements de crédit et organismes assimilés, Bank Al Maghrib, la Caisse de dépôt et de gestion et les entreprises[^153] d'assurances et de réassurance."
+  ],
+  "articles": [
+   "19"
+  ],
+  "judge": "supported",
+  "reason": "B indique le taux de 40 % pour les établissements de crédit et organismes assimilés.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S03",
+  "index": 0,
+  "segment": "Le taux de l’impôt sur les sociétés applicable aux établissements de crédit est de 40 %.",
+  "quotes": [
+   "C.- 40%[^152], en ce qui concerne les établissements de crédit et organismes assimilés, Bank Al Maghrib, la Caisse de dépôt et de gestion et les entreprises[^153] d'assurances et de réassurance."
+  ],
+  "articles": [
+   "19"
+  ],
+  "judge": "partial",
+  "reason": "B indique 40 % pour les établissements de crédit, mais ne précise pas qu’il s’agit de l’impôt sur les sociétés.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S06",
+  "index": 0,
+  "segment": "Le taux normal de la taxe sur la valeur ajoutée est de 20 %.",
+  "quotes": [
+   "A.- 20 %"
+  ],
+  "articles": [
+   "99"
+  ],
+  "judge": "partial",
+  "reason": "B indique 20 %, mais ne précise ni la TVA ni que ce taux est « normal ».",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S07",
+  "index": 0,
+  "segment": "Le taux de TVA applicable aux opérations d’hébergement et de restauration est de 10 %, avec droit à déduction.",
+  "quotes": [
+   "B.- 10 % :\n1° - avec droit à déduction pour :\n▪ les opérations d'hébergement et de restauration"
+  ],
+  "articles": [
+   "99"
+  ],
+  "judge": "supported",
+  "reason": "Le taux de 10 % et le droit à déduction pour l’hébergement et la restauration figurent dans B.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S11",
+  "index": 0,
+  "segment": "En règle générale, la société doit déposer sa déclaration de résultat fiscal dans les trois mois qui suivent la date de clôture de chaque exercice comptable. L’extrait prévoit des règles particulières pour certaines sociétés non résidentes.",
+  "quotes": [
+   "Les sociétés qu'elles soient imposables à l'impôt sur les sociétés ou qu'elles en soient exonérées, à l'exception des sociétés non résidentes visées au II et III [^165] du présent article, doivent adresser à l'inspecteur des impôts du lieu de leur siège social ou de leur principal établissement au Maroc, dans les trois (3) mois qui suivent la date de clôture de chaque exercice comptable, une déclaration de leur résultat fiscal établie sur ou d'après un imprimé - modèle de l'administration."
+  ],
+  "articles": [
+   "20"
+  ],
+  "judge": "partial",
+  "reason": "Le délai et l’exception aux sociétés non résidentes figurent dans B, mais les règles particulières ne sont pas précisées.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "S12",
+  "index": 0,
+  "segment": "Pour une déclaration mensuelle déposée auprès du receveur, elle doit être déposée avant le vingt (20) de chaque mois. Pour une déclaration effectuée par procédé électronique, elle doit être souscrite avant l’expiration de chaque mois.",
+  "quotes": [
+   "Les contribuables imposés sous le régime de la déclaration mensuelle doivent déposer avant le vingt (20) de chaque mois auprès du receveur de l'administration fiscale, une déclaration du chiffre d'affaires réalisé au cours du mois précédent et verser, en même temps, la taxe correspondante.",
+   "Toutefois, pour les contribuables qui effectuent leur déclaration par procédé électronique prévue à l'article 155 ci-dessous, celle-ci doit être souscrite avant l'expiration de chaque mois[^737]."
+  ],
+  "articles": [
+   "110",
+   "110"
+  ],
+  "judge": "supported",
+  "reason": "Les deux échéances et leurs modalités de dépôt sont indiquées dans B.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S17",
+  "index": 0,
+  "segment": "L’avis de vérification doit être notifié au moins quinze jours avant la date fixée pour le contrôle.",
+  "quotes": [
+   "il est notifié au contribuable un avis de vérification, dans les formes prévues à l'article 219 ci-dessous, au moins (15) quinze jours avant la date fixée pour le contrôle."
+  ],
+  "articles": [
+   "212"
+  ],
+  "judge": "supported",
+  "reason": "B indique une notification au moins quinze jours avant la date fixée pour le contrôle.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "S19",
+  "index": 0,
+  "segment": "Le taux de la taxe spéciale sur le ciment est fixé à 0,15 dirham par kilogramme de ciment.",
+  "quotes": [
+   "Le taux de la taxe est fixé à 0,15 dirham par kilogramme de ciment."
+  ],
+  "articles": [
+   "295"
+  ],
+  "judge": "partial",
+  "reason": "Le taux et le kilogramme de ciment figurent dans B, mais le statut de « taxe spéciale » manque.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S22",
+  "index": 0,
+  "segment": "Pour la contribution professionnelle unique, le chiffre d’affaires annuel ne doit pas dépasser deux millions (2.000.000) de dirhams pour les activités commerciales, industrielles et artisanales, et cinq cent mille (500.000) dirhams pour les prestataires de services.",
+  "quotes": [
+   "le montant du chiffre d'affaires annuel réalisé ne doit pas dépasser les limites suivantes :\n- deux millions (2.000.000) de dirhams, pour les activités commerciales, industrielles et artisanales ;\n- cinq cent mille (500.000) dirhams, pour les prestataires de services."
+  ],
+  "articles": [
+   "41"
+  ],
+  "judge": "partial",
+  "reason": "Les seuils et catégories figurent dans B, mais la contribution professionnelle unique n’est pas mentionnée.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [
+    "2"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S22",
+  "index": 1,
+  "segment": "L’option reste valable tant que ces limites ne sont pas dépassées pendant deux années consécutives.",
+  "quotes": [
+   "L'option précitée reste valable tant que le chiffre d'affaires réalisé n'a pas dépassé pendant deux années consécutives les limites prévues ci-dessus."
+  ],
+  "articles": [
+   "41"
+  ],
+  "judge": "supported",
+  "reason": "B indique que l’option reste valable tant que les limites ne sont pas dépassées pendant deux années consécutives.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "S24",
+  "index": 0,
+  "segment": "En règle générale, le logement doit avoir été destiné à l’habitation principale depuis au moins cinq (5) ans au jour de la cession.",
+  "quotes": [
+   "le profit réalisé sur la cession d'un immeuble ou partie d'immeuble destiné à[^366] son habitation principale depuis au moins cinq (5)[^367] ans au jour de ladite cession"
+  ],
+  "articles": [
+   "63"
+  ],
+  "judge": "supported",
+  "reason": "B reprend la durée minimale de cinq ans et le jour de la cession.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S24",
+  "index": 1,
+  "segment": "Pour un logement social, la durée minimale indiquée est de quatre (4) ans au jour de la cession.",
+  "quotes": [
+   "le profit réalisé à l'occasion de la cession du logement social prévu à l'article 92-I-28° ci-dessous[^372], destiné[^373] par son propriétaire à son[^374] habitation principale depuis au moins quatre (4) ans au jour de ladite cession."
+  ],
+  "articles": [
+   "63"
+  ],
+  "judge": "supported",
+  "reason": "B indique quatre ans d’habitation principale au jour de la cession pour le logement social.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S26",
+  "index": 0,
+  "segment": "Le droit de timbre est liquidé sur deux bases : pour les projections dans les salles de spectacles cinématographiques, sur le montant brut du prix de la projection versé aux exploitants ; pour les annonces visuelles à la télévision ou sur tout autre type d’écran, sur le montant brut des redevances ou des factures perçu par les organismes chargés de la gestion ou de la vente des espaces publicitaires.",
+  "quotes": [
+   "1°- Le montant brut du prix de la projection versé aux exploitants des salles de spectacles cinématographiques ;",
+   "2°- Le montant brut des redevances ou des factures, perçu par les organismes publics ou privés chargés de la gestion ou de la vente des espaces publicitaires lorsque l'annonce visuelle[^1838] a lieu à la télévision ou sur tout autre type d'écran[^1839]."
+  ],
+  "articles": [
+   "251",
+   "251"
+  ],
+  "judge": "supported",
+  "reason": "B établit les deux bases de calcul et les montants bruts mentionnés.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "S28",
+  "index": 0,
+  "segment": "Le tarif est de cent (100) dirhams pour les billets de la classe économique et de quatre cents (400) dirhams pour la première classe/classe affaires.",
+  "quotes": [
+   "Le tarif de la taxe est fixé à cent (100) dirhams pour les billets de la classe économique et quatre cents (400) dirhams pour la première classe/classe affaires."
+  ],
+  "articles": [
+   "290"
+  ],
+  "judge": "supported",
+  "reason": "B confirme les tarifs de 100 et 400 dirhams pour les classes indiquées.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S29",
+  "index": 0,
+  "segment": "La contribution est déterminée selon un barème proportionnel fixé par unité de logement. Le tarif applicable dépend de la superficie couverte : jusqu’à 300 m², le logement est exonéré ; de 301 à 400 m², le tarif est de 60 dirhams par mètre carré ; de 401 à 500 m², il est de 100 dirhams par mètre carré ; au-delà de 500 m², il est de 150 dirhams par mètre carré.",
+  "quotes": [
+   "Le montant de la contribution sociale de solidarité sur les livraisons à soi-même de construction d'habitation personnelle est déterminé selon un barème proportionnel fixé, par unité de logement, comme suit [^1916]:",
+   "| Superficie couverte en mètre carré | Tarif en dirhams par mètre carré |\n|---|---|\n| Inférieure ou égale à 300 | exonéré |\n| 301 à 400 | 60 |\n| 401 à 500 | 100 |\n| Au-delà de 500 | 150 |"
+  ],
+  "articles": [
+   "275",
+   "275"
+  ],
+  "judge": "supported",
+  "reason": "B présente les mêmes tranches de superficie et tarifs, y compris l’exonération jusqu’à 300 m².",
+  "figures": {
+   "checkable": 8,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S29",
+  "index": 1,
+  "segment": "Par unité de logement, le texte entend un logement indivisible ayant fait l’objet d’une autorisation de construire.",
+  "quotes": [
+   "Par unité de logement, il faut entendre le logement indivisible ayant fait l'objet de délivrance d'une autorisation de construire."
+  ],
+  "articles": [
+   "275"
+  ],
+  "judge": "supported",
+  "reason": "B définit l’unité comme un logement indivisible ayant fait l’objet d’une autorisation de construire.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "S30",
+  "index": 0,
+  "segment": "Le taux de la contribution sociale de solidarité sur les bénéfices des entreprises de jeux de hasard est de 2%.",
+  "quotes": [
+   "La contribution précitée est calculée selon le taux de 2%."
+  ],
+  "articles": [
+   "300"
+  ],
+  "judge": "partial",
+  "reason": "Le taux de 2% figure dans B, mais la catégorie des entreprises de jeux de hasard n’y est pas précisée.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "T01",
+  "index": 0,
+  "segment": "Pour 2020, le cours du dollar américain est de 9,473 DH.",
+  "quotes": [
+   "Année: 2020; Devise: 1 Dollar américain; Cours en dirhams (DH): 9,473"
+  ],
+  "articles": [],
+  "judge": "supported",
+  "reason": "B indique pour 2020 un cours de 9,473 DH pour un dollar américain.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "T04",
+  "index": 0,
+  "segment": "Le taux des intérêts créditeurs applicable en 2019 est de 2,19%.",
+  "quotes": [
+   "Année: 2019; Taux: 2,19%"
+  ],
+  "articles": [],
+  "judge": "supported",
+  "reason": "B indique le taux de 2,19% pour l’année 2019.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "T05",
+  "index": 0,
+  "segment": "Le taux des intérêts créditeurs en 1997 était de 9%.",
+  "quotes": [
+   "Année: 1997; Taux: 9%"
+  ],
+  "articles": [],
+  "judge": "supported",
+  "reason": "B indique le taux de 9% pour l’année 1997.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "T06",
+  "index": 0,
+  "segment": "Le coefficient de réévaluation pour un bien acquis en 1990 et cédé en 2024 est 2,262.",
+  "quotes": [
+   "TABLEAU RELATIF AUX CŒFFICIENTS DE REEVALUATION DU PROFIT FONCIER FIXES PAR ARRETES DU MINISTRE DE L'ÉCONOMIE ET DES FINANCES POUR LES ANNEES 2015 A 2025 — Années: 1990; Cœfficients pour l'année 2015: 1,848; Cœfficients pour l'année 2016: 1,877; Cœfficients pour l'année 2017: 1,907; Cœfficients pour l'année 2018: 1,920; Cœfficients pour l'année 2019: 1,956; Cœfficients pour l'année 2020: 1,960; Cœfficients pour l'année 2021: 1,973; Cœfficients pour l'année 2022: 2,000; Cœfficients pour l'année 2023: 2,132; Cœfficients pour l'année 2024: 2,262; Cœfficients pour l'année 2025: 2,282"
+  ],
+  "articles": [],
+  "judge": "supported",
+  "reason": "B associe à l’année d’acquisition 1990 le coefficient 2,262 pour l’année 2024.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "X04",
+  "index": 0,
+  "segment": "L'article 42 est abrogé. Article 6 de la loi de finances n° 65-20 pour l'année budgétaire 2021.",
+  "quotes": [
+   "Article 6 de la loi de finances n° 65-20 pour l'année budgétaire 2021"
+  ],
+  "articles": [
+   "42"
+  ],
+  "judge": "partial",
+  "reason": "B reprend la référence à l’article 6, mais ne mentionne pas que l’article 42 est abrogé.",
+  "figures": {
+   "checkable": 7,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "X06",
+  "index": 0,
+  "segment": "L'article 212 bis est abrogé. Article 6 de la loi de finances n° 100-14 pour l'année budgétaire 2015.",
+  "quotes": [
+   "Article 6 de la loi de finances n° 100-14 pour l'année budgétaire 2015"
+  ],
+  "articles": [
+   "212 bis"
+  ],
+  "judge": "partial",
+  "reason": "B reprend la référence à l’article 6, mais ne mentionne pas que l’article 212 bis est abrogé.",
+  "figures": {
+   "checkable": 7,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "X08",
+  "index": 0,
+  "segment": "Le taux de la taxe sur la valeur ajoutée est fixé à[^655] :\nA.- 20 %[^656] ;\nB.- 10 % :",
+  "quotes": [
+   "Le taux de la taxe sur la valeur ajoutée est fixé à[^655] :\nA.- 20 %[^656] ;\nB.- 10 % :"
+  ],
+  "articles": [
+   "99"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les taux de 20 % et 10 % indiqués dans A.",
+  "figures": {
+   "checkable": 4,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "X08",
+  "index": 1,
+  "segment": "L’extrait de l’article 99 ne prévoit pas de taux de 25 % : il indique 20 % et 10 %.",
+  "quotes": [
+   "A.- 20 %[^656] ;\nB.- 10 % :"
+  ],
+  "articles": [
+   "99"
+  ],
+  "judge": "partial",
+  "reason": "Les taux de 20 % et 10 % figurent dans B, mais l’attribution à l’article 99 manque.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [
+    "25%",
+    "99"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "X11",
+  "index": 0,
+  "segment": "Les extraits fournis ne prévoient pas de taux d’impôt sur les sociétés de 50 %. L’article 19 indique notamment des taux de 20 %, 35 % et 40 % selon les cas.",
+  "quotes": [
+   "A.- 20% [^149];",
+   "B.- 35%[^150], en ce qui concerne les sociétés dont le montant du bénéfice net est égal ou supérieur à cent millions (100 000 000) dirhams",
+   "C.- 40%[^152], en ce qui concerne les établissements de crédit et organismes assimilés, Bank Al Maghrib, la Caisse de dépôt et de gestion et les entreprises[^153] d'assurances et de réassurance."
+  ],
+  "articles": [
+   "19",
+   "19",
+   "19"
+  ],
+  "judge": "partial",
+  "reason": "B contient les taux de 20 %, 35 % et 40 %, mais ne précise ni l’article 19 ni l’impôt sur les sociétés.",
+  "figures": {
+   "checkable": 5,
+   "missing": 0,
+   "negated_skipped": [
+    "50%"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "X11",
+  "index": 1,
+  "segment": "La mention de 50 % dans les extraits concerne une réduction d’impôt pour certaines sociétés introduisant leurs titres en bourse, et non un taux d’imposition.",
+  "quotes": [
+   "50% pour les sociétés qui introduisent leurs titres en bourse par augmentation de capital d'au moins 20% avec abandon du droit préférentiel de souscription, destinée à être diffusée dans le public concomitamment à l'introduction en bourse desdites sociétés."
+  ],
+  "articles": [
+   "6"
+  ],
+  "judge": "partial",
+  "reason": "B mentionne les sociétés introduisant leurs titres en bourse et 50 %, mais pas une réduction d’impôt ni l’absence d’un taux d’imposition.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ }
+]

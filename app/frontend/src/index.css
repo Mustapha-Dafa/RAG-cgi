@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* The two globals the components rely on: a readable French body font and a visible focus
+   ring everywhere (keyboard accessibility is a requirement, not a preference). */
+:root {
+  color-scheme: light dark;
+  font-family: ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+:focus-visible {
+  outline: 2px solid theme(--color-sky-500);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

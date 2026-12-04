@@ -1,0 +1,84 @@
+{
+  "_comment": [
+    "Regression gate thresholds for eval/regression_gate.py.",
+    "Each entry is a dotted path into eval/reports/eval_metrics_<split>.json, a comparison",
+    "operator and a bound. `min` fails when the measured value is BELOW the bound, `max`",
+    "fails when it is ABOVE. Set them from a run you trust, with margin for judge noise and",
+    "for a 60-question split: a metric within a couple of points of its threshold is not a",
+    "regression, which is why the deterministic metrics are tight and the judged ones loose.",
+    "Re-baseline deliberately (and say so in NOTES.md) when the CGI edition changes."
+  ],
+  "baseline": {
+    "split": "dev",
+    "measured_on": "2026-12-02",
+    "n_questions": 60,
+    "note": "set from the dev run of 2026-12-02 after the numeric metric was corrected (article references vs quantities); see eval/reports/eval_dev.md",
+    "measured": {
+      "summary.citations.verified_rate": 0.9945945945945946,
+      "summary.citations.first_try_rate": 0.9289308176100629,
+      "summary.citations.answers_with_gold_cited": 0.9607843137254902,
+      "summary.retrieval.hit@5": 0.9803921568627451,
+      "summary.retrieval.mrr": 0.9058823529411765,
+      "summary.refusals.recall": 0.7777777777777778,
+      "summary.refusals.false_refusals": 2,
+      "summary.correctness.numeric_ok_rate": 0.851063829787234,
+      "summary.faithfulness.supported_rate": 0.6296296296296297,
+      "summary.figure_support.rate": 0.9838709677419355
+    }
+  },
+  "gates": [
+    {
+      "path": "summary.citations.verified_rate",
+      "min": 0.95,
+      "why": "share of the citations the model *proposed* that are exact. It is a quality signal about the model, not the pipeline invariant: a citation that fails verification is removed, so what reaches the user is 100% verified by construction (asserted in tests/test_generation.py, not here)"
+    },
+    {
+      "path": "summary.citations.first_try_rate",
+      "min": 0.85,
+      "why": "deterministic; a drop means the model stopped copying quotes exactly"
+    },
+    {
+      "path": "summary.citations.answers_with_gold_cited",
+      "min": 0.8,
+      "why": "deterministic; the answer cites an article that actually answers"
+    },
+    {
+      "path": "summary.retrieval.hit@5",
+      "min": 0.9,
+      "why": "deterministic; retrieval still finds the gold article"
+    },
+    {
+      "path": "summary.retrieval.mrr",
+      "min": 0.8,
+      "why": "deterministic; and it is what fills the context budget"
+    },
+    {
+      "path": "summary.refusals.recall",
+      "min": 0.75,
+      "why": "must_refuse questions actually refused",
+      "requires": "summary.n_must_refuse"
+    },
+    {
+      "path": "summary.refusals.false_refusals",
+      "max": 4,
+      "why": "count, not a rate: an answerable question refused is the costliest failure for a user"
+    },
+    {
+      "path": "summary.correctness.numeric_ok_rate",
+      "min": 0.8,
+      "why": "deterministic check on every question with a reference_answer: the quantities the reference states (rates, amounts, deadlines) must appear in the answer's text, and the articles it names must appear among the answer's citations. Refusals are excluded here and gated by summary.refusals.* instead"
+    },
+    {
+      "path": "summary.faithfulness.supported_rate",
+      "min": 0.4,
+      "why": "LLM judge. Measured against a hand review of 30 items it agrees 73% (kappa +0.25) and errs in one direction only: it calls supported segments `partial`, never the reverse. So its rate is a floor on quality, not a measure of it, and this gate is set low purely to catch a collapse (a model that stops answering from the extracts at all). Faithfulness is gated on summary.figure_support.rate instead",
+      "requires": "summary.faithfulness.segments_judged"
+    },
+    {
+      "path": "summary.figure_support.rate",
+      "min": 0.9,
+      "requires": "summary.figure_support.segments_with_figures",
+      "why": "deterministic faithfulness: every figure, amount and article reference stated in a segment is present in the quote it cites. Primary signal, unlike the LLM judge below it"
+    }
+  ]
+}

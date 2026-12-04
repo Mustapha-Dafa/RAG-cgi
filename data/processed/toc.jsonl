@@ -1,0 +1,698 @@
+{"texte": "PREAMBULE", "page_imprimee": 3, "kind": "autre"}
+{"texte": "ARTICLE 5", "page_imprimee": 6, "kind": "article", "id": "5", "titre": ""}
+{"texte": "CODE GENERAL DES IMPOTS", "page_imprimee": 6, "kind": "autre"}
+{"texte": "LIVRE PREMIER REGLES D'ASSIETTE ET DE RECOUVREMENT", "page_imprimee": 6, "kind": "autre"}
+{"texte": "PREMIERE PARTIE REGLES D'ASSIETTE", "page_imprimee": 6, "kind": "autre"}
+{"texte": "TITRE PREMIER L'IMPOT SUR LES SOCIETES", "page_imprimee": 6, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER CHAMP D'APPLICATION", "page_imprimee": 6, "kind": "autre"}
+{"texte": "ARTICLE PREMIER.- DEFINITION", "page_imprimee": 6, "kind": "article", "id": "1", "titre": "DEFINITION"}
+{"texte": "ARTICLE 2.- PERSONNES IMPOSABLES", "page_imprimee": 6, "kind": "article", "id": "2", "titre": "PERSONNES IMPOSABLES"}
+{"texte": "ARTICLE 3.- PERSONNES EXCLUES DU CHAMP D'APPLICATION", "page_imprimee": 8, "kind": "article", "id": "3", "titre": "PERSONNES EXCLUES DU CHAMP D'APPLICATION"}
+{"texte": "ARTICLE 4.- PRODUITS SOUMIS A L'IMPOT RETENU A LA SOURCE", "page_imprimee": 9, "kind": "article", "id": "4", "titre": "PRODUITS SOUMIS A L'IMPOT RETENU A LA SOURCE"}
+{"texte": "ARTICLE 5.- TERRITORIALITE", "page_imprimee": 10, "kind": "article", "id": "5", "titre": "TERRITORIALITE"}
+{"texte": "ARTICLE 6.- EXONERATIONS", "page_imprimee": 11, "kind": "article", "id": "6", "titre": "EXONERATIONS"}
+{"texte": "ARTICLE 7.- CONDITIONS D'EXONERATION", "page_imprimee": 25, "kind": "article", "id": "7", "titre": "CONDITIONS D'EXONERATION"}
+{"texte": "CHAPITRE II", "page_imprimee": 29, "kind": "autre"}
+{"texte": "BASE IMPOSABLE", "page_imprimee": 29, "kind": "autre"}
+{"texte": "SECTION I.- DETERMINATION DE LA BASE IMPOSABLE", "page_imprimee": 29, "kind": "autre"}
+{"texte": "ARTICLE 8.- RESULTAT FISCAL", "page_imprimee": 29, "kind": "article", "id": "8", "titre": "RESULTAT FISCAL"}
+{"texte": "ARTICLE 9.- PRODUITS IMPOSABLES", "page_imprimee": 30, "kind": "article", "id": "9", "titre": "PRODUITS IMPOSABLES"}
+{"texte": "ARTICLE 9 BIS – PRODUITS NON IMPOSABLES", "page_imprimee": 31, "kind": "article", "id": "9-bis", "titre": "PRODUITS NON IMPOSABLES"}
+{"texte": "ARTICLE 10.- CHARGES DEDUCTIBLES", "page_imprimee": 33, "kind": "article", "id": "10", "titre": "CHARGES DEDUCTIBLES"}
+{"texte": "ARTICLE 11.- CHARGES NON DEDUCTIBLES", "page_imprimee": 42, "kind": "article", "id": "11", "titre": "CHARGES NON DEDUCTIBLES"}
+{"texte": "ARTICLE 12.- DEFICIT REPORTABLE", "page_imprimee": 43, "kind": "article", "id": "12", "titre": "DEFICIT REPORTABLE"}
+{"texte": "SECTION II.- BASE IMPOSABLE DE L'IMPOT RETENU A LA SOURCE", "page_imprimee": 44, "kind": "autre"}
+{"texte": "ARTICLE 13.- PRODUITS DES ACTIONS, PARTS SOCIALES ET REVENUS ASSIMILES", "page_imprimee": 44, "kind": "article", "id": "13", "titre": "PRODUITS DES ACTIONS, PARTS SOCIALES ET REVENUS ASSIMILES"}
+{"texte": "ARTICLE 14.- PRODUITS DE PLACEMENTS A REVENU FIXE", "page_imprimee": 45, "kind": "article", "id": "14", "titre": "PRODUITS DE PLACEMENTS A REVENU FIXE"}
+{"texte": "ARTICLE 14 BIS.- REVENUS DES CERTIFICATS DE SUKUK", "page_imprimee": 46, "kind": "article", "id": "14-bis", "titre": "REVENUS DES CERTIFICATS DE SUKUK"}
+{"texte": "ARTICLE 15.- PRODUITS BRUTS PERÇUS PAR LES PERSONNES PHYSIQUES OU MORALES NON RESIDENTES", "page_imprimee": 47, "kind": "article", "id": "15", "titre": "PRODUITS BRUTS PERCUS PAR LES PERSONNES PHYSIQUES OU MORALES NON RESIDENTES"}
+{"texte": "ARTICLE 15 BIS - REMUNERATIONS ALLOUEES A DES TIERS", "page_imprimee": 48, "kind": "article", "id": "15-bis", "titre": "REMUNERATIONS ALLOUEES A DES TIERS"}
+{"texte": "ARTICLE 15 TER - PRODUITS DE LOCATION", "page_imprimee": 48, "kind": "article", "id": "15-ter", "titre": "PRODUITS DE LOCATION"}
+{"texte": "SECTION III.- BASE IMPOSABLE DE L'IMPOT FORFAITAIRE DES SOCIETES NON RESIDENTES", "page_imprimee": 48, "kind": "autre"}
+{"texte": "ARTICLE 16.- DETERMINATION DE LA BASE IMPOSABLE", "page_imprimee": 48, "kind": "article", "id": "16", "titre": "DETERMINATION DE LA BASE IMPOSABLE"}
+{"texte": "CHAPITRE III", "page_imprimee": 49, "kind": "autre"}
+{"texte": "LIQUIDATION DE L'IMPOT", "page_imprimee": 49, "kind": "autre"}
+{"texte": "ARTICLE 17.- PERIODE D'IMPOSITION", "page_imprimee": 49, "kind": "article", "id": "17", "titre": "PERIODE D'IMPOSITION"}
+{"texte": "ARTICLE 18.- LIEU D'IMPOSITION", "page_imprimee": 49, "kind": "article", "id": "18", "titre": "LIEU D'IMPOSITION"}
+{"texte": "ARTICLE 19.- TAUX D'IMPOSITION", "page_imprimee": 49, "kind": "article", "id": "19", "titre": "TAUX D'IMPOSITION"}
+{"texte": "ARTICLE 19 BIS.- IMPUTATION DE L'IMPOT ETRANGER", "page_imprimee": 53, "kind": "article", "id": "19-bis", "titre": "IMPUTATION DE L'IMPOT ETRANGER"}
+{"texte": "CHAPITRE IV", "page_imprimee": 53, "kind": "autre"}
+{"texte": "DECLARATIONS FISCALES", "page_imprimee": 53, "kind": "autre"}
+{"texte": "ARTICLE 20.- DECLARATION DU RESULTAT FISCAL ET DU CHIFFRE D'AFFAIRES", "page_imprimee": 53, "kind": "article", "id": "20", "titre": "DECLARATION DU RESULTAT FISCAL ET DU CHIFFRE D'AFFAIRES"}
+{"texte": "ARTICLE 20 BIS.- OBLIGATIONS DES CONTRIBUABLES EN CAS DE TRANSFERT DES IMMOBILISATIONS CORPORELLES, INCORPORELLES ET FINANCIERES ENTRE LES SOCIETES MEMBRES D'UN GROUPE", "page_imprimee": 55, "kind": "article", "id": "20-bis", "titre": "OBLIGATIONS DES CONTRIBUABLES EN CAS DE TRANSFERT DES IMMOBILISATIONS CORPORELLES, INCORPORELLES ET FINANCIERES ENTRE LES SOCIETES MEMBRES D'UN GROUPE"}
+{"texte": "TITRE II", "page_imprimee": 58, "kind": "autre"}
+{"texte": "L'IMPOT SUR LE REVENU", "page_imprimee": 58, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER", "page_imprimee": 58, "kind": "autre"}
+{"texte": "CHAMP D'APPLICATION", "page_imprimee": 58, "kind": "autre"}
+{"texte": "ARTICLE 21.- DEFINITION", "page_imprimee": 58, "kind": "article", "id": "21", "titre": "DEFINITION"}
+{"texte": "ARTICLE 22.- REVENUS ET PROFITS IMPOSABLES", "page_imprimee": 58, "kind": "article", "id": "22", "titre": "REVENUS ET PROFITS IMPOSABLES"}
+{"texte": "ARTICLE 23.- TERRITORIALITE", "page_imprimee": 58, "kind": "article", "id": "23", "titre": "TERRITORIALITE"}
+{"texte": "ARTICLE 24.- EXONERATIONS", "page_imprimee": 59, "kind": "article", "id": "24", "titre": "EXONERATIONS"}
+{"texte": "CHAPITRE II", "page_imprimee": 59, "kind": "autre"}
+{"texte": "BASE IMPOSABLE DU REVENU GLOBAL", "page_imprimee": 59, "kind": "autre"}
+{"texte": "ARTICLE 25.- DETERMINATION DU REVENU GLOBAL IMPOSABLE", "page_imprimee": 59, "kind": "article", "id": "25", "titre": "DETERMINATION DU REVENU GLOBAL IMPOSABLE"}
+{"texte": "ARTICLE 26.- DETERMINATION DU REVENU GLOBAL IMPOSABLE DES PERSONNES PHYSIQUES MEMBRES DE GROUPEMENTS", "page_imprimee": 60, "kind": "article", "id": "26", "titre": "DETERMINATION DU REVENU GLOBAL IMPOSABLE DES PERSONNES PHYSIQUES MEMBRES DE GROUPEMENTS"}
+{"texte": "ARTICLE 27.- DETERMINATION DU REVENU GLOBAL IMPOSABLE DES PERSONNES QUI S'ETABLISSENT AU MAROC OU QUI CESSENT D'Y AVOIR LEUR DOMICILE FISCAL", "page_imprimee": 61, "kind": "article", "id": "27", "titre": "DETERMINATION DU REVENU GLOBAL IMPOSABLE DES PERSONNES QUI S'ETABLISSENT AU MAROC OU QUI CESSENT D'Y AVOIR LEUR DOMICILE FISCAL"}
+{"texte": "ARTICLE 28.- DEDUCTIONS SUR LE REVENU GLOBAL IMPOSABLE", "page_imprimee": 61, "kind": "article", "id": "28", "titre": "DEDUCTIONS SUR LE REVENU GLOBAL IMPOSABLE"}
+{"texte": "ARTICLE 29.- EVALUATION DES DEPENSES DES PERSONNES PHYSIQUES LORS DE L'EXAMEN DE L'ENSEMBLE DE LA SITUATION FISCALE", "page_imprimee": 65, "kind": "article", "id": "29", "titre": "EVALUATION DES DEPENSES DES PERSONNES PHYSIQUES LORS DE L'EXAMEN DE L'ENSEMBLE DE LA SITUATION FISCALE"}
+{"texte": "CHAPITRE III", "page_imprimee": 67, "kind": "autre"}
+{"texte": "DETERMINATION DES REVENUS NETS CATEGORIELS", "page_imprimee": 67, "kind": "autre"}
+{"texte": "SECTION I.- REVENUS PROFESSIONNELS", "page_imprimee": 67, "kind": "autre"}
+{"texte": "PARAGRAPHE I.- REVENUS IMPOSABLES", "page_imprimee": 67, "kind": "autre"}
+{"texte": "ARTICLE 30.- DEFINITION DES REVENUS PROFESSIONNELS", "page_imprimee": 67, "kind": "article", "id": "30", "titre": "DEFINITION DES REVENUS PROFESSIONNELS"}
+{"texte": "ARTICLE 31.- EXONERATIONS, ABATTEMENT ET REDUCTION D'IMPOT", "page_imprimee": 68, "kind": "article", "id": "31", "titre": "EXONERATIONS, ABATTEMENT ET REDUCTION D'IMPOT"}
+{"texte": "PARAGRAPHE II.- BASE D'IMPOSITION DES REVENUS PROFESSIONNELS", "page_imprimee": 70, "kind": "autre"}
+{"texte": "ARTICLE 32.- REGIMES DE DETERMINATION DU REVENU NET PROFESSIONNEL", "page_imprimee": 70, "kind": "article", "id": "32", "titre": "REGIMES DE DETERMINATION DU REVENU NET PROFESSIONNEL"}
+{"texte": "I.- REGIME DU RESULTAT NET REEL", "page_imprimee": 71, "kind": "autre"}
+{"texte": "ARTICLE 33.- DETERMINATION DU RESULTAT NET REEL", "page_imprimee": 71, "kind": "article", "id": "33", "titre": "DETERMINATION DU RESULTAT NET REEL"}
+{"texte": "ARTICLE 34.- PRODUITS IMPOSABLES", "page_imprimee": 71, "kind": "article", "id": "34", "titre": "PRODUITS IMPOSABLES"}
+{"texte": "ARTICLE 35.- CHARGES DEDUCTIBLES", "page_imprimee": 71, "kind": "article", "id": "35", "titre": "CHARGES DEDUCTIBLES"}
+{"texte": "ARTICLE 36.- CHARGES NON DEDUCTIBLES EN TOTALITE OU EN PARTIE", "page_imprimee": 72, "kind": "article", "id": "36", "titre": "CHARGES NON DEDUCTIBLES EN TOTALITE OU EN PARTIE"}
+{"texte": "ARTICLE 37.- DEFICIT REPORTABLE", "page_imprimee": 72, "kind": "article", "id": "37", "titre": "DEFICIT REPORTABLE"}
+{"texte": "II.- REGIME DU RESULTAT NET SIMPLIFIE", "page_imprimee": 72, "kind": "autre"}
+{"texte": "ARTICLE 38.- DETERMINATION DU RESULTAT NET SIMPLIFIE", "page_imprimee": 72, "kind": "article", "id": "38", "titre": "DETERMINATION DU RESULTAT NET SIMPLIFIE"}
+{"texte": "ARTICLE 39.- CONDITIONS D'APPLICATION DU REGIME DU RESULTAT NET SIMPLIFIE", "page_imprimee": 73, "kind": "article", "id": "39", "titre": "CONDITIONS D'APPLICATION DU REGIME DU RESULTAT NET SIMPLIFIE"}
+{"texte": "III.- REGIME DE LA CONTRIBUTION PROFESSIONNELLE UNIQUE", "page_imprimee": 73, "kind": "autre"}
+{"texte": "ARTICLE 40.- DETERMINATION DE LA BASE IMPOSABLE", "page_imprimee": 73, "kind": "article", "id": "40", "titre": "DETERMINATION DE LA BASE IMPOSABLE"}
+{"texte": "ARTICLE 41.- CONDITIONS D'APPLICATION", "page_imprimee": 76, "kind": "article", "id": "41", "titre": "CONDITIONS D'APPLICATION"}
+{"texte": "ARTICLE 42.- (ABROGE)", "page_imprimee": 76, "kind": "article", "id": "42", "titre": "(ABROGE)"}
+{"texte": "IV.- REGIME DE L'AUTO-ENTREPRENEUR", "page_imprimee": 76, "kind": "autre"}
+{"texte": "ARTICLE 42 BIS.- DETERMINATION DE LA BASE IMPOSABLE", "page_imprimee": 76, "kind": "article", "id": "42-bis", "titre": "DETERMINATION DE LA BASE IMPOSABLE"}
+{"texte": "ARTICLE 42 TER.- CONDITIONS D'APPLICATION", "page_imprimee": 77, "kind": "article", "id": "42-ter", "titre": "CONDITIONS D'APPLICATION"}
+{"texte": "PARAGRAPHE III.- REGLES REGISSANT LES OPTIONS", "page_imprimee": 78, "kind": "autre"}
+{"texte": "ARTICLE 43.- LIMITES DU CHIFFRE D'AFFAIRES", "page_imprimee": 78, "kind": "article", "id": "43", "titre": "LIMITES DU CHIFFRE D'AFFAIRES"}
+{"texte": "ARTICLE 44.- DATES D'OPTION", "page_imprimee": 79, "kind": "article", "id": "44", "titre": "DATES D'OPTION"}
+{"texte": "PARAGRAPHE IV.- BASE DE L'IMPOT RETENU A LA SOURCE", "page_imprimee": 80, "kind": "autre"}
+{"texte": "ARTICLE 45.- PRODUITS BRUTS PERÇUS PAR LES PERSONNES NON RESIDENTES", "page_imprimee": 80, "kind": "article", "id": "45", "titre": "PRODUITS BRUTS PERCUS PAR LES PERSONNES NON RESIDENTES"}
+{"texte": "ARTICLE 45 BIS.- REMUNERATIONS ALLOUEES A DES TIERS", "page_imprimee": 81, "kind": "article", "id": "45-bis", "titre": "REMUNERATIONS ALLOUEES A DES TIERS"}
+{"texte": "SECTION II.- REVENUS AGRICOLES", "page_imprimee": 81, "kind": "autre"}
+{"texte": "PARAGRAPHE I.- REVENUS IMPOSABLES", "page_imprimee": 81, "kind": "autre"}
+{"texte": "ARTICLE 46.-DEFINITION DES REVENUS AGRICOLES", "page_imprimee": 81, "kind": "article", "id": "46", "titre": "DEFINITION DES REVENUS AGRICOLES"}
+{"texte": "ARTICLE 47.- EXONERATION PERMANENTE ET REDUCTION D'IMPOT", "page_imprimee": 82, "kind": "article", "id": "47", "titre": "EXONERATION PERMANENTE ET REDUCTION D'IMPOT"}
+{"texte": "PARAGRAPHE II.- DETERMINATION DE LA BASE IMPOSABLE DES REVENUS AGRICOLES", "page_imprimee": 83, "kind": "autre"}
+{"texte": "ARTICLE 48.- REGIMES D'IMPOSITION", "page_imprimee": 83, "kind": "article", "id": "48", "titre": "REGIMES D'IMPOSITION"}
+{"texte": "I.- REGIME DU FORFAIT", "page_imprimee": 83, "kind": "autre"}
+{"texte": "ARTICLE 49.- DETERMINATION DU BENEFICE FORFAITAIRE", "page_imprimee": 83, "kind": "article", "id": "49", "titre": "DETERMINATION DU BENEFICE FORFAITAIRE"}
+{"texte": "ARTICLE 50.- COMPOSITION ET FONCTIONNEMENT DE LA COMMISSION LOCALE COMMUNALE", "page_imprimee": 85, "kind": "article", "id": "50", "titre": "COMPOSITION ET FONCTIONNEMENT DE LA COMMISSION LOCALE COMMUNALE"}
+{"texte": "ARTICLE 51.- DEGATS CAUSES AUX RECOLTES", "page_imprimee": 85, "kind": "article", "id": "51", "titre": "DEGATS CAUSES AUX RECOLTES"}
+{"texte": "II.- REGIME DU RESULTAT NET REEL", "page_imprimee": 86, "kind": "autre"}
+{"texte": "ARTICLE 52.- CONDITION D'OPTION", "page_imprimee": 86, "kind": "article", "id": "52", "titre": "CONDITION D'OPTION"}
+{"texte": "ARTICLE 53.- DETERMINATION DU RESULTAT NET REEL", "page_imprimee": 86, "kind": "article", "id": "53", "titre": "DETERMINATION DU RESULTAT NET REEL"}
+{"texte": "PARAGRAPHE III.- OBLIGATIONS DES CONTRIBUABLES", "page_imprimee": 87, "kind": "autre"}
+{"texte": "ARTICLE 54.- CHANGEMENT DE REGIME D'IMPOSITION", "page_imprimee": 87, "kind": "article", "id": "54", "titre": "CHANGEMENT DE REGIME D'IMPOSITION"}
+{"texte": "ARTICLE 55.- DECLARATION DES BIENS CONCERNANT LA PRODUCTION AGRICOLE", "page_imprimee": 88, "kind": "article", "id": "55", "titre": "DECLARATION DES BIENS CONCERNANT LA PRODUCTION AGRICOLE"}
+{"texte": "SECTION III.- REVENUS SALARIAUX ET ASSIMILES", "page_imprimee": 89, "kind": "autre"}
+{"texte": "PARAGRAPHE I.- REVENUS IMPOSABLES", "page_imprimee": 89, "kind": "autre"}
+{"texte": "ARTICLE 56.- DEFINITION DES REVENUS SALARIAUX ET ASSIMILES", "page_imprimee": 89, "kind": "article", "id": "56", "titre": "DEFINITION DES REVENUS SALARIAUX ET ASSIMILES"}
+{"texte": "ARTICLE 57.- EXONERATIONS", "page_imprimee": 89, "kind": "article", "id": "57", "titre": "EXONERATIONS"}
+{"texte": "PARAGRAPHE II.- BASE D'IMPOSITION DES REVENUS SALARIAUX ET ASSIMILES", "page_imprimee": 95, "kind": "autre"}
+{"texte": "ARTICLE 58.- DETERMINATION DU REVENU IMPOSABLE", "page_imprimee": 95, "kind": "article", "id": "58", "titre": "DETERMINATION DU REVENU IMPOSABLE"}
+{"texte": "ARTICLE 59- DEDUCTIONS", "page_imprimee": 97, "kind": "article", "id": "59", "titre": "DEDUCTIONS"}
+{"texte": "ARTICLE 60.- ABATTEMENT FORFAITAIRE", "page_imprimee": 100, "kind": "article", "id": "60", "titre": "ABATTEMENT FORFAITAIRE"}
+{"texte": "SECTION IV.- REVENUS ET PROFITS FONCIERS", "page_imprimee": 102, "kind": "autre"}
+{"texte": "PARAGRAPHE I.- REVENUS ET PROFITS FONCIERS IMPOSABLES", "page_imprimee": 102, "kind": "autre"}
+{"texte": "ARTICLE 61.- DEFINITION DES REVENUS ET PROFITS FONCIERS", "page_imprimee": 102, "kind": "article", "id": "61", "titre": "DEFINITION DES REVENUS ET PROFITS FONCIERS"}
+{"texte": "ARTICLE 62.- EXCLUSION DU CHAMP D'APPLICATION DE L'IMPOT", "page_imprimee": 104, "kind": "article", "id": "62", "titre": "EXCLUSION DU CHAMP D'APPLICATION DE L'IMPOT"}
+{"texte": "ARTICLE 63.- EXONERATIONS", "page_imprimee": 105, "kind": "article", "id": "63", "titre": "EXONERATIONS"}
+{"texte": "PARAGRAPHE II.- BASE D'IMPOSITION DES REVENUS ET PROFITS FONCIERS", "page_imprimee": 107, "kind": "autre"}
+{"texte": "ARTICLE 64.- DETERMINATION DU REVENU FONCIER IMPOSABLE", "page_imprimee": 107, "kind": "article", "id": "64", "titre": "DETERMINATION DU REVENU FONCIER IMPOSABLE"}
+{"texte": "ARTICLE 65.- DETERMINATION DU PROFIT FONCIER IMPOSABLE", "page_imprimee": 108, "kind": "article", "id": "65", "titre": "DETERMINATION DU PROFIT FONCIER IMPOSABLE"}
+{"texte": "SECTION V.- REVENUS ET PROFITS DE CAPITAUX MOBILIERS", "page_imprimee": 111, "kind": "autre"}
+{"texte": "PARAGRAPHE I.- REVENUS ET PROFITS IMPOSABLES", "page_imprimee": 111, "kind": "autre"}
+{"texte": "ARTICLE 66.- DEFINITION DES REVENUS ET PROFITS DE CAPITAUX MOBILIERS", "page_imprimee": 111, "kind": "article", "id": "66", "titre": "DEFINITION DES REVENUS ET PROFITS DE CAPITAUX MOBILIERS"}
+{"texte": "ARTICLE 67.- FAIT GENERATEUR DE L'IMPOT", "page_imprimee": 112, "kind": "article", "id": "67", "titre": "FAIT GENERATEUR DE L'IMPOT"}
+{"texte": "ARTICLE 68.- EXONERATIONS", "page_imprimee": 113, "kind": "article", "id": "68", "titre": "EXONERATIONS"}
+{"texte": "PARAGRAPHE II.- BASE D'IMPOSITION DES REVENUS ET PROFITS DE CAPITAUX MOBILIERS", "page_imprimee": 116, "kind": "autre"}
+{"texte": "ARTICLE 69.- DETERMINATION DU REVENU NET IMPOSABLE", "page_imprimee": 116, "kind": "article", "id": "69", "titre": "DETERMINATION DU REVENU NET IMPOSABLE"}
+{"texte": "ARTICLE 70.- DETERMINATION DU PROFIT NET IMPOSABLE", "page_imprimee": 116, "kind": "article", "id": "70", "titre": "DETERMINATION DU PROFIT NET IMPOSABLE"}
+{"texte": "SECTION VI.- AUTRES REVENUS ET GAINS", "page_imprimee": 118, "kind": "autre"}
+{"texte": "ARTICLE 70 BIS.- DEFINITION DES AUTRES REVENUS ET GAINS", "page_imprimee": 118, "kind": "article", "id": "70-bis", "titre": "DEFINITION DES AUTRES REVENUS ET GAINS"}
+{"texte": "CHAPITRE IV", "page_imprimee": 118, "kind": "autre"}
+{"texte": "LIQUIDATION DE L'IMPOT SUR LE REVENU", "page_imprimee": 118, "kind": "autre"}
+{"texte": "SECTION I.- LIQUIDATION DE L'IMPOT", "page_imprimee": 118, "kind": "autre"}
+{"texte": "ARTICLE 71.- PERIODE D'IMPOSITION", "page_imprimee": 118, "kind": "article", "id": "71", "titre": "PERIODE D'IMPOSITION"}
+{"texte": "ARTICLE 72.- LIEU D'IMPOSITION", "page_imprimee": 118, "kind": "article", "id": "72", "titre": "LIEU D'IMPOSITION"}
+{"texte": "ARTICLE 73.- TAUX DE L'IMPOT", "page_imprimee": 119, "kind": "article", "id": "73", "titre": "TAUX DE L'IMPOT"}
+{"texte": "SECTION II.- REDUCTIONS D'IMPOT", "page_imprimee": 125, "kind": "autre"}
+{"texte": "ARTICLE 74.- REDUCTION POUR CHARGE DE FAMILLE", "page_imprimee": 125, "kind": "article", "id": "74", "titre": "REDUCTION POUR CHARGE DE FAMILLE"}
+{"texte": "ARTICLE 75.- CONDITIONS D'APPLICATION DES REDUCTIONS D'IMPOT POUR CHARGE DE FAMILLE", "page_imprimee": 126, "kind": "article", "id": "75", "titre": "CONDITIONS D'APPLICATION DES REDUCTIONS D'IMPOT POUR CHARGE DE FAMILLE"}
+{"texte": "ARTICLE 76.- REDUCTION AU TITRE DES RETRAITES DE SOURCE ETRANGERE", "page_imprimee": 126, "kind": "article", "id": "76", "titre": "REDUCTION AU TITRE DES RETRAITES DE SOURCE ETRANGERE"}
+{"texte": "ARTICLE 77.- IMPUTATION DE L'IMPOT ETRANGER", "page_imprimee": 126, "kind": "article", "id": "77", "titre": "IMPUTATION DE L'IMPOT ETRANGER"}
+{"texte": "CHAPITRE V", "page_imprimee": 127, "kind": "autre"}
+{"texte": "DECLARATIONS FISCALES", "page_imprimee": 127, "kind": "autre"}
+{"texte": "ARTICLE 78.- DECLARATION D'IDENTITE FISCALE", "page_imprimee": 127, "kind": "article", "id": "78", "titre": "DECLARATION D'IDENTITE FISCALE"}
+{"texte": "ARTICLE 79.- DECLARATION DES TRAITEMENTS ET SALAIRES", "page_imprimee": 128, "kind": "article", "id": "79", "titre": "DECLARATION DES TRAITEMENTS ET SALAIRES"}
+{"texte": "ARTICLE 80.- OBLIGATIONS DES EMPLOYEURS ET DEBIRENTIERS", "page_imprimee": 131, "kind": "article", "id": "80", "titre": "OBLIGATIONS DES EMPLOYEURS ET DEBIRENTIERS"}
+{"texte": "ARTICLE 81.- DECLARATION DES PENSIONS ET AUTRES PRESTATIONS SERVIES SOUS FORME DE CAPITAL OU DE RENTES", "page_imprimee": 131, "kind": "article", "id": "81", "titre": "DECLARATION DES PENSIONS ET AUTRES PRESTATIONS SERVIES SOUS FORME DE CAPITAL OU DE RENTES"}
+{"texte": "ARTICLE 82.- DECLARATION ANNUELLE DU REVENU GLOBAL", "page_imprimee": 132, "kind": "article", "id": "82", "titre": "DECLARATION ANNUELLE DU REVENU GLOBAL"}
+{"texte": "ARTICLE 82 BIS.- DECLARATION DU CHIFFRE D'AFFAIRES DE L'AUTO ENTREPRENEUR", "page_imprimee": 135, "kind": "article", "id": "82-bis", "titre": "DECLARATION DU CHIFFRE D'AFFAIRES DE L'AUTO ENTREPRENEUR"}
+{"texte": "ARTICLE 82 TER.- (ABROGE)", "page_imprimee": 136, "kind": "article", "id": "82-ter", "titre": "(ABROGE)"}
+{"texte": "ARTICLE 82 QUATER- DECLARATION DU CHIFFRE D'AFFAIRES ET DES PLUS-VALUES REALISES PAR LE CONTRIBUABLE DONT LE REVENU PROFESSIONNEL EST DETERMINE SELON LE REGIME DE LA CONTRIBUTION PROFESSIONNELLE UNIQUE", "page_imprimee": 136, "kind": "article", "id": "82-quater", "titre": "DECLARATION DU CHIFFRE D'AFFAIRES ET DES PLUS-VALUES REALISES PAR LE CONTRIBUABLE DONT LE REVENU PROFESSIONNEL EST DETERMINE SELON LE REGIME DE LA CONTRIBUTION PROFESSIONNELLE UNIQUE"}
+{"texte": "ARTICLE 83.- DECLARATION DES PROFITS FONCIERS", "page_imprimee": 137, "kind": "article", "id": "83", "titre": "DECLARATION DES PROFITS FONCIERS"}
+{"texte": "ARTICLE 84.- DECLARATION DES PROFITS DE CAPITAUX MOBILIERS", "page_imprimee": 139, "kind": "article", "id": "84", "titre": "DECLARATION DES PROFITS DE CAPITAUX MOBILIERS"}
+{"texte": "ARTICLE 84 BIS. - DECLARATION DES REVENUS ET PROFITS DE CAPITAUX MOBILIERS DE SOURCE ETRANGERE", "page_imprimee": 141, "kind": "article", "id": "84-bis", "titre": "DECLARATION DES REVENUS ET PROFITS DE CAPITAUX MOBILIERS DE SOURCE ETRANGERE"}
+{"texte": "ARTICLE 85.- DECLARATION EN CAS DE DEPART DU MAROC OU EN CAS DE DECES", "page_imprimee": 142, "kind": "article", "id": "85", "titre": "DECLARATION EN CAS DE DEPART DU MAROC OU EN CAS DE DECES"}
+{"texte": "ARTICLE 86.- DISPENSE DE LA DECLARATION ANNUELLE DU REVENU GLOBAL", "page_imprimee": 143, "kind": "article", "id": "86", "titre": "DISPENSE DE LA DECLARATION ANNUELLE DU REVENU GLOBAL"}
+{"texte": "TITRE III", "page_imprimee": 144, "kind": "autre"}
+{"texte": "LA TAXE SUR LA VALEUR AJOUTEE", "page_imprimee": 144, "kind": "autre"}
+{"texte": "ARTICLE 87.- DEFINITION", "page_imprimee": 144, "kind": "article", "id": "87", "titre": "DEFINITION"}
+{"texte": "SOUS TITRE PREMIER", "page_imprimee": 144, "kind": "autre"}
+{"texte": "REGIME DE LA TAXE SUR LA VALEUR AJOUTEE A L'INTERIEUR", "page_imprimee": 144, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER", "page_imprimee": 144, "kind": "autre"}
+{"texte": "CHAMP D'APPLICATION", "page_imprimee": 144, "kind": "autre"}
+{"texte": "SECTION I.- TERRITORIALITE", "page_imprimee": 144, "kind": "autre"}
+{"texte": "ARTICLE 88.- PRINCIPES GOUVERNANT LA NOTION DE TERRITORIALITE", "page_imprimee": 144, "kind": "article", "id": "88", "titre": "PRINCIPES GOUVERNANT LA NOTION DE TERRITORIALITE"}
+{"texte": "SECTION II.- OPERATIONS IMPOSABLES", "page_imprimee": 145, "kind": "autre"}
+{"texte": "ARTICLE 89.- OPERATIONS OBLIGATOIREMENT IMPOSABLES", "page_imprimee": 145, "kind": "article", "id": "89", "titre": "OPERATIONS OBLIGATOIREMENT IMPOSABLES"}
+{"texte": "ARTICLE 90.- OPERATIONS IMPOSABLES PAR OPTION", "page_imprimee": 148, "kind": "article", "id": "90", "titre": "OPERATIONS IMPOSABLES PAR OPTION"}
+{"texte": "SECTION III.- EXONERATIONS", "page_imprimee": 149, "kind": "autre"}
+{"texte": "ARTICLE 91.- EXONERATIONS SANS DROIT A DEDUCTION", "page_imprimee": 149, "kind": "article", "id": "91", "titre": "EXONERATIONS SANS DROIT A DEDUCTION"}
+{"texte": "ARTICLE 92.- EXONERATIONS AVEC DROIT A DEDUCTION", "page_imprimee": 155, "kind": "article", "id": "92", "titre": "EXONERATIONS AVEC DROIT A DEDUCTION"}
+{"texte": "ARTICLE 93.- CONDITIONS D'EXONERATION", "page_imprimee": 168, "kind": "article", "id": "93", "titre": "CONDITIONS D'EXONERATION"}
+{"texte": "ARTICLE 94.- REGIME SUSPENSIF", "page_imprimee": 175, "kind": "article", "id": "94", "titre": "REGIME SUSPENSIF"}
+{"texte": "CHAPITRE II", "page_imprimee": 175, "kind": "autre"}
+{"texte": "REGLES D'ASSIETTE", "page_imprimee": 175, "kind": "autre"}
+{"texte": "ARTICLE 95.- FAIT GENERATEUR", "page_imprimee": 175, "kind": "article", "id": "95", "titre": "FAIT GENERATEUR"}
+{"texte": "ARTICLE 96.- DETERMINATION DE LA BASE IMPOSABLE", "page_imprimee": 176, "kind": "article", "id": "96", "titre": "DETERMINATION DE LA BASE IMPOSABLE"}
+{"texte": "ARTICLE 97.- (ABROGE)", "page_imprimee": 179, "kind": "article", "id": "97", "titre": "(ABROGE)"}
+{"texte": "CHAPITRE III", "page_imprimee": 179, "kind": "autre"}
+{"texte": "TAUX DE LA TAXE", "page_imprimee": 179, "kind": "autre"}
+{"texte": "ARTICLE 98.- (ABROGE)", "page_imprimee": 179, "kind": "article", "id": "98", "titre": "(ABROGE)"}
+{"texte": "ARTICLE 99.- TAUX NORMAL DE LA TAXE", "page_imprimee": 179, "kind": "article", "id": "99", "titre": "TAUX NORMAL DE LA TAXE"}
+{"texte": "ARTICLE 100.- (ABROGE)", "page_imprimee": 185, "kind": "article", "id": "100", "titre": "(ABROGE)"}
+{"texte": "CHAPITRE IV", "page_imprimee": 185, "kind": "autre"}
+{"texte": "DEDUCTIONS ET REMBOURSEMENTS", "page_imprimee": 185, "kind": "autre"}
+{"texte": "ARTICLE 101.- REGLE GENERALE", "page_imprimee": 185, "kind": "article", "id": "101", "titre": "REGLE GENERALE"}
+{"texte": "ARTICLE 102.- REGIME DES BIENS AMORTISSABLES", "page_imprimee": 186, "kind": "article", "id": "102", "titre": "REGIME DES BIENS AMORTISSABLES"}
+{"texte": "ARTICLE 103.- REMBOURSEMENT", "page_imprimee": 187, "kind": "article", "id": "103", "titre": "REMBOURSEMENT"}
+{"texte": "ARTICLE 103 BIS. - REMBOURSEMENT DE LA TAXE SUR LA VALEUR AJOUTEE SUR LES BIENS D'INVESTISSEMENT", "page_imprimee": 189, "kind": "article", "id": "103-bis", "titre": "REMBOURSEMENT DE LA TAXE SUR LA VALEUR AJOUTEE SUR LES BIENS D'INVESTISSEMENT"}
+{"texte": "ARTICLE 104.- MONTANT DE LA TAXE DEDUCTIBLE OU REMBOURSABLE", "page_imprimee": 190, "kind": "article", "id": "104", "titre": "MONTANT DE LA TAXE DEDUCTIBLE OU REMBOURSABLE"}
+{"texte": "ARTICLE 105.- TRANSFERT DU DROIT A DEDUCTION", "page_imprimee": 193, "kind": "article", "id": "105", "titre": "TRANSFERT DU DROIT A DEDUCTION"}
+{"texte": "ARTICLE 106.- OPERATIONS EXCLUES DU DROIT A DEDUCTION", "page_imprimee": 194, "kind": "article", "id": "106", "titre": "OPERATIONS EXCLUES DU DROIT A DEDUCTION"}
+{"texte": "CHAPITRE V", "page_imprimee": 196, "kind": "autre"}
+{"texte": "REGIMES D'IMPOSITION", "page_imprimee": 196, "kind": "autre"}
+{"texte": "ARTICLE 107.- MODALITES DE DECLARATION", "page_imprimee": 196, "kind": "article", "id": "107", "titre": "MODALITES DE DECLARATION"}
+{"texte": "ARTICLE 108.- PERIODICITE DE LA DECLARATION", "page_imprimee": 196, "kind": "article", "id": "108", "titre": "PERIODICITE DE LA DECLARATION"}
+{"texte": "CHAPITRE VI", "page_imprimee": 197, "kind": "autre"}
+{"texte": "OBLIGATIONS DES CONTRIBUABLES", "page_imprimee": 197, "kind": "autre"}
+{"texte": "SECTION I.- OBLIGATIONS DECLARATIVES", "page_imprimee": 197, "kind": "autre"}
+{"texte": "ARTICLE 109.- DECLARATION D'EXISTENCE", "page_imprimee": 197, "kind": "article", "id": "109", "titre": "DECLARATION D'EXISTENCE"}
+{"texte": "ARTICLE 110.- DECLARATION MENSUELLE", "page_imprimee": 197, "kind": "article", "id": "110", "titre": "DECLARATION MENSUELLE"}
+{"texte": "ARTICLE 111.- DECLARATION TRIMESTRIELLE", "page_imprimee": 198, "kind": "article", "id": "111", "titre": "DECLARATION TRIMESTRIELLE"}
+{"texte": "ARTICLE 112.- CONTENU DE LA DECLARATION ET DES PIECES ANNEXES", "page_imprimee": 198, "kind": "article", "id": "112", "titre": "CONTENU DE LA DECLARATION ET DES PIECES ANNEXES"}
+{"texte": "ARTICLE 113.- DECLARATION DU PRORATA", "page_imprimee": 199, "kind": "article", "id": "113", "titre": "DECLARATION DU PRORATA"}
+{"texte": "ARTICLE 113 BIS – DECLARATION DU POURCENTAGE DE RECUPERATION", "page_imprimee": 200, "kind": "article", "id": "113-bis", "titre": "DECLARATION DU POURCENTAGE DE RECUPERATION"}
+{"texte": "ARTICLE 114.- DECLARATION DE CESSION, DE CESSATION ET DE TRANSFORMATION DE LA FORME JURIDIQUE DE L'ENTREPRISE", "page_imprimee": 200, "kind": "article", "id": "114", "titre": "DECLARATION DE CESSION, DE CESSATION ET DE TRANSFORMATION DE LA FORME JURIDIQUE DE L'ENTREPRISE"}
+{"texte": "ARTICLE 115.- OBLIGATIONS DES CONTRIBUABLES NON- RESIDENTS", "page_imprimee": 201, "kind": "article", "id": "115", "titre": "OBLIGATIONS DES CONTRIBUABLES NON- RESIDENTS"}
+{"texte": "ARTICLE 115 BIS.- OBLIGATIONS DES FOURNISSEURS DE SERVICES A DISTANCE NON-RESIDENTS", "page_imprimee": 202, "kind": "article", "id": "115-bis", "titre": "OBLIGATIONS DES FOURNISSEURS DE SERVICES A DISTANCE NON-RESIDENTS"}
+{"texte": "SECTION II.- OBLIGATIONS DE RETENUE A LA SOURCE", "page_imprimee": 202, "kind": "autre"}
+{"texte": "ARTICLE 116.- RETENUE A LA SOURCE SUR LE MONTANT DES COMMISSIONS ALLOUEES PAR LES SOCIETES D'ASSURANCES A LEURS COURTIERS", "page_imprimee": 202, "kind": "article", "id": "116", "titre": "RETENUE A LA SOURCE SUR LE MONTANT DES COMMISSIONS ALLOUEES PAR LES SOCIETES D'ASSURANCES A LEURS COURTIERS"}
+{"texte": "ARTICLE 117.- RETENUE A LA SOURCE", "page_imprimee": 203, "kind": "article", "id": "117", "titre": "RETENUE A LA SOURCE"}
+{"texte": "SECTION III.- OBLIGATIONS COMPTABLES", "page_imprimee": 205, "kind": "autre"}
+{"texte": "ARTICLE 118.- REGLES COMPTABLES", "page_imprimee": 205, "kind": "article", "id": "118", "titre": "REGLES COMPTABLES"}
+{"texte": "ARTICLE 119.- FACTURATION", "page_imprimee": 206, "kind": "article", "id": "119", "titre": "FACTURATION"}
+{"texte": "SOUS TITRE II", "page_imprimee": 206, "kind": "autre"}
+{"texte": "REGIME DE LA TAXE SUR LA VALEUR AJOUTEE A L'IMPORTATION", "page_imprimee": 206, "kind": "autre"}
+{"texte": "ARTICLE 120.- COMPETENCE", "page_imprimee": 206, "kind": "article", "id": "120", "titre": "COMPETENCE"}
+{"texte": "ARTICLE 121.- FAIT GENERATEUR ET ASSIETTE", "page_imprimee": 206, "kind": "article", "id": "121", "titre": "FAIT GENERATEUR ET ASSIETTE"}
+{"texte": "ARTICLE 122.- LIQUIDATION", "page_imprimee": 207, "kind": "article", "id": "122", "titre": "LIQUIDATION"}
+{"texte": "ARTICLE 123.- EXONERATIONS", "page_imprimee": 207, "kind": "article", "id": "123", "titre": "EXONERATIONS"}
+{"texte": "SOUS TITRE III", "page_imprimee": 217, "kind": "autre"}
+{"texte": "DISPOSITIONS DIVERSES", "page_imprimee": 217, "kind": "autre"}
+{"texte": "ARTICLE 124.- MODALITES D'EXONERATIONS", "page_imprimee": 217, "kind": "article", "id": "124", "titre": "MODALITES D'EXONERATIONS"}
+{"texte": "ARTICLE 125.- AFFECTATION DU PRODUIT DE LA TAXE SUR LA VALEUR AJOUTEE ET MESURES TRANSITOIRES", "page_imprimee": 218, "kind": "article", "id": "125", "titre": "AFFECTATION DU PRODUIT DE LA TAXE SUR LA VALEUR AJOUTEE ET MESURES TRANSITOIRES"}
+{"texte": "ARTICLE 125 BIS. - REGIME PARTICULIER APPLICABLE AUX BIENS D'OCCASION", "page_imprimee": 220, "kind": "article", "id": "125-bis", "titre": "REGIME PARTICULIER APPLICABLE AUX BIENS D'OCCASION"}
+{"texte": "ARTICLE 125 TER.- RECUPERATION DE LA TAXE SUR LA VALEUR AJOUTEE NON APPARENTE", "page_imprimee": 222, "kind": "article", "id": "125-ter", "titre": "RECUPERATION DE LA TAXE SUR LA VALEUR AJOUTEE NON APPARENTE"}
+{"texte": "ARTICLE 125 QUATER.- REGIMES APPLICABLES AUX AGENCES DE VOYAGE", "page_imprimee": 223, "kind": "article", "id": "125-quater", "titre": "REGIMES APPLICABLES AUX AGENCES DE VOYAGE"}
+{"texte": "ARTICLE 125 QUINQUIES. - REGIME PARTICULIER D'AUTO-LIQUIDATION", "page_imprimee": 224, "kind": "article", "id": "125-quinquies", "titre": "REGIME PARTICULIER D'AUTO-LIQUIDATION"}
+{"texte": "TITRE IV", "page_imprimee": 226, "kind": "autre"}
+{"texte": "LES DROITS D'ENREGISTREMENT", "page_imprimee": 226, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER", "page_imprimee": 226, "kind": "autre"}
+{"texte": "CHAMP D'APPLICATION", "page_imprimee": 226, "kind": "autre"}
+{"texte": "ARTICLE 126.- DEFINITION ET EFFETS DE LA FORMALITE DE L'ENREGISTREMENT", "page_imprimee": 226, "kind": "article", "id": "126", "titre": "DEFINITION ET EFFETS DE LA FORMALITE DE L'ENREGISTREMENT"}
+{"texte": "ARTICLE 126 BIS.- TERRITORIALITE", "page_imprimee": 226, "kind": "article", "id": "126-bis", "titre": "TERRITORIALITE"}
+{"texte": "ARTICLE 127.- ACTES ET CONVENTIONS IMPOSABLES", "page_imprimee": 227, "kind": "article", "id": "127", "titre": "ACTES ET CONVENTIONS IMPOSABLES"}
+{"texte": "ARTICLE 128.- DELAIS D'ENREGISTREMENT", "page_imprimee": 230, "kind": "article", "id": "128", "titre": "DELAIS D'ENREGISTREMENT"}
+{"texte": "ARTICLE 129.- EXONERATIONS", "page_imprimee": 231, "kind": "article", "id": "129", "titre": "EXONERATIONS"}
+{"texte": "ARTICLE 130.- CONDITIONS D'EXONERATION", "page_imprimee": 241, "kind": "article", "id": "130", "titre": "CONDITIONS D'EXONERATION"}
+{"texte": "CHAPITRE II", "page_imprimee": 243, "kind": "autre"}
+{"texte": "BASE IMPOSABLE ET LIQUIDATION", "page_imprimee": 243, "kind": "autre"}
+{"texte": "ARTICLE 131.- BASE IMPOSABLE", "page_imprimee": 243, "kind": "article", "id": "131", "titre": "BASE IMPOSABLE"}
+{"texte": "ARTICLE 132.- LIQUIDATION DE L'IMPOT", "page_imprimee": 247, "kind": "article", "id": "132", "titre": "LIQUIDATION DE L'IMPOT"}
+{"texte": "CHAPITRE III", "page_imprimee": 247, "kind": "autre"}
+{"texte": "TARIF", "page_imprimee": 247, "kind": "autre"}
+{"texte": "ARTICLE 133.- DROITS PROPORTIONNELS", "page_imprimee": 247, "kind": "article", "id": "133", "titre": "DROITS PROPORTIONNELS"}
+{"texte": "ARTICLE 134.- CONDITIONS D'APPLICATION DES TAUX REDUITS", "page_imprimee": 254, "kind": "article", "id": "134", "titre": "CONDITIONS D'APPLICATION DES TAUX REDUITS"}
+{"texte": "ARTICLE 135.- DROIT FIXE", "page_imprimee": 255, "kind": "article", "id": "135", "titre": "DROIT FIXE"}
+{"texte": "CHAPITRE IV", "page_imprimee": 258, "kind": "autre"}
+{"texte": "OBLIGATIONS", "page_imprimee": 258, "kind": "autre"}
+{"texte": "ARTICLE 136.- OBLIGATIONS DES PARTIES CONTRACTANTES", "page_imprimee": 258, "kind": "article", "id": "136", "titre": "OBLIGATIONS DES PARTIES CONTRACTANTES"}
+{"texte": "ARTICLE 137.- OBLIGATIONS DES NOTAIRES, DES ADOUL, DES CADI CHARGES DU TAOUTIQ ET DES SECRETAIRES GREFFIERS", "page_imprimee": 259, "kind": "article", "id": "137", "titre": "OBLIGATIONS DES NOTAIRES, DES ADOUL, DES CADI CHARGES DU TAOUTIQ ET DES SECRETAIRES GREFFIERS"}
+{"texte": "ARTICLE 138.- OBLIGATIONS DES INSPECTEURS DES IMPOTS CHARGES DE L'ENREGISTREMENT", "page_imprimee": 262, "kind": "article", "id": "138", "titre": "OBLIGATIONS DES INSPECTEURS DES IMPOTS CHARGES DE L'ENREGISTREMENT"}
+{"texte": "ARTICLE 139.- OBLIGATIONS COMMUNES", "page_imprimee": 263, "kind": "article", "id": "139", "titre": "OBLIGATIONS COMMUNES"}
+{"texte": "CHAPITRE V", "page_imprimee": 266, "kind": "autre"}
+{"texte": "DISPOSITIONS DIVERSES", "page_imprimee": 266, "kind": "autre"}
+{"texte": "ARTICLE 140.- MOYENS DE PREUVE", "page_imprimee": 266, "kind": "article", "id": "140", "titre": "MOYENS DE PREUVE"}
+{"texte": "ARTICLE 141.- PRESOMPTIONS DE MUTATION", "page_imprimee": 266, "kind": "article", "id": "141", "titre": "PRESOMPTIONS DE MUTATION"}
+{"texte": "ARTICLE 142.- NULLITE DES CONTRE-LETTRES", "page_imprimee": 267, "kind": "article", "id": "142", "titre": "NULLITE DES CONTRE-LETTRES"}
+{"texte": "ARTICLE 143.- DROIT DE PREEMPTION AU PROFIT DE L'ETAT", "page_imprimee": 267, "kind": "article", "id": "143", "titre": "DROIT DE PREEMPTION AU PROFIT DE L'ETAT"}
+{"texte": "TITRE V", "page_imprimee": 268, "kind": "autre"}
+{"texte": "DISPOSITIONS COMMUNES", "page_imprimee": 268, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER", "page_imprimee": 268, "kind": "autre"}
+{"texte": "DISPOSITION COMMUNE A L'IMPOT SUR LES SOCIETES", "page_imprimee": 268, "kind": "autre"}
+{"texte": "ET A L'IMPOT SUR LE REVENU", "page_imprimee": 268, "kind": "autre"}
+{"texte": "ARTICLE 144.- COTISATION MINIMALE", "page_imprimee": 268, "kind": "article", "id": "144", "titre": "COTISATION MINIMALE"}
+{"texte": "CHAPITRE II", "page_imprimee": 271, "kind": "autre"}
+{"texte": "OBLIGATIONS DES CONTRIBUABLES EN MATIERE", "page_imprimee": 271, "kind": "autre"}
+{"texte": "D'IMPOT SUR LES SOCIETES, D'IMPOT SUR LE REVENU", "page_imprimee": 271, "kind": "autre"}
+{"texte": "ET DE TAXE SUR LA VALEUR AJOUTEE", "page_imprimee": 271, "kind": "autre"}
+{"texte": "SECTION I.- OBLIGATIONS COMPTABLES", "page_imprimee": 271, "kind": "autre"}
+{"texte": "ARTICLE 145.- TENUE DE LA COMPTABILITE", "page_imprimee": 271, "kind": "article", "id": "145", "titre": "TENUE DE LA COMPTABILITE"}
+{"texte": "ARTICLE 145 BIS- (ABROGE)", "page_imprimee": 275, "kind": "article", "id": "145-bis", "titre": "(ABROGE)"}
+{"texte": "ARTICLE 146.- PIECES JUSTIFICATIVES DE DEPENSES", "page_imprimee": 275, "kind": "article", "id": "146", "titre": "PIECES JUSTIFICATIVES DE DEPENSES"}
+{"texte": "ARTICLE 146 BIS- PIECES JUSTIFICATIVES DES ACHATS POUR LE CONTRIBUABLE DONT LE REVENU PROFESSIONNEL EST DETERMINE SELON LE REGIME DE LA CONTRIBUTION PROFESSIONNELLE UNIQUE", "page_imprimee": 276, "kind": "article", "id": "146-bis", "titre": "PIECES JUSTIFICATIVES DES ACHATS POUR LE CONTRIBUABLE DONT LE REVENU PROFESSIONNEL EST DETERMINE SELON LE REGIME DE LA CONTRIBUTION PROFESSIONNELLE UNIQUE"}
+{"texte": "ARTICLE 147.- OBLIGATIONS DES ENTREPRISES NON RESIDENTES", "page_imprimee": 276, "kind": "article", "id": "147", "titre": "OBLIGATIONS DES ENTREPRISES NON RESIDENTES"}
+{"texte": "SECTION II.- OBLIGATIONS DECLARATIVES", "page_imprimee": 277, "kind": "autre"}
+{"texte": "ARTICLE 148.- DECLARATION D'EXISTENCE", "page_imprimee": 277, "kind": "article", "id": "148", "titre": "DECLARATION D'EXISTENCE"}
+{"texte": "ARTICLE 149.- DECLARATION DE TRANSFERT DE SIEGE SOCIAL OU CHANGEMENT DE DOMICILE FISCAL", "page_imprimee": 280, "kind": "article", "id": "149", "titre": "DECLARATION DE TRANSFERT DE SIEGE SOCIAL OU CHANGEMENT DE DOMICILE FISCAL"}
+{"texte": "ARTICLE 150.- DECLARATION DE CESSATION, CESSION, FUSION, SCISSION OU TRANSFORMATION DE L'ENTREPRISE", "page_imprimee": 280, "kind": "article", "id": "150", "titre": "DECLARATION DE CESSATION, CESSION, FUSION, SCISSION OU TRANSFORMATION DE L'ENTREPRISE"}
+{"texte": "ARTICLE 150 BIS.- DECLARATION DE CESSATION TEMPORAIRE D'ACTIVITE", "page_imprimee": 282, "kind": "article", "id": "150-bis", "titre": "DECLARATION DE CESSATION TEMPORAIRE D'ACTIVITE"}
+{"texte": "ARTICLE 151.- DECLARATION DES REMUNERATIONS ALLOUEES A DES TIERS ET DES PRODUITS DE LOCATION", "page_imprimee": 283, "kind": "article", "id": "151", "titre": "DECLARATION DES REMUNERATIONS ALLOUEES A DES TIERS ET DES PRODUITS DE LOCATION"}
+{"texte": "ARTICLE 152.- DECLARATION DES PRODUITS DES ACTIONS, PARTS SOCIALES ET REVENUS ASSIMILES", "page_imprimee": 284, "kind": "article", "id": "152", "titre": "DECLARATION DES PRODUITS DES ACTIONS, PARTS SOCIALES ET REVENUS ASSIMILES"}
+{"texte": "ARTICLE 153.- DECLARATION DES PRODUITS DE PLACEMENTS A REVENU FIXE ET DES REVENUS DES CERTIFICATS DE SUKUK", "page_imprimee": 286, "kind": "article", "id": "153", "titre": "DECLARATION DES PRODUITS DE PLACEMENTS A REVENU FIXE ET DES REVENUS DES CERTIFICATS DE SUKUK"}
+{"texte": "ARTICLE 154.- DECLARATION DES REMUNERATIONS VERSEES A DES PERSONNES NON RESIDENTES", "page_imprimee": 287, "kind": "article", "id": "154", "titre": "DECLARATION DES REMUNERATIONS VERSEES A DES PERSONNES NON RESIDENTES"}
+{"texte": "ARTICLE 154 BIS. - DECLARATION DES REVENUS FONCIERS VERSES A DES PERSONNES PHYSIQUES PAR DES PERSONNES MORALES DE DROIT PUBLIC OU PRIVE AINSI QUE PAR DES PERSONNES PHYSIQUES DONT LES REVENUS PROFESSIONNELS SONT DETERMINES SELON LE REGIME DU RESULTAT NET REEL OU CELUI DU RESULTAT NET SIMPLIFIE", "page_imprimee": 288, "kind": "article", "id": "154-bis", "titre": "DECLARATION DES REVENUS FONCIERS VERSES A DES PERSONNES PHYSIQUES PAR DES PERSONNES MORALES DE DROIT PUBLIC OU PRIVE AINSI QUE PAR DES PERSONNES PHYSIQUES DONT LES REVENUS PROFESSIONNELS SONT DETERMINES SELON LE REGIME DU RESULTAT NET REEL OU CELUI DU RESULTAT NET SIMPLIFIE"}
+{"texte": "ARTICLE 154 TER. - DECLARATION PAYS PAR PAYS", "page_imprimee": 288, "kind": "article", "id": "154-ter", "titre": "DECLARATION PAYS PAR PAYS"}
+{"texte": "ARTICLE 154 QUATER. - DECLARATION DES GAINS DE JEUX DE HASARD PAR INTERNET DE SOURCE ETRANGERE", "page_imprimee": 290, "kind": "article", "id": "154-quater", "titre": "DECLARATION DES GAINS DE JEUX DE HASARD PAR INTERNET DE SOURCE ETRANGERE"}
+{"texte": "ARTICLE 155.- TELEDECLARATION", "page_imprimee": 290, "kind": "article", "id": "155", "titre": "TELEDECLARATION"}
+{"texte": "SECTION III.- OBLIGATIONS DE RETENUE A LA SOURCE", "page_imprimee": 293, "kind": "autre"}
+{"texte": "ARTICLE 156.- RETENUE A LA SOURCE PAR LES EMPLOYEURS ET LES DEBIRENTIERS SUR LES SALAIRES ET RENTES VIAGERES", "page_imprimee": 293, "kind": "article", "id": "156", "titre": "RETENUE A LA SOURCE PAR LES EMPLOYEURS ET LES DEBIRENTIERS SUR LES SALAIRES ET RENTES VIAGERES"}
+{"texte": "ARTICLE 157.- RETENUE A LA SOURCE SUR LES REMUNERATIONS ALLOUEES A DES TIERS ET LES PRODUITS DE LOCATION", "page_imprimee": 294, "kind": "article", "id": "157", "titre": "RETENUE A LA SOURCE SUR LES REMUNERATIONS ALLOUEES A DES TIERS ET LES PRODUITS DE LOCATION"}
+{"texte": "ARTICLE 158.- RETENUE A LA SOURCE SUR LES PRODUITS DES ACTIONS, PARTS SOCIALES ET REVENUS ASSIMILES", "page_imprimee": 295, "kind": "article", "id": "158", "titre": "RETENUE A LA SOURCE SUR LES PRODUITS DES ACTIONS, PARTS SOCIALES ET REVENUS ASSIMILES"}
+{"texte": "ARTICLE 159.- RETENUE A LA SOURCE SUR LES PRODUITS DE PLACEMENTS A REVENU FIXE ET SUR LES REVENUS DES CERTIFICATS DE SUKUK", "page_imprimee": 295, "kind": "article", "id": "159", "titre": "RETENUE A LA SOURCE SUR LES PRODUITS DE PLACEMENTS A REVENU FIXE ET SUR LES REVENUS DES CERTIFICATS DE SUKUK"}
+{"texte": "ARTICLE 160.- RETENUE A LA SOURCE SUR LES PRODUITS BRUTS PERÇUS PAR LES PERSONNES PHYSIQUES OU MORALES NON RESIDENTES", "page_imprimee": 296, "kind": "article", "id": "160", "titre": "RETENUE A LA SOURCE SUR LES PRODUITS BRUTS PERCUS PAR LES PERSONNES PHYSIQUES OU MORALES NON RESIDENTES"}
+{"texte": "ARTICLE 160 BIS .- RETENUE A LA SOURCE AU TITRE DES REVENUS FONCIERS VERSES A DES PERSONNES PHYSIQUES PAR DES PERSONNES MORALES DE DROIT PUBLIC OU PRIVE ET PAR DES PERSONNES PHYSIQUES DONT LES REVENUS PROFESSIONNELS SONT DETERMINES SELON LE REGIME DU RESULTAT NET REEL OU CELUI DU RESULTAT NET SIMPLIFIE", "page_imprimee": 296, "kind": "article", "id": "160-bis", "titre": "RETENUE A LA SOURCE AU TITRE DES REVENUS FONCIERS VERSES A DES PERSONNES PHYSIQUES PAR DES PERSONNES MORALES DE DROIT PUBLIC OU PRIVE ET PAR DES PERSONNES PHYSIQUES DONT LES REVENUS PROFESSIONNELS SONT DETERMINES SELON LE REGIME DU RESULTAT NET REEL OU CELUI DU RESULTAT NET SIMPLIFIE"}
+{"texte": "ARTICLE 160 TER. - RETENUE A LA SOURCE SUR LES GAINS DE JEUX DE HASARD PAR INTERNET DE SOURCE ETRANGERE", "page_imprimee": 297, "kind": "article", "id": "160-ter", "titre": "RETENUE A LA SOURCE SUR LES GAINS DE JEUX DE HASARD PAR INTERNET DE SOURCE ETRANGERE"}
+{"texte": "ARTICLE 160 QUATER.- RETENUE A LA SOURCE SUR LES MONTANTS VERSES SUITE AU TRANSFERT DE PROPRIETE D'IMMEUBLES ET DROITS REELS IMMOBILIERS EN EXECUTION D'UNE DECISION JUDICIAIRE", "page_imprimee": 297, "kind": "article", "id": "160-quater", "titre": "RETENUE A LA SOURCE SUR LES MONTANTS VERSES SUITE AU TRANSFERT DE PROPRIETE D'IMMEUBLES ET DROITS REELS IMMOBILIERS EN EXECUTION D'UNE DECISION JUDICIAIRE"}
+{"texte": "CHAPITRE III", "page_imprimee": 298, "kind": "autre"}
+{"texte": "IMPOSITION DES PLUS-VALUES CONSTATEES", "page_imprimee": 298, "kind": "autre"}
+{"texte": "OU REALISEES A L'OCCASION DES CESSIONS, OU RETRAITS D'ELEMENTS D'ACTIF, CESSATIONS, FUSIONS ET TRANSFORMATION DE LA FORME JURIDIQUE", "page_imprimee": 298, "kind": "autre"}
+{"texte": "ARTICLE 161.- PLUS-VALUES CONSTATEES OU REALISEES EN COURS OU EN FIN D'EXPLOITATION", "page_imprimee": 298, "kind": "article", "id": "161", "titre": "PLUS-VALUES CONSTATEES OU REALISEES EN COURS OU EN FIN D'EXPLOITATION"}
+{"texte": "ARTICLE 161 BIS.- REGIME D'INCITATION FISCALE AUX OPERATIONS DE RESTRUCTURATION DES GROUPES DE SOCIETES ET DES ENTREPRISES", "page_imprimee": 299, "kind": "article", "id": "161-bis", "titre": "REGIME D'INCITATION FISCALE AUX OPERATIONS DE RESTRUCTURATION DES GROUPES DE SOCIETES ET DES ENTREPRISES"}
+{"texte": "ARTICLE 161 TER- REGIME INCITATIF APPLICABLE AUX OPERATIONS D'APPORT DU PATRIMOINE", "page_imprimee": 302, "kind": "article", "id": "161-ter", "titre": "REGIME INCITATIF APPLICABLE AUX OPERATIONS D'APPORT DU PATRIMOINE"}
+{"texte": "ARTICLE 161 QUATER.- REGIME INCITATIF APPLICABLE AUX OPERATIONS D'APPORT DES ELEMENTS D'ACTIF ET DE PASSIF DES ASSOCIATIONS DE MICROFINANCE A UNE SOCIETE ANONYME", "page_imprimee": 307, "kind": "article", "id": "161-quater", "titre": "REGIME INCITATIF APPLICABLE AUX OPERATIONS D'APPORT DES ELEMENTS D'ACTIF ET DE PASSIF DES ASSOCIATIONS DE MICROFINANCE A UNE SOCIETE ANONYME"}
+{"texte": "ARTICLE 161 QUINQUIES.- REGIME INCITATIF APPLICABLE AUX OPERATIONS D'APPORT DES BIENS IMMEUBLES A UN O.P.C.I", "page_imprimee": 308, "kind": "article", "id": "161-quinquies", "titre": "REGIME INCITATIF APPLICABLE AUX OPERATIONS D'APPORT DES BIENS IMMEUBLES A UN O.P.C.I"}
+{"texte": "ARTICLE 162.- REGIME PARTICULIER DES FUSIONS DES SOCIETES", "page_imprimee": 311, "kind": "article", "id": "162", "titre": "REGIME PARTICULIER DES FUSIONS DES SOCIETES"}
+{"texte": "CHAPITRE IV", "page_imprimee": 315, "kind": "autre"}
+{"texte": "DISPOSITIONS DIVERSES", "page_imprimee": 315, "kind": "autre"}
+{"texte": "ARTICLE 163.- COMPUTATION DES DELAIS ET TAUX EN VIGUEUR", "page_imprimee": 315, "kind": "article", "id": "163", "titre": "COMPUTATION DES DELAIS ET TAUX EN VIGUEUR"}
+{"texte": "ARTICLE 164.- OCTROI DES AVANTAGES FISCAUX", "page_imprimee": 315, "kind": "article", "id": "164", "titre": "OCTROI DES AVANTAGES FISCAUX"}
+{"texte": "ARTICLE 164 BIS- TRAITEMENT PREFERENTIEL", "page_imprimee": 316, "kind": "article", "id": "164-bis", "titre": "TRAITEMENT PREFERENTIEL"}
+{"texte": "ARTICLE 165.- (ABROGE)", "page_imprimee": 316, "kind": "article", "id": "165", "titre": "(ABROGE)"}
+{"texte": "DEUXIEME PARTIE", "page_imprimee": 317, "kind": "autre"}
+{"texte": "REGLES DE RECOUVREMENT", "page_imprimee": 317, "kind": "autre"}
+{"texte": "TITRE PREMIER", "page_imprimee": 317, "kind": "autre"}
+{"texte": "DISPOSITIONS COMMUNES", "page_imprimee": 317, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER", "page_imprimee": 317, "kind": "autre"}
+{"texte": "REGLES ET MODALITES", "page_imprimee": 317, "kind": "autre"}
+{"texte": "ARTICLE 166.- CONDITIONS ET MODALITES DE RECOUVREMENT", "page_imprimee": 317, "kind": "article", "id": "166", "titre": "CONDITIONS ET MODALITES DE RECOUVREMENT"}
+{"texte": "ARTICLE 167.- ARRONDISSEMENT DU MONTANT DE L'IMPOT", "page_imprimee": 317, "kind": "article", "id": "167", "titre": "ARRONDISSEMENT DU MONTANT DE L'IMPOT"}
+{"texte": "CHAPITRE II", "page_imprimee": 317, "kind": "autre"}
+{"texte": "DISPOSITIONS DIVERSES", "page_imprimee": 317, "kind": "autre"}
+{"texte": "ARTICLE 168.- PRIVILEGE DU TRESOR", "page_imprimee": 317, "kind": "article", "id": "168", "titre": "PRIVILEGE DU TRESOR"}
+{"texte": "ARTICLE 169 – TELEPAIEMENT", "page_imprimee": 317, "kind": "article", "id": "169", "titre": "TELEPAIEMENT"}
+{"texte": "ARTICLE 169 BIS. – TELESERVICES", "page_imprimee": 319, "kind": "article", "id": "169-bis", "titre": "TELESERVICES"}
+{"texte": "ARTICLE 169 TER. – ECHANGE D'INFORMATIONS", "page_imprimee": 320, "kind": "article", "id": "169-ter", "titre": "ECHANGE D'INFORMATIONS"}
+{"texte": "TITRE II", "page_imprimee": 321, "kind": "autre"}
+{"texte": "DISPOSITIONS SPECIFIQUES", "page_imprimee": 321, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER", "page_imprimee": 321, "kind": "autre"}
+{"texte": "RECOUVREMENT DE L'IMPOT SUR LES SOCIETES", "page_imprimee": 321, "kind": "autre"}
+{"texte": "ARTICLE 170.- RECOUVREMENT PAR PAIEMENT SPONTANE", "page_imprimee": 321, "kind": "article", "id": "170", "titre": "RECOUVREMENT PAR PAIEMENT SPONTANE"}
+{"texte": "ARTICLE 171.- RECOUVREMENT PAR VOIE DE RETENUE A LA SOURCE", "page_imprimee": 324, "kind": "article", "id": "171", "titre": "RECOUVREMENT PAR VOIE DE RETENUE A LA SOURCE"}
+{"texte": "ARTICLE 172.- RECOUVREMENT PAR VOIE DE ROLE", "page_imprimee": 324, "kind": "article", "id": "172", "titre": "RECOUVREMENT PAR VOIE DE ROLE"}
+{"texte": "CHAPITRE II", "page_imprimee": 325, "kind": "autre"}
+{"texte": "RECOUVREMENT DE L'IMPOT SUR LE REVENU", "page_imprimee": 325, "kind": "autre"}
+{"texte": "ARTICLE 173.- RECOUVREMENT PAR PAIEMENT SPONTANE", "page_imprimee": 325, "kind": "article", "id": "173", "titre": "RECOUVREMENT PAR PAIEMENT SPONTANE"}
+{"texte": "ARTICLE 174.- RECOUVREMENT PAR VOIE DE RETENUE A LA SOURCE", "page_imprimee": 329, "kind": "article", "id": "174", "titre": "RECOUVREMENT PAR VOIE DE RETENUE A LA SOURCE"}
+{"texte": "ARTICLE 175.- RECOUVREMENT PAR VOIE DE ROLE ET D'ORDRE DE RECETTES", "page_imprimee": 334, "kind": "article", "id": "175", "titre": "RECOUVREMENT PAR VOIE DE ROLE ET D'ORDRE DE RECETTES"}
+{"texte": "CHAPITRE III", "page_imprimee": 335, "kind": "autre"}
+{"texte": "RECOUVREMENT DE LA TAXE SUR LA VALEUR AJOUTEE", "page_imprimee": 335, "kind": "autre"}
+{"texte": "ARTICLE 176.- RECOUVREMENT PAR PAIEMENT SPONTANE", "page_imprimee": 335, "kind": "article", "id": "176", "titre": "RECOUVREMENT PAR PAIEMENT SPONTANE"}
+{"texte": "ARTICLE 177.- RECOUVREMENT PAR ETAT DE PRODUITS", "page_imprimee": 336, "kind": "article", "id": "177", "titre": "RECOUVREMENT PAR ETAT DE PRODUITS"}
+{"texte": "ARTICLE 178.- (ABROGE)", "page_imprimee": 336, "kind": "article", "id": "178", "titre": "(ABROGE)"}
+{"texte": "CHAPITRE IV", "page_imprimee": 336, "kind": "autre"}
+{"texte": "RECOUVREMENT DES DROITS D'ENREGISTREMENT, DES DROITS DE TIMBRE, DE LA TAXE SPECIALE ANNUELLE SUR LES VEHICULES ET DE LA TAXE SUR LES CONTRATS D'ASSURANCES", "page_imprimee": 336, "kind": "autre"}
+{"texte": "ARTICLE 179.- MODES DE RECOUVREMENT", "page_imprimee": 336, "kind": "article", "id": "179", "titre": "MODES DE RECOUVREMENT"}
+{"texte": "CHAPITRE V", "page_imprimee": 339, "kind": "autre"}
+{"texte": "DISPOSITIONS RELATIVES A LA SOLIDARITE", "page_imprimee": 339, "kind": "autre"}
+{"texte": "ARTICLE 180.- SOLIDARITE EN MATIERE D'IMPOT SUR LES SOCIETES", "page_imprimee": 339, "kind": "article", "id": "180", "titre": "SOLIDARITE EN MATIERE D'IMPOT SUR LES SOCIETES"}
+{"texte": "ARTICLE 181.- SOLIDARITE EN MATIERE D'IMPOT SUR LE REVENU AU TITRE DES PROFITS FONCIERS", "page_imprimee": 340, "kind": "article", "id": "181", "titre": "SOLIDARITE EN MATIERE D'IMPOT SUR LE REVENU AU TITRE DES PROFITS FONCIERS"}
+{"texte": "ARTICLE 182.- SOLIDARITE EN MATIERE DE TAXE SUR LA VALEUR AJOUTEE", "page_imprimee": 341, "kind": "article", "id": "182", "titre": "SOLIDARITE EN MATIERE DE TAXE SUR LA VALEUR AJOUTEE"}
+{"texte": "ARTICLE 183.- SOLIDARITE EN MATIERE DE DROITS D'ENREGISTREMENT, DE DROITS DE TIMBRE, DE TAXE SPECIALE ANNUELLE SUR LES VEHICULES ET DE LA TAXE SUR LES CONTRATS D'ASSURANCES", "page_imprimee": 341, "kind": "article", "id": "183", "titre": "SOLIDARITE EN MATIERE DE DROITS D'ENREGISTREMENT, DE DROITS DE TIMBRE, DE TAXE SPECIALE ANNUELLE SUR LES VEHICULES ET DE LA TAXE SUR LES CONTRATS D'ASSURANCES"}
+{"texte": "TROISIEME PARTIE", "page_imprimee": 345, "kind": "autre"}
+{"texte": "SANCTIONS", "page_imprimee": 345, "kind": "autre"}
+{"texte": "TITRE PREMIER", "page_imprimee": 345, "kind": "autre"}
+{"texte": "SANCTIONS EN MATIERE D'ASSIETTE", "page_imprimee": 345, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER", "page_imprimee": 345, "kind": "autre"}
+{"texte": "SANCTIONS COMMUNES", "page_imprimee": 345, "kind": "autre"}
+{"texte": "SECTION I.- SANCTIONS COMMUNES A L'IMPOT SUR LES SOCIETES, A L'IMPOT SUR LE REVENU, A LA TAXE SUR LA VALEUR AJOUTEE ET AUX DROITS D'ENREGISTREMENT", "page_imprimee": 345, "kind": "autre"}
+{"texte": "ARTICLE 184.- SANCTIONS POUR DEFAUT OU RETARD DANS LE DEPOT DES DECLARATIONS FISCALES ET DES ACTES ET CONVENTIONS", "page_imprimee": 345, "kind": "article", "id": "184", "titre": "SANCTIONS POUR DEFAUT OU RETARD DANS LE DEPOT DES DECLARATIONS FISCALES ET DES ACTES ET CONVENTIONS"}
+{"texte": "ARTICLE 185.- SANCTIONS POUR INFRACTION AUX DISPOSITIONS RELATIVES AU DROIT DE COMMUNICATION", "page_imprimee": 347, "kind": "article", "id": "185", "titre": "SANCTIONS POUR INFRACTION AUX DISPOSITIONS RELATIVES AU DROIT DE COMMUNICATION"}
+{"texte": "ARTICLE 185 BIS.- SANCTIONS POUR NON CONSERVATION DE DOCUMENTS", "page_imprimee": 348, "kind": "article", "id": "185-bis", "titre": "SANCTIONS POUR NON CONSERVATION DE DOCUMENTS"}
+{"texte": "ARTICLE 186.- SANCTIONS APPLICABLES EN CAS DE RECTIFICATION DE LA BASE IMPOSABLE", "page_imprimee": 349, "kind": "article", "id": "186", "titre": "SANCTIONS APPLICABLES EN CAS DE RECTIFICATION DE LA BASE IMPOSABLE"}
+{"texte": "ARTICLE 187.- SANCTION POUR FRAUDE OU COMPLICITE DE FRAUDE", "page_imprimee": 350, "kind": "article", "id": "187", "titre": "SANCTION POUR FRAUDE OU COMPLICITE DE FRAUDE"}
+{"texte": "ARTICLE 187 BIS.- SANCTIONS POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA TELEDECLARATION", "page_imprimee": 350, "kind": "article", "id": "187-bis", "titre": "SANCTIONS POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA TELEDECLARATION"}
+{"texte": "SECTION II.- SANCTIONS COMMUNES A L'IMPOT SUR LES SOCIETES, A L'IMPOT SUR LE REVENU, A LA TAXE SUR LA VALEUR AJOUTEE ET AUX DROITS DE TIMBRE", "page_imprimee": 351, "kind": "autre"}
+{"texte": "ARTICLE 188.- SANCTION POUR INFRACTION EN MATIERE DE DECLARATION D'EXISTENCE", "page_imprimee": 351, "kind": "article", "id": "188", "titre": "SANCTION POUR INFRACTION EN MATIERE DE DECLARATION D'EXISTENCE"}
+{"texte": "ARTICLE 189.- SANCTION POUR INFRACTION EN MATIERE DE DECLARATION EN CAS DE CHANGEMENT DU LIEU D'IMPOSITION", "page_imprimee": 351, "kind": "article", "id": "189", "titre": "SANCTION POUR INFRACTION EN MATIERE DE DECLARATION EN CAS DE CHANGEMENT DU LIEU D'IMPOSITION"}
+{"texte": "ARTICLE 190.- SANCTION POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA VENTE EN TOURNEE", "page_imprimee": 351, "kind": "article", "id": "190", "titre": "SANCTION POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA VENTE EN TOURNEE"}
+{"texte": "ARTICLE 191.- SANCTIONS POUR INFRACTION AUX DISPOSITIONS RELATIVES AU DROIT DE CONTROLE ET AUX PROGRAMMES DE LOGEMENTS SOCIAUX ET DE LOGEMENTS DE LA CLASSE MOYENNE", "page_imprimee": 351, "kind": "article", "id": "191", "titre": "SANCTIONS POUR INFRACTION AUX DISPOSITIONS RELATIVES AU DROIT DE CONTROLE ET AUX PROGRAMMES DE LOGEMENTS SOCIAUX ET DE LOGEMENTS DE LA CLASSE MOYENNE"}
+{"texte": "ARTICLE 191 BIS.- SANCTION POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA PRESENTATION DES DOCUMENTS COMPTABLES SUR SUPPORT ELECTRONIQUE", "page_imprimee": 353, "kind": "article", "id": "191-bis", "titre": "SANCTION POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA PRESENTATION DES DOCUMENTS COMPTABLES SUR SUPPORT ELECTRONIQUE"}
+{"texte": "ARTICLE 192.- SANCTIONS PENALES", "page_imprimee": 353, "kind": "article", "id": "192", "titre": "SANCTIONS PENALES"}
+{"texte": "SECTION III.- SANCTIONS COMMUNES A L'IMPOT SUR LES SOCIETES ET A L'IMPOT SUR LE REVENU", "page_imprimee": 354, "kind": "autre"}
+{"texte": "ARTICLE 193.- SANCTION POUR INFRACTION AUX DISPOSITIONS RELATIVES AU REGLEMENT DES TRANSACTIONS", "page_imprimee": 354, "kind": "article", "id": "193", "titre": "SANCTION POUR INFRACTION AUX DISPOSITIONS RELATIVES AU REGLEMENT DES TRANSACTIONS"}
+{"texte": "ARTICLE 194.- SANCTIONS POUR INFRACTION EN MATIERE DE DECLARATION DES REMUNERATIONS ALLOUEES A DES TIERS ET DES PRODUITS DE LOCATION", "page_imprimee": 355, "kind": "article", "id": "194", "titre": "SANCTIONS POUR INFRACTION EN MATIERE DE DECLARATION DES REMUNERATIONS ALLOUEES A DES TIERS ET DES PRODUITS DE LOCATION"}
+{"texte": "ARTICLE 195.- SANCTION POUR INFRACTION EN MATIERE DE DECLARATION DES REMUNERATIONS VERSEES A DES PERSONNES NON RESIDENTES", "page_imprimee": 356, "kind": "article", "id": "195", "titre": "SANCTION POUR INFRACTION EN MATIERE DE DECLARATION DES REMUNERATIONS VERSEES A DES PERSONNES NON RESIDENTES"}
+{"texte": "ARTICLE 196.- SANCTION POUR INFRACTION EN MATIERE DE REVENUS DE CAPITAUX MOBILIERS", "page_imprimee": 357, "kind": "article", "id": "196", "titre": "SANCTION POUR INFRACTION EN MATIERE DE REVENUS DE CAPITAUX MOBILIERS"}
+{"texte": "ARTICLE 197.- (ABROGE)", "page_imprimee": 358, "kind": "article", "id": "197", "titre": "(ABROGE)"}
+{"texte": "ARTICLE 198.- SANCTIONS POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA RETENUE A LA SOURCE358", "page_imprimee": null, "kind": "article", "id": "198", "titre": "SANCTIONS POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA RETENUE A LA SOURCE358"}
+{"texte": "ARTICLE 198 BIS.- SANCTION POUR DEFAUT DE PRESENTATION DE L'ETAT EXPLICATIF DE L'ORIGINE DU DEFICIT OU DU RESULTAT NUL DECLARE", "page_imprimee": 358, "kind": "article", "id": "198-bis", "titre": "SANCTION POUR DEFAUT DE PRESENTATION DE L'ETAT EXPLICATIF DE L'ORIGINE DU DEFICIT OU DU RESULTAT NUL DECLARE"}
+{"texte": "ARTICLE 198 TER. - SANCTIONS POUR DEFAUT DE MENTION DE L'IDENTIFIANT COMMUN DE L'ENTREPRISE", "page_imprimee": 359, "kind": "article", "id": "198-ter", "titre": "SANCTIONS POUR DEFAUT DE MENTION DE L'IDENTIFIANT COMMUN DE L'ENTREPRISE"}
+{"texte": "CHAPITRE II", "page_imprimee": 359, "kind": "autre"}
+{"texte": "SANCTIONS SPECIFIQUES", "page_imprimee": 359, "kind": "autre"}
+{"texte": "SECTION I.- SANCTIONS SPECIFIQUES A L'IMPOT SUR LES SOCIETES", "page_imprimee": 359, "kind": "autre"}
+{"texte": "ARTICLE 199.- SANCTIONS POUR INFRACTION AUX OBLIGATIONS DES SOCIETES A PREPONDERANCE IMMOBILIERE", "page_imprimee": 359, "kind": "article", "id": "199", "titre": "SANCTIONS POUR INFRACTION AUX OBLIGATIONS DES SOCIETES A PREPONDERANCE IMMOBILIERE"}
+{"texte": "ARTICLE 199 BIS. - SANCTION POUR DEFAUT DE DEPOT OU DE DEPOT INCOMPLET DE LA DECLARATION PAYS PAR PAYS", "page_imprimee": 359, "kind": "article", "id": "199-bis", "titre": "SANCTION POUR DEFAUT DE DEPOT OU DE DEPOT INCOMPLET DE LA DECLARATION PAYS PAR PAYS"}
+{"texte": "SECTION II.- SANCTIONS SPECIFIQUES A L'IMPOT SUR LE REVENU", "page_imprimee": 360, "kind": "autre"}
+{"texte": "ARTICLE 200.- SANCTIONS POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA DECLARATION DES TRAITEMENTS ET SALAIRES, DE PENSIONS ET DE RENTES VIAGERES", "page_imprimee": 360, "kind": "article", "id": "200", "titre": "SANCTIONS POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA DECLARATION DES TRAITEMENTS ET SALAIRES, DE PENSIONS ET DE RENTES VIAGERES"}
+{"texte": "ARTICLE 201.- SANCTION POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA DECLARATION D'IDENTITE FISCALE", "page_imprimee": 361, "kind": "article", "id": "201", "titre": "SANCTION POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA DECLARATION D'IDENTITE FISCALE"}
+{"texte": "ARTICLE 202.- (ABROGE)", "page_imprimee": 361, "kind": "article", "id": "202", "titre": "(ABROGE)"}
+{"texte": "ARTICLE 203.- SANCTION POUR INFRACTION AUX DECLARATIONS RELATIVES AUX INTERETS VERSES AUX NON-RESIDENTS", "page_imprimee": 361, "kind": "article", "id": "203", "titre": "SANCTION POUR INFRACTION AUX DECLARATIONS RELATIVES AUX INTERETS VERSES AUX NON-RESIDENTS"}
+{"texte": "ARTICLE 203 BIS.- SANCTIONS POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA DECLARATION DES REVENUS FONCIERS SOUMIS A L'IMPOT PAR VOIE DE RETENUE A LA SOURCE", "page_imprimee": 362, "kind": "article", "id": "203-bis", "titre": "SANCTIONS POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA DECLARATION DES REVENUS FONCIERS SOUMIS A L'IMPOT PAR VOIE DE RETENUE A LA SOURCE"}
+{"texte": "ARTICLE 203 TER.- SANCTIONS POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA DECLARATION DES GAINS DE JEUX DE HASARD PAR INTERNET DE SOURCE ETRANGERE", "page_imprimee": 362, "kind": "article", "id": "203-ter", "titre": "SANCTIONS POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA DECLARATION DES GAINS DE JEUX DE HASARD PAR INTERNET DE SOURCE ETRANGERE"}
+{"texte": "SECTION III.- SANCTIONS SPECIFIQUES A LA TAXE SUR LA VALEUR AJOUTEE", "page_imprimee": 362, "kind": "autre"}
+{"texte": "ARTICLE 204.- SANCTIONS POUR INFRACTION AUX OBLIGATIONS DE DECLARATION", "page_imprimee": 362, "kind": "article", "id": "204", "titre": "SANCTIONS POUR INFRACTION AUX OBLIGATIONS DE DECLARATION"}
+{"texte": "ARTICLE 204 BIS. - SANCTION POUR INFRACTION AU DELAI DU DROIT A DEDUCTION", "page_imprimee": 363, "kind": "article", "id": "204-bis", "titre": "SANCTION POUR INFRACTION AU DELAI DU DROIT A DEDUCTION"}
+{"texte": "SECTION IV.- SANCTIONS SPECIFIQUES AUX DROITS D'ENREGISTREMENT", "page_imprimee": 364, "kind": "autre"}
+{"texte": "ARTICLE 205.- SANCTIONS POUR NON RESPECT DES CONDITIONS D'EXONERATION OU DE REDUCTION DES DROITS D'ENREGISTREMENT", "page_imprimee": 364, "kind": "article", "id": "205", "titre": "SANCTIONS POUR NON RESPECT DES CONDITIONS D'EXONERATION OU DE REDUCTION DES DROITS D'ENREGISTREMENT"}
+{"texte": "ARTICLE 206.- SANCTIONS POUR FRAUDE EN MATIERE DE DONATION", "page_imprimee": 364, "kind": "article", "id": "206", "titre": "SANCTIONS POUR FRAUDE EN MATIERE DE DONATION"}
+{"texte": "ARTICLE 206 BIS.- SANCTIONS APPLICABLES AUX PERSONNES ACCOMPLISSANT LA FORMALITE DE L'ENREGISTREMENT PAR PROCEDE ELECTRONIQUE", "page_imprimee": 365, "kind": "article", "id": "206-bis", "titre": "SANCTIONS APPLICABLES AUX PERSONNES ACCOMPLISSANT LA FORMALITE DE L'ENREGISTREMENT PAR PROCEDE ELECTRONIQUE"}
+{"texte": "ARTICLE 207.- SANCTIONS APPLICABLES AUX NOTAIRES", "page_imprimee": 366, "kind": "article", "id": "207", "titre": "SANCTIONS APPLICABLES AUX NOTAIRES"}
+{"texte": "SECTION V.- SANCTIONS SPECIFIQUES AUX DROITS DE TIMBRE", "page_imprimee": 366, "kind": "autre"}
+{"texte": "ARTICLE 207 BIS.- SANCTIONS POUR INFRACTION AUX MODES DE PAIEMENT DES DROITS DE TIMBRE", "page_imprimee": 366, "kind": "article", "id": "207-bis", "titre": "SANCTIONS POUR INFRACTION AUX MODES DE PAIEMENT DES DROITS DE TIMBRE"}
+{"texte": "SECTION VI.- SANCTIONS SPECIFIQUES A LA TAXE SUR LES CONTRATS D'ASSURANCES", "page_imprimee": 367, "kind": "autre"}
+{"texte": "ARTICLE 207 TER.- SANCTIONS POUR INFRACTIONS EN MATIERE DE LA TAXE SUR LES CONTRATS D'ASSURANCES", "page_imprimee": 367, "kind": "article", "id": "207-ter", "titre": "SANCTIONS POUR INFRACTIONS EN MATIERE DE LA TAXE SUR LES CONTRATS D'ASSURANCES"}
+{"texte": "TITRE II", "page_imprimee": 368, "kind": "autre"}
+{"texte": "SANCTIONS EN MATIERE DE RECOUVREMENT", "page_imprimee": 368, "kind": "autre"}
+{"texte": "ARTICLE 208.- SANCTIONS POUR PAIEMENT TARDIF DES IMPOTS, DROITS ET TAXES", "page_imprimee": 368, "kind": "article", "id": "208", "titre": "SANCTIONS POUR PAIEMENT TARDIF DES IMPOTS, DROITS ET TAXES"}
+{"texte": "ARTICLE 208 BIS. - SANCTIONS POUR INFRACTION AUX DISPOSITIONS RELATIVES AU TELEPAIEMENT", "page_imprimee": 369, "kind": "article", "id": "208-bis", "titre": "SANCTIONS POUR INFRACTION AUX DISPOSITIONS RELATIVES AU TELEPAIEMENT"}
+{"texte": "ARTICLE 209.- EXIGIBILITE DES SANCTIONS", "page_imprimee": 370, "kind": "article", "id": "209", "titre": "EXIGIBILITE DES SANCTIONS"}
+{"texte": "LIVRE II", "page_imprimee": 371, "kind": "autre"}
+{"texte": "PROCEDURES FISCALES", "page_imprimee": 371, "kind": "autre"}
+{"texte": "TITRE PREMIER", "page_imprimee": 371, "kind": "autre"}
+{"texte": "LE CONTROLE DE L'IMPÔT", "page_imprimee": 371, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER", "page_imprimee": 371, "kind": "autre"}
+{"texte": "DROIT DE CONTROLE DE L'ADMINISTRATION ET OBLIGATION DE CONSERVATION DES DOCUMENTS COMPTABLES", "page_imprimee": 371, "kind": "autre"}
+{"texte": "SECTION I.- DISPOSITIONS GENERALES", "page_imprimee": 371, "kind": "autre"}
+{"texte": "ARTICLE 210.- DROIT DE CONTROLE", "page_imprimee": 371, "kind": "article", "id": "210", "titre": "DROIT DE CONTROLE"}
+{"texte": "ARTICLE 211.- CONSERVATION DES DOCUMENTS COMPTABLES", "page_imprimee": 374, "kind": "article", "id": "211", "titre": "CONSERVATION DES DOCUMENTS COMPTABLES"}
+{"texte": "ARTICLE 212.- VERIFICATION DE COMPTABILITE", "page_imprimee": 375, "kind": "article", "id": "212", "titre": "VERIFICATION DE COMPTABILITE"}
+{"texte": "ARTICLE 212 BIS.- (ABROGE)", "page_imprimee": 378, "kind": "article", "id": "212-bis", "titre": "(ABROGE)"}
+{"texte": "ARTICLE 213.- POUVOIR D'APPRECIATION DE L'ADMINISTRATION", "page_imprimee": 378, "kind": "article", "id": "213", "titre": "POUVOIR D'APPRECIATION DE L'ADMINISTRATION"}
+{"texte": "ARTICLE 214.- DROIT DE COMMUNICATION ET ECHANGE D'INFORMATIONS", "page_imprimee": 380, "kind": "article", "id": "214", "titre": "DROIT DE COMMUNICATION ET ECHANGE D'INFORMATIONS"}
+{"texte": "SECTION II.- DISPOSITIONS PARTICULIERES A CERTAINS IMPOTS", "page_imprimee": 385, "kind": "autre"}
+{"texte": "I. - DISPOSITIONS PARTICULIERES A L'IMPOT SUR LE REVENU", "page_imprimee": 385, "kind": "autre"}
+{"texte": "ARTICLE 215.- CONTROLE DE LA CONSISTANCE DES BIENS EN MATIERE DE REVENUS AGRICOLES", "page_imprimee": 385, "kind": "article", "id": "215", "titre": "CONTROLE DE LA CONSISTANCE DES BIENS EN MATIERE DE REVENUS AGRICOLES"}
+{"texte": "ARTICLE 216.- EXAMEN DE L'ENSEMBLE DE LA SITUATION FISCALE DES PERSONNES PHYSIQUES", "page_imprimee": 386, "kind": "article", "id": "216", "titre": "EXAMEN DE L'ENSEMBLE DE LA SITUATION FISCALE DES PERSONNES PHYSIQUES"}
+{"texte": "II.- DISPOSITIONS PARTICULIERES AUX DROITS D'ENREGISTREMENT", "page_imprimee": 390, "kind": "autre"}
+{"texte": "ARTICLE 217.- CONTROLE DES PRIX OU DECLARATIONS ESTIMATIVES", "page_imprimee": 390, "kind": "article", "id": "217", "titre": "CONTROLE DES PRIX OU DECLARATIONS ESTIMATIVES"}
+{"texte": "ARTICLE 218.- DROIT DE PREEMPTION AU PROFIT DE L'ETAT", "page_imprimee": 390, "kind": "article", "id": "218", "titre": "DROIT DE PREEMPTION AU PROFIT DE L'ETAT"}
+{"texte": "CHAPITRE II", "page_imprimee": 392, "kind": "autre"}
+{"texte": "PROCEDURE DE RECTIFICATION DES BASES D'IMPOSITION", "page_imprimee": 392, "kind": "autre"}
+{"texte": "SECTION I.- DISPOSITIONS GENERALES", "page_imprimee": 392, "kind": "autre"}
+{"texte": "ARTICLE 219.- FORMES DE NOTIFICATION", "page_imprimee": 392, "kind": "article", "id": "219", "titre": "FORMES DE NOTIFICATION"}
+{"texte": "ARTICLE 220.- PROCEDURE NORMALE DE RECTIFICATION DES IMPOSITIONS", "page_imprimee": 394, "kind": "article", "id": "220", "titre": "PROCEDURE NORMALE DE RECTIFICATION DES IMPOSITIONS"}
+{"texte": "ARTICLE 221.- PROCEDURE ACCELEREE DE RECTIFICATION DES IMPOSITIONS", "page_imprimee": 397, "kind": "article", "id": "221", "titre": "PROCEDURE ACCELEREE DE RECTIFICATION DES IMPOSITIONS"}
+{"texte": "ARTICLE 221 BIS. - PROCEDURES DE DEPOT DE LA DECLARATION RECTIFICATIVE", "page_imprimee": 400, "kind": "article", "id": "221-bis", "titre": "PROCEDURES DE DEPOT DE LA DECLARATION RECTIFICATIVE"}
+{"texte": "ARTICLE 221 TER.- PROCEDURE DE CONCLUSION D'UN ACCORD A L'AMIABLE", "page_imprimee": 403, "kind": "article", "id": "221-ter", "titre": "PROCEDURE DE CONCLUSION D'UN ACCORD A L'AMIABLE"}
+{"texte": "SECTION II.- DISPOSITIONS PARTICULIERES", "page_imprimee": 404, "kind": "autre"}
+{"texte": "I.- DISPOSITIONS PARTICULIERES A L'IMPOT SUR LES SOCIETES ET A L'IMPOT SUR LE REVENU", "page_imprimee": 404, "kind": "autre"}
+{"texte": "ARTICLE 222.- REGULARISATION DE L'IMPOT RETENU A LA SOURCE", "page_imprimee": 404, "kind": "article", "id": "222", "titre": "REGULARISATION DE L'IMPOT RETENU A LA SOURCE"}
+{"texte": "II.- DISPOSITIONS PARTICULIERES A L'IMPOT SUR LE REVENU", "page_imprimee": 405, "kind": "autre"}
+{"texte": "ARTICLE 223.- RECTIFICATION EN CAS D'IMPOT RETENU A LA SOURCE AU TITRE DES REVENUS SALARIAUX ET ASSIMILES", "page_imprimee": 405, "kind": "article", "id": "223", "titre": "RECTIFICATION EN CAS D'IMPOT RETENU A LA SOURCE AU TITRE DES REVENUS SALARIAUX ET ASSIMILES"}
+{"texte": "ARTICLE 224.- RECTIFICATION EN MATIERE DE PROFITS FONCIERS", "page_imprimee": 405, "kind": "article", "id": "224", "titre": "RECTIFICATION EN MATIERE DE PROFITS FONCIERS"}
+{"texte": "SECTION III.- LES COMMISSIONS", "page_imprimee": 406, "kind": "autre"}
+{"texte": "I.- DISPOSITIONS COMMUNES", "page_imprimee": 406, "kind": "autre"}
+{"texte": "ARTICLE 225.- LES COMMISSIONS LOCALES DE TAXATION", "page_imprimee": 406, "kind": "article", "id": "225", "titre": "LES COMMISSIONS LOCALES DE TAXATION"}
+{"texte": "ARTICLE 225 BIS.- LES COMMISSIONS REGIONALES DU RECOURS FISCAL", "page_imprimee": 411, "kind": "article", "id": "225-bis", "titre": "LES COMMISSIONS REGIONALES DU RECOURS FISCAL"}
+{"texte": "ARTICLE 226.- LA COMMISSION NATIONALE DU RECOURS FISCAL", "page_imprimee": 414, "kind": "article", "id": "226", "titre": "LA COMMISSION NATIONALE DU RECOURS FISCAL"}
+{"texte": "ARTICLE 226 BIS.- (ABROGE)", "page_imprimee": 419, "kind": "article", "id": "226-bis", "titre": "(ABROGE)"}
+{"texte": "II. - DISPOSITIONS PARTICULIERES A L'IMPOT SUR LE REVENU", "page_imprimee": 420, "kind": "autre"}
+{"texte": "ARTICLE 227.- RECOURS CONTRE LES DECISIONS DE LA COMMISSION LOCALE COMMUNALE", "page_imprimee": 420, "kind": "article", "id": "227", "titre": "RECOURS CONTRE LES DECISIONS DE LA COMMISSION LOCALE COMMUNALE"}
+{"texte": "CHAPITRE III", "page_imprimee": 420, "kind": "autre"}
+{"texte": "LA PROCEDURE DE TAXATION D'OFFICE", "page_imprimee": 420, "kind": "autre"}
+{"texte": "ARTICLE 228.- TAXATION D'OFFICE POUR DEFAUT DE DECLARATION OU DE PRESENTATION D'ACTES ET DE CONVENTIONS", "page_imprimee": 420, "kind": "article", "id": "228", "titre": "TAXATION D'OFFICE POUR DEFAUT DE DECLARATION OU DE PRESENTATION D'ACTES ET DE CONVENTIONS"}
+{"texte": "ARTICLE 228 BIS.- SUSPENSION DE LA PROCEDURE DE TAXATION D'OFFICE DES ENTREPRISES INACTIVES", "page_imprimee": 422, "kind": "article", "id": "228-bis", "titre": "SUSPENSION DE LA PROCEDURE DE TAXATION D'OFFICE DES ENTREPRISES INACTIVES"}
+{"texte": "ARTICLE 229.- TAXATION D'OFFICE POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA PRESENTATION DES DOCUMENTS COMPTABLES ET AU DROIT DE CONTROLE", "page_imprimee": 423, "kind": "article", "id": "229", "titre": "TAXATION D'OFFICE POUR INFRACTION AUX DISPOSITIONS RELATIVES A LA PRESENTATION DES DOCUMENTS COMPTABLES ET AU DROIT DE CONTROLE"}
+{"texte": "ARTICLE 229 BIS.-(ABROGE)", "page_imprimee": 423, "kind": "article", "id": "229-bis", "titre": "(ABROGE)"}
+{"texte": "ARTICLE 230.- PROCEDURE POUR L'APPLICATION DES SANCTIONS POUR INFRACTION AU DROIT DE COMMUNICATION", "page_imprimee": 423, "kind": "article", "id": "230", "titre": "PROCEDURE POUR L'APPLICATION DES SANCTIONS POUR INFRACTION AU DROIT DE COMMUNICATION"}
+{"texte": "ARTICLE 230 BIS- PROCEDURE POUR L'APPLICATION DES SANCTIONS EN CAS DE DECLARATION NE COMPORTANT PAS CERTAINES INDICATIONS", "page_imprimee": 424, "kind": "article", "id": "230-bis", "titre": "PROCEDURE POUR L'APPLICATION DES SANCTIONS EN CAS DE DECLARATION NE COMPORTANT PAS CERTAINES INDICATIONS"}
+{"texte": "ARTICLE 230 TER- PROCEDURE POUR L'APPLICATION DES SANCTIONS POUR DEFAUT DE DECLARATION OU DECLARATION INCOMPLETE AU TITRE DES TRAITEMENTS ET SALAIRES, DES PENSIONS ET AUTRES PRESTATIONS SERVIES SOUS FORME DE CAPITAL OU DE RENTES", "page_imprimee": 424, "kind": "article", "id": "230-ter", "titre": "PROCEDURE POUR L'APPLICATION DES SANCTIONS POUR DEFAUT DE DECLARATION OU DECLARATION INCOMPLETE AU TITRE DES TRAITEMENTS ET SALAIRES, DES PENSIONS ET AUTRES PRESTATIONS SERVIES SOUS FORME DE CAPITAL OU DE RENTES"}
+{"texte": "ARTICLE 230 QUATER- PROCEDURE POUR L'APPLICATION DES SANCTIONS POUR DEFAUT DE PRESENTATION DES DOCUMENTS COMPTABLES SUR SUPPORT ELECTRONIQUE", "page_imprimee": 425, "kind": "article", "id": "230-quater", "titre": "PROCEDURE POUR L'APPLICATION DES SANCTIONS POUR DEFAUT DE PRESENTATION DES DOCUMENTS COMPTABLES SUR SUPPORT ELECTRONIQUE"}
+{"texte": "ARTICLE 231.- PROCEDURE POUR L'APPLICATION DES SANCTIONS PENALES AUX INFRACTIONS FISCALES", "page_imprimee": 425, "kind": "article", "id": "231", "titre": "PROCEDURE POUR L'APPLICATION DES SANCTIONS PENALES AUX INFRACTIONS FISCALES"}
+{"texte": "CHAPITRE IV", "page_imprimee": 426, "kind": "autre"}
+{"texte": "LES DELAIS DE PRESCRIPTION", "page_imprimee": 426, "kind": "autre"}
+{"texte": "SECTION I- DISPOSITIONS GENERALES", "page_imprimee": 426, "kind": "autre"}
+{"texte": "ARTICLE 232.- DISPOSITIONS GENERALES RELATIVES AUX DELAIS DE PRESCRIPTION", "page_imprimee": 426, "kind": "article", "id": "232", "titre": "DISPOSITIONS GENERALES RELATIVES AUX DELAIS DE PRESCRIPTION"}
+{"texte": "SECTION II.- DISPOSITIONS PARTICULIERES", "page_imprimee": 434, "kind": "autre"}
+{"texte": "I.- DISPOSITIONS PARTICULIERES A L'IMPOT SUR LE REVENU", "page_imprimee": 434, "kind": "autre"}
+{"texte": "ARTICLE 233.- DISPOSITIONS RELATIVES AUX DEPOTS EN DIRHAMS DES NON RESIDENTS", "page_imprimee": 434, "kind": "article", "id": "233", "titre": "DISPOSITIONS RELATIVES AUX DEPOTS EN DIRHAMS DES NON RESIDENTS"}
+{"texte": "II.- DISPOSITIONS PARTICULIERES AUX DROITS D'ENREGISTREMENT ET DE TIMBRE", "page_imprimee": 434, "kind": "autre"}
+{"texte": "ARTICLE 234.- DISPOSITIONS RELATIVES A LA DEMANDE DES DROITS", "page_imprimee": 434, "kind": "article", "id": "234", "titre": "DISPOSITIONS RELATIVES A LA DEMANDE DES DROITS"}
+{"texte": "CHAPITRE V", "page_imprimee": 435, "kind": "autre"}
+{"texte": "PROCEDURE D'ACCORD PREALABLE SUR LES PRIX DE TRANSFERT", "page_imprimee": 435, "kind": "autre"}
+{"texte": "ARTICLE 234 BIS- CHAMP D'APPLICATION DE L'ACCORD", "page_imprimee": 435, "kind": "article", "id": "234-bis", "titre": "CHAMP D'APPLICATION DE L'ACCORD"}
+{"texte": "ARTICLE 234 TER- GARANTIES ET NULLITE DE L'ACCORD", "page_imprimee": 435, "kind": "article", "id": "234-ter", "titre": "GARANTIES ET NULLITE DE L'ACCORD"}
+{"texte": "CHAPITRE VI", "page_imprimee": 436, "kind": "autre"}
+{"texte": "DEMANDE DE CONSULTATION FISCALE PREALABLE", "page_imprimee": 436, "kind": "autre"}
+{"texte": "ARTICLE 234 QUATER.- CHAMP D'APPLICATION DE LA DEMANDE DE CONSULTATION FISCALE PREALABLE", "page_imprimee": 436, "kind": "article", "id": "234-quater", "titre": "CHAMP D'APPLICATION DE LA DEMANDE DE CONSULTATION FISCALE PREALABLE"}
+{"texte": "ARTICLE 234 QUINQUIES.- DEMANDE D'AVIS PREALABLE DE L'ADMINISTRATION EN MATIERE D'IMPOT SUR LE REVENU AU TITRE DES PROFITS FONCIERS", "page_imprimee": 437, "kind": "article", "id": "234-quinquies", "titre": "DEMANDE D'AVIS PREALABLE DE L'ADMINISTRATION EN MATIERE D'IMPOT SUR LE REVENU AU TITRE DES PROFITS FONCIERS"}
+{"texte": "TITRE II", "page_imprimee": 439, "kind": "autre"}
+{"texte": "LE CONTENTIEUX DE L'IMPOT", "page_imprimee": 439, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER", "page_imprimee": 439, "kind": "autre"}
+{"texte": "LA PROCEDURE ADMINISTRATIVE", "page_imprimee": 439, "kind": "autre"}
+{"texte": "SECTION I. DISPOSITIONS GENERALES RELATIVES AUX RECLAMATIONS, DEGREVEMENTS ET COMPENSATION", "page_imprimee": 439, "kind": "autre"}
+{"texte": "ARTICLE 235.- DROIT ET DELAI DE RECLAMATION", "page_imprimee": 439, "kind": "article", "id": "235", "titre": "DROIT ET DELAI DE RECLAMATION"}
+{"texte": "ARTICLE 236.- DEGREVEMENTS, REMISES ET MODERATIONS", "page_imprimee": 440, "kind": "article", "id": "236", "titre": "DEGREVEMENTS, REMISES ET MODERATIONS"}
+{"texte": "ARTICLE 237.- COMPENSATION", "page_imprimee": 440, "kind": "article", "id": "237", "titre": "COMPENSATION"}
+{"texte": "SECTION II.- DISPOSITIONS PARTICULIERES", "page_imprimee": 440, "kind": "autre"}
+{"texte": "I.- DISPOSITIONS PARTICULIERES AU DROIT DE RECLAMATION EN MATIERE D'IMPOT SUR LE REVENU", "page_imprimee": 440, "kind": "autre"}
+{"texte": "ARTICLE 238.- DELAI DE RECLAMATION POUR PERTE DE RECOLTES", "page_imprimee": 440, "kind": "article", "id": "238", "titre": "DELAI DE RECLAMATION POUR PERTE DE RECOLTES"}
+{"texte": "ARTICLE 239.- DELAI DE DEGREVEMENT POUR PERTE DE LOYER", "page_imprimee": 441, "kind": "article", "id": "239", "titre": "DELAI DE DEGREVEMENT POUR PERTE DE LOYER"}
+{"texte": "II.- DISPOSITIONS PARTICULIERES EN MATIERE DE RESTITUTION", "page_imprimee": 441, "kind": "autre"}
+{"texte": "ARTICLE 240.- RESTITUTION EN MATIERE DE TAXE SUR LA VALEUR AJOUTEE", "page_imprimee": 441, "kind": "article", "id": "240", "titre": "RESTITUTION EN MATIERE DE TAXE SUR LA VALEUR AJOUTEE"}
+{"texte": "ARTICLE 241.- RESTITUTION EN MATIERE DE DROITS D'ENREGISTREMENT ET DE TAXE SUR LES CONTRATS D'ASSURANCES", "page_imprimee": 441, "kind": "article", "id": "241", "titre": "RESTITUTION EN MATIERE DE DROITS D'ENREGISTREMENT ET DE TAXE SUR LES CONTRATS D'ASSURANCES"}
+{"texte": "ARTICLE 241 BIS.- RESTITUTION EN MATIERE D'IMPOT SUR LE REVENU", "page_imprimee": 443, "kind": "article", "id": "241-bis", "titre": "RESTITUTION EN MATIERE D'IMPOT SUR LE REVENU"}
+{"texte": "CHAPITRE II", "page_imprimee": 445, "kind": "autre"}
+{"texte": "LA PROCEDURE JUDICIAIRE", "page_imprimee": 445, "kind": "autre"}
+{"texte": "ARTICLE 242.- PROCEDURE JUDICIAIRE SUITE AU CONTROLE FISCAL", "page_imprimee": 445, "kind": "article", "id": "242", "titre": "PROCEDURE JUDICIAIRE SUITE AU CONTROLE FISCAL"}
+{"texte": "ARTICLE 243.- PROCEDURE JUDICIAIRE SUITE A RECLAMATION", "page_imprimee": 446, "kind": "article", "id": "243", "titre": "PROCEDURE JUDICIAIRE SUITE A RECLAMATION"}
+{"texte": "TITRE III", "page_imprimee": 447, "kind": "autre"}
+{"texte": "DISPOSITIONS DIVERSES", "page_imprimee": 447, "kind": "autre"}
+{"texte": "ARTICLE 244.- REPRESENTATION DE LA DIRECTION GENERALE DES IMPOTS", "page_imprimee": 447, "kind": "article", "id": "244", "titre": "REPRESENTATION DE LA DIRECTION GENERALE DES IMPOTS"}
+{"texte": "ARTICLE 245.- COMPUTATION DES DELAIS", "page_imprimee": 447, "kind": "article", "id": "245", "titre": "COMPUTATION DES DELAIS"}
+{"texte": "ARTICLE 246.- SECRET PROFESSIONNEL", "page_imprimee": 447, "kind": "article", "id": "246", "titre": "SECRET PROFESSIONNEL"}
+{"texte": "ARTICLE 247.- DATES D'EFFET ET DISPOSITIONS TRANSITOIRES", "page_imprimee": 448, "kind": "article", "id": "247", "titre": "DATES D'EFFET ET DISPOSITIONS TRANSITOIRES"}
+{"texte": "ARTICLE 247 BIS", "page_imprimee": 483, "kind": "article", "id": "247-bis", "titre": ""}
+{"texte": "ARTICLE 247 TER- ENCOURAGEMENT DU PAIEMENT MOBILE", "page_imprimee": 486, "kind": "article", "id": "247-ter", "titre": "ENCOURAGEMENT DU PAIEMENT MOBILE"}
+{"texte": "ARTICLE 248.- ABROGATIONS", "page_imprimee": 486, "kind": "article", "id": "248", "titre": "ABROGATIONS"}
+{"texte": "LIVRE III", "page_imprimee": 488, "kind": "autre"}
+{"texte": "AUTRES DROITS ET TAXES", "page_imprimee": 488, "kind": "autre"}
+{"texte": "TITRE PREMIER", "page_imprimee": 488, "kind": "autre"}
+{"texte": "DROITS DE TIMBRE", "page_imprimee": 488, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER", "page_imprimee": 488, "kind": "autre"}
+{"texte": "CHAMP D'APPLICATION", "page_imprimee": 488, "kind": "autre"}
+{"texte": "ARTICLE 249.- ACTES, DOCUMENTS ET ECRITS IMPOSABLES", "page_imprimee": 488, "kind": "article", "id": "249", "titre": "ACTES, DOCUMENTS ET ECRITS IMPOSABLES"}
+{"texte": "ARTICLE 250.- EXONERATIONS", "page_imprimee": 488, "kind": "article", "id": "250", "titre": "EXONERATIONS"}
+{"texte": "CHAPITRE II", "page_imprimee": 493, "kind": "autre"}
+{"texte": "LIQUIDATION ET TARIF", "page_imprimee": 493, "kind": "autre"}
+{"texte": "ARTICLE 251.- LIQUIDATION", "page_imprimee": 493, "kind": "article", "id": "251", "titre": "LIQUIDATION"}
+{"texte": "ARTICLE 252.- TARIF DES DROITS", "page_imprimee": 493, "kind": "article", "id": "252", "titre": "TARIF DES DROITS"}
+{"texte": "CHAPITRE III", "page_imprimee": 499, "kind": "autre"}
+{"texte": "DISPOSITIONS DIVERSES", "page_imprimee": 499, "kind": "autre"}
+{"texte": "ARTICLE 253.- OBLITERATION DES TIMBRES MOBILES", "page_imprimee": 499, "kind": "article", "id": "253", "titre": "OBLITERATION DES TIMBRES MOBILES"}
+{"texte": "ARTICLE 254.- DECLARATION DES EXPLOITANTS DE SALLES DE SPECTACLES CINEMATOGRAPHIQUES, DES ORGANISMES CHARGES DE LA GESTION OU DE LA VENTE DES ESPACES PUBLICITAIRES SUR ECRAN ET AUTRES ENTREPRISES", "page_imprimee": 500, "kind": "article", "id": "254", "titre": "DECLARATION DES EXPLOITANTS DE SALLES DE SPECTACLES CINEMATOGRAPHIQUES, DES ORGANISMES CHARGES DE LA GESTION OU DE LA VENTE DES ESPACES PUBLICITAIRES SUR ECRAN ET AUTRES ENTREPRISES"}
+{"texte": "ARTICLE 255.- PRESENTATION DES CONNAISSEMENTS", "page_imprimee": 501, "kind": "article", "id": "255", "titre": "PRESENTATION DES CONNAISSEMENTS"}
+{"texte": "ARTICLE 256.- OBLIGATIONS COMMUNES", "page_imprimee": 501, "kind": "article", "id": "256", "titre": "OBLIGATIONS COMMUNES"}
+{"texte": "ARTICLE 257.- AGENTS VERBALISATEURS", "page_imprimee": 501, "kind": "article", "id": "257", "titre": "AGENTS VERBALISATEURS"}
+{"texte": "ARTICLE 258.- CONTROLE ET CONTENTIEUX", "page_imprimee": 501, "kind": "article", "id": "258", "titre": "CONTROLE ET CONTENTIEUX"}
+{"texte": "TITRE II", "page_imprimee": 502, "kind": "autre"}
+{"texte": "TAXE SPECIALE ANNUELLE SUR LES VEHICULES", "page_imprimee": 502, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER", "page_imprimee": 502, "kind": "autre"}
+{"texte": "CHAMP D'APPLICATION", "page_imprimee": 502, "kind": "autre"}
+{"texte": "ARTICLE 259.- VEHICULES IMPOSABLES", "page_imprimee": 502, "kind": "article", "id": "259", "titre": "VEHICULES IMPOSABLES"}
+{"texte": "ARTICLE 260.- EXONERATIONS", "page_imprimee": 502, "kind": "article", "id": "260", "titre": "EXONERATIONS"}
+{"texte": "ARTICLE 260 BIS.- EXONERATIONS TEMPORAIRES", "page_imprimee": 505, "kind": "article", "id": "260-bis", "titre": "EXONERATIONS TEMPORAIRES"}
+{"texte": "CHAPITRE II", "page_imprimee": 505, "kind": "autre"}
+{"texte": "LIQUIDATION DE LA TAXE", "page_imprimee": 505, "kind": "autre"}
+{"texte": "ARTICLE 261.- DELAI D'IMPOSITION", "page_imprimee": 505, "kind": "article", "id": "261", "titre": "DELAI D'IMPOSITION"}
+{"texte": "ARTICLE 262.- TARIF", "page_imprimee": 506, "kind": "article", "id": "262", "titre": "TARIF"}
+{"texte": "CHAPITRE III", "page_imprimee": 508, "kind": "autre"}
+{"texte": "OBLIGATIONS", "page_imprimee": 508, "kind": "autre"}
+{"texte": "ARTICLE 263.- OBLIGATIONS DES PROPRIETAIRES DES VEHICULES", "page_imprimee": 508, "kind": "article", "id": "263", "titre": "OBLIGATIONS DES PROPRIETAIRES DES VEHICULES"}
+{"texte": "ARTICLE 264.- OBLIGATIONS DES AGENTS DE LA SURETE NATIONALE", "page_imprimee": 509, "kind": "article", "id": "264", "titre": "OBLIGATIONS DES AGENTS DE LA SURETE NATIONALE"}
+{"texte": "CHAPITRE IV", "page_imprimee": 509, "kind": "autre"}
+{"texte": "DISPOSITIONS DIVERSES", "page_imprimee": 509, "kind": "autre"}
+{"texte": "ARTICLE 265.- AGENTS COMPETENTS POUR CONSTATER LES INFRACTIONS", "page_imprimee": 509, "kind": "article", "id": "265", "titre": "AGENTS COMPETENTS POUR CONSTATER LES INFRACTIONS"}
+{"texte": "ARTICLE 266.- MODALITES D'APPLICATION", "page_imprimee": 509, "kind": "article", "id": "266", "titre": "MODALITES D'APPLICATION"}
+{"texte": "TITRE III", "page_imprimee": 510, "kind": "autre"}
+{"texte": "CONTRIBUTION SOCIALE DE SOLIDARITE", "page_imprimee": 510, "kind": "autre"}
+{"texte": "SUR LES BENEFICES ET LES REVENUS", "page_imprimee": 510, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER", "page_imprimee": 510, "kind": "autre"}
+{"texte": "CHAMP D'APPLICATION", "page_imprimee": 510, "kind": "autre"}
+{"texte": "ARTICLE 267.- PERSONNES IMPOSABLES", "page_imprimee": 510, "kind": "article", "id": "267", "titre": "PERSONNES IMPOSABLES"}
+{"texte": "CHAPITRE II", "page_imprimee": 510, "kind": "autre"}
+{"texte": "LIQUIDATION ET TAUX", "page_imprimee": 510, "kind": "autre"}
+{"texte": "ARTICLE 268.- LIQUIDATION", "page_imprimee": 510, "kind": "article", "id": "268", "titre": "LIQUIDATION"}
+{"texte": "ARTICLE 269.- TAUX", "page_imprimee": 511, "kind": "article", "id": "269", "titre": "TAUX"}
+{"texte": "CHAPITRE III", "page_imprimee": 511, "kind": "autre"}
+{"texte": "OBLIGATIONS", "page_imprimee": 511, "kind": "autre"}
+{"texte": "ARTICLE 270.- OBLIGATIONS DE DECLARATION", "page_imprimee": 511, "kind": "article", "id": "270", "titre": "OBLIGATIONS DE DECLARATION"}
+{"texte": "ARTICLE 271.- OBLIGATIONS DE VERSEMENT", "page_imprimee": 511, "kind": "article", "id": "271", "titre": "OBLIGATIONS DE VERSEMENT"}
+{"texte": "CHAPITRE IV", "page_imprimee": 512, "kind": "autre"}
+{"texte": "RECOUVREMENT, SANCTIONS ET REGLES DE PROCEDURES", "page_imprimee": 512, "kind": "autre"}
+{"texte": "ARTICLE 272.-RECOUVREMENT, CONTROLE, CONTENTIEUX, SANCTIONS ET PRESCRIPTION", "page_imprimee": 512, "kind": "article", "id": "272", "titre": "RECOUVREMENT, CONTROLE, CONTENTIEUX, SANCTIONS ET PRESCRIPTION"}
+{"texte": "ARTICLE 273.- DUREE D'APPLICATION", "page_imprimee": 512, "kind": "article", "id": "273", "titre": "DUREE D'APPLICATION"}
+{"texte": "TITRE IV CONTRIBUTION SOCIALE DE SOLIDARITE SUR LES LIVRAISONS A", "page_imprimee": 513, "kind": "autre"}
+{"texte": "SOI-MEME DE CONSTRUCTION D'HABITATION PERSONNELLE", "page_imprimee": 513, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER CHAMP D'APPLICATION", "page_imprimee": 513, "kind": "autre"}
+{"texte": "ARTICLE 274.- PERSONNES IMPOSABLES", "page_imprimee": 513, "kind": "article", "id": "274", "titre": "PERSONNES IMPOSABLES"}
+{"texte": "CHAPITRE II LIQUIDATION, TARIF ET EXONERATION", "page_imprimee": 513, "kind": "autre"}
+{"texte": "ARTICLE 275.- LIQUIDATION ET TARIFS", "page_imprimee": 513, "kind": "article", "id": "275", "titre": "LIQUIDATION ET TARIFS"}
+{"texte": "ARTICLE 276.-(ABROGE)", "page_imprimee": 514, "kind": "article", "id": "276", "titre": "(ABROGE)"}
+{"texte": "CHAPITRE III OBLIGATIONS", "page_imprimee": 514, "kind": "autre"}
+{"texte": "ARTICLE 277.- OBLIGATIONS DE DECLARATION", "page_imprimee": 514, "kind": "article", "id": "277", "titre": "OBLIGATIONS DE DECLARATION"}
+{"texte": "ARTICLE 278.- OBLIGATIONS DE VERSEMENT", "page_imprimee": 516, "kind": "article", "id": "278", "titre": "OBLIGATIONS DE VERSEMENT"}
+{"texte": "CHAPITRE IV", "page_imprimee": 516, "kind": "autre"}
+{"texte": "RECOUVREMENT, SANCTIONS ET REGLES DE PROCEDURES", "page_imprimee": 516, "kind": "autre"}
+{"texte": "ARTICLE 279.- RECOUVREMENT, CONTROLE, CONTENTIEUX, SANCTIONS ET PRESCRIPTION", "page_imprimee": 516, "kind": "article", "id": "279", "titre": "RECOUVREMENT, CONTROLE, CONTENTIEUX, SANCTIONS ET PRESCRIPTION"}
+{"texte": "TITRE V", "page_imprimee": 517, "kind": "autre"}
+{"texte": "TAXE SUR LES CONTRATS D'ASSURANCES", "page_imprimee": 517, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER", "page_imprimee": 517, "kind": "autre"}
+{"texte": "CHAMP D'APPLICATION", "page_imprimee": 517, "kind": "autre"}
+{"texte": "ARTICLE 280.- ACTES ASSUJETTIS", "page_imprimee": 517, "kind": "article", "id": "280", "titre": "ACTES ASSUJETTIS"}
+{"texte": "ARTICLE 281.- ACTES NON ASSUJETTIS", "page_imprimee": 518, "kind": "article", "id": "281", "titre": "ACTES NON ASSUJETTIS"}
+{"texte": "ARTICLE 282.- EXONERATIONS", "page_imprimee": 518, "kind": "article", "id": "282", "titre": "EXONERATIONS"}
+{"texte": "CHAPITRE II", "page_imprimee": 520, "kind": "autre"}
+{"texte": "ASSIETTE, LIQUIDATION ET TARIFS DE LA TAXE SUR LES CONTRATS D'ASSURANCES", "page_imprimee": 520, "kind": "autre"}
+{"texte": "ARTICLE 283.- ASSIETTE ET LIQUIDATION DE LA TAXE SUR LES CONTRATS D'ASSURANCES", "page_imprimee": 520, "kind": "article", "id": "283", "titre": "ASSIETTE ET LIQUIDATION DE LA TAXE SUR LES CONTRATS D'ASSURANCES"}
+{"texte": "ARTICLE 284.- TARIF DE LA TAXE", "page_imprimee": 521, "kind": "article", "id": "284", "titre": "TARIF DE LA TAXE"}
+{"texte": "ARTICLE 285 – DECLARATION DE LIQUIDATION DE LA TAXE SUR LES CONTRATS D'ASSURANCES", "page_imprimee": 522, "kind": "article", "id": "285", "titre": "DECLARATION DE LIQUIDATION DE LA TAXE SUR LES CONTRATS D'ASSURANCES"}
+{"texte": "CHAPITRE III : DISPOSITIONS DIVERSES", "page_imprimee": 523, "kind": "autre"}
+{"texte": "ARTICLE 286 - LES MODALITES D'APPLICATION", "page_imprimee": 523, "kind": "article", "id": "286", "titre": "LES MODALITES D'APPLICATION"}
+{"texte": "ARTICLE 287 – CONTROLE ET CONTENTIEUX", "page_imprimee": 523, "kind": "article", "id": "287", "titre": "CONTROLE ET CONTENTIEUX"}
+{"texte": "TITRE VI", "page_imprimee": 524, "kind": "autre"}
+{"texte": "TAXE AERIENNE POUR LA SOLIDARITE ET LA PROMOTION TOURISTIQUE", "page_imprimee": 524, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER", "page_imprimee": 524, "kind": "autre"}
+{"texte": "CHAMP D'APPLICATION", "page_imprimee": 524, "kind": "autre"}
+{"texte": "ARTICLE 288.- PERSONNES ASSUJETTIES A LA TAXE", "page_imprimee": 524, "kind": "article", "id": "288", "titre": "PERSONNES ASSUJETTIES A LA TAXE"}
+{"texte": "ARTICLE 289.- EXONERATIONS", "page_imprimee": 524, "kind": "article", "id": "289", "titre": "EXONERATIONS"}
+{"texte": "CHAPITRE II", "page_imprimee": 525, "kind": "autre"}
+{"texte": "TARIF DE LA TAXE", "page_imprimee": 525, "kind": "autre"}
+{"texte": "ARTICLE 290.- TARIF DE LA TAXE", "page_imprimee": 525, "kind": "article", "id": "290", "titre": "TARIF DE LA TAXE"}
+{"texte": "CHAPITRE III", "page_imprimee": 525, "kind": "autre"}
+{"texte": "OBLIGATIONS", "page_imprimee": 525, "kind": "autre"}
+{"texte": "ARTICLE 291.- OBLIGATIONS DE DECLARATION ET DE VERSEMENT", "page_imprimee": 525, "kind": "article", "id": "291", "titre": "OBLIGATIONS DE DECLARATION ET DE VERSEMENT"}
+{"texte": "CHAPITRE IV", "page_imprimee": 526, "kind": "autre"}
+{"texte": "RECOUVREMENT, SANCTIONS ET REGLES DE PROCEDURES", "page_imprimee": 526, "kind": "autre"}
+{"texte": "ARTICLE 292.- RECOUVREMENT, CONTROLE, CONTENTIEUX, SANCTIONS ET PRESCRIPTION", "page_imprimee": 526, "kind": "article", "id": "292", "titre": "RECOUVREMENT, CONTROLE, CONTENTIEUX, SANCTIONS ET PRESCRIPTION"}
+{"texte": "TITRE VII", "page_imprimee": 527, "kind": "autre"}
+{"texte": "TAXE SPECIALE SUR LE CIMENT", "page_imprimee": 527, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER", "page_imprimee": 527, "kind": "autre"}
+{"texte": "CHAMP D'APPLICATION", "page_imprimee": 527, "kind": "autre"}
+{"texte": "ARTICLE 293.- OPERATIONS TAXABLES", "page_imprimee": 527, "kind": "article", "id": "293", "titre": "OPERATIONS TAXABLES"}
+{"texte": "CHAPITRE II", "page_imprimee": 527, "kind": "autre"}
+{"texte": "LIQUIDATION ET TAUX DE LA TAXE", "page_imprimee": 527, "kind": "autre"}
+{"texte": "ARTICLE 294.- LIQUIDATION", "page_imprimee": 527, "kind": "article", "id": "294", "titre": "LIQUIDATION"}
+{"texte": "ARTICLE 295.- TAUX DE LA TAXE", "page_imprimee": 527, "kind": "article", "id": "295", "titre": "TAUX DE LA TAXE"}
+{"texte": "CHAPITRE III", "page_imprimee": 527, "kind": "autre"}
+{"texte": "OBLIGATIONS", "page_imprimee": 527, "kind": "autre"}
+{"texte": "ARTICLE 296.- OBLIGATIONS DE DECLARATION ET DE VERSEMENT", "page_imprimee": 527, "kind": "article", "id": "296", "titre": "OBLIGATIONS DE DECLARATION ET DE VERSEMENT"}
+{"texte": "CHAPITRE IV", "page_imprimee": 528, "kind": "autre"}
+{"texte": "RECOUVREMENT, SANCTIONS ET REGLES DE PROCEDURES", "page_imprimee": 528, "kind": "autre"}
+{"texte": "ARTICLE 297.- RECOUVREMENT, CONTROLE, CONTENTIEUX, SANCTIONS ET PRESCRIPTION", "page_imprimee": 528, "kind": "article", "id": "297", "titre": "RECOUVREMENT, CONTROLE, CONTENTIEUX, SANCTIONS ET PRESCRIPTION"}
+{"texte": "TITRE VIII", "page_imprimee": 529, "kind": "autre"}
+{"texte": "LA CONTRIBUTION SOCIALE DE SOLIDARITE SUR", "page_imprimee": 529, "kind": "autre"}
+{"texte": "LES BENEFICES DES ENTREPRISES DE JEUX DE HASARD", "page_imprimee": 529, "kind": "autre"}
+{"texte": "CHAPITRE PREMIER", "page_imprimee": 529, "kind": "autre"}
+{"texte": "CHAMP D'APPLICATION", "page_imprimee": 529, "kind": "autre"}
+{"texte": "ARTICLE 298.- PERSONNES IMPOSABLES", "page_imprimee": 529, "kind": "article", "id": "298", "titre": "PERSONNES IMPOSABLES"}
+{"texte": "CHAPITRE II", "page_imprimee": 529, "kind": "autre"}
+{"texte": "LIQUIDATION ET TAUX", "page_imprimee": 529, "kind": "autre"}
+{"texte": "ARTICLE 299.- LIQUIDATION", "page_imprimee": 529, "kind": "article", "id": "299", "titre": "LIQUIDATION"}
+{"texte": "ARTICLE 300.- TAUX", "page_imprimee": 529, "kind": "article", "id": "300", "titre": "TAUX"}
+{"texte": "CHAPITRE III", "page_imprimee": 529, "kind": "autre"}
+{"texte": "OBLIGATIONS", "page_imprimee": 529, "kind": "autre"}
+{"texte": "ARTICLE 301.- OBLIGATIONS DE DECLARATION", "page_imprimee": 529, "kind": "article", "id": "301", "titre": "OBLIGATIONS DE DECLARATION"}
+{"texte": "ARTICLE 302.- OBLIGATIONS DE VERSEMENT", "page_imprimee": 530, "kind": "article", "id": "302", "titre": "OBLIGATIONS DE VERSEMENT"}
+{"texte": "CHAPITRE IV", "page_imprimee": 530, "kind": "autre"}
+{"texte": "RECOUVREMENT, SANCTIONS ET REGLES DE PROCEDURES", "page_imprimee": 530, "kind": "autre"}
+{"texte": "ARTICLE 303.- RECOUVREMENT, CONTROLE, CONTENTIEUX, SANCTIONS ET PRESCRIPTION", "page_imprimee": 530, "kind": "article", "id": "303", "titre": "RECOUVREMENT, CONTROLE, CONTENTIEUX, SANCTIONS ET PRESCRIPTION"}
+{"texte": "ANNEXES AU CODE GENERAL DES IMPOTS", "page_imprimee": 531, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LES LOIS DE FINANCES 2008 A 2026", "page_imprimee": 532, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 38-07 POUR L'ANNEE BUDGETAIRE 2008", "page_imprimee": 533, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 40-08 POUR L'ANNEE BUDGETAIRE 2009", "page_imprimee": 537, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 48-09 POUR L'ANNEE BUDGETAIRE 2010", "page_imprimee": 542, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 43-10 POUR L'ANNEE BUDGETAIRE 2011", "page_imprimee": 545, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 22-12 POUR L'ANNEE BUDGETAIRE 2012", "page_imprimee": 548, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 115-12 POUR L'ANNEE BUDGETAIRE 2013", "page_imprimee": 550, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 110-13 POUR L'ANNEE BUDGETAIRE 2014", "page_imprimee": 554, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 100-14 POUR L'ANNEE BUDGETAIRE 2015", "page_imprimee": 556, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 70-15 POUR L'ANNEE BUDGETAIRE 2016", "page_imprimee": 558, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 73-16 POUR L'ANNEE BUDGETAIRE 2017", "page_imprimee": 562, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 68-17 POUR L'ANNEE BUDGETAIRE 2018", "page_imprimee": 567, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 80 - 18 POUR L'ANNEE BUDGETAIRE 2019", "page_imprimee": 576, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 70 - 19 POUR L'ANNEE BUDGETAIRE 2020", "page_imprimee": 579, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES RECTIFICATIVE N° 35-20 POUR L'ANNEE BUDGETAIRE 2020", "page_imprimee": 588, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 65-20 POUR L'ANNEE BUDGETAIRE 2021", "page_imprimee": 589, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 76-21 POUR L'ANNEE BUDGETAIRE 2022", "page_imprimee": 592, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 50-22 POUR L'ANNEE BUDGETAIRE 2023", "page_imprimee": 594, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 55-23 POUR L'ANNEE BUDGETAIRE 2024", "page_imprimee": 599, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 60-24 POUR L'ANNEE BUDGETAIRE 2025", "page_imprimee": 605, "kind": "autre"}
+{"texte": "DISPOSITIONS FISCALES CONCERNANT LE CODE GENERAL DES IMPOTS PREVUES PAR LA LOI DE FINANCES N° 50-25 POUR L'ANNEE BUDGETAIRE 2026", "page_imprimee": 609, "kind": "autre"}
+{"texte": "TEXTES REGLEMENTAIRES", "page_imprimee": 612, "kind": "autre"}
+{"texte": "DECRET N°2-06-574 DU 10 HIJA 1427 (31 DECEMBRE 2006) PRIS POUR L'APPLICATION DE LA TAXE SUR LA VALEUR AJOUTEE PREVUE AU TITRE III DU CODE GENERAL DES IMPOTS TEL QU'IL A ETE MODIFIE ET COMPLETE", "page_imprimee": 613, "kind": "autre"}
+{"texte": "ANNEXES AU DECRET N° 2-06-574 DU 10 HIJA 1427 (31 DECEMBRE 2006) PRIS POUR L'APPLICATION DE LA TAXE SUR LA VALEUR AJOUTEE PREVUE AU TITRE III DU CODE GENERAL DES IMPOTS", "page_imprimee": 651, "kind": "autre"}
+{"texte": "DECRET N° 2-08-124 DU 3 JOUMADA II 1430 (28 MAI 2009) DESIGNANT LES PROFESSIONS ET ACTIVITES EXCLUES DU REGIME DE LA CONTRIBUTION PROFESSIONNELLE UNIQUE", "page_imprimee": 663, "kind": "autre"}
+{"texte": "DECRET N° 2-08-125 DU 3 JOUMADA II 1430 (28 MAI 2009) RELATIF AUX MODALITES D'EVALUATION DES ELEMENTS DU STOCK A TRANSFERER DE LA SOCIETE ABSORBEE A LA SOCIETE ABSORBANTE", "page_imprimee": 666, "kind": "autre"}
+{"texte": "DECRET N°2-08-132 DU 3 JOUMADA II 1430 (28 MAI 2009) PRIS EN APPLICATION DES ARTICLES 6 ET 31 DU CODE GENERAL DES IMPOTS", "page_imprimee": 668, "kind": "autre"}
+{"texte": "DECRET N° 2-11-248 DU 7 CHAOUAL 1432 (6 SEPTEMBRE 2011) PRIS POUR L'APPLICATION DE L'ARTICLE 68 DU CODE GENERAL DES IMPOTS", "page_imprimee": 670, "kind": "autre"}
+{"texte": "DECRET N° 2-12-132 DU 28 RAMADAN 1433 (17 AOUT 2012) FIXANT LES CONDITIONS D'OCTROI DU STATUT DE CONTRIBUABLE CATEGORISE", "page_imprimee": 671, "kind": "autre"}
+{"texte": "DECRET N° 2-14-74 DU 8 JOUMADA I 1435 (10 MARS 2014) PRIS POUR L'APPLICATION DES DISPOSITIONS DE L'ARTICLE 68 (VIII) DU CODE GENERAL DES IMPOTS. (B.O. N° 6240 DU 20-03-2014)", "page_imprimee": 673, "kind": "autre"}
+{"texte": "DECRET N° 2-14-271 DU 30 JOUMADA II 1435 (30 AVRIL 2014) RELATIF AU REMBOURSEMENT DU CREDIT DE LA TAXE SUR LA VALEUR AJOUTEE CUMULE", "page_imprimee": 674, "kind": "autre"}
+{"texte": "DECRET N° 2-15-135 DU 10 JOUMADA II 1436 (31 MARS 2015) RELATIF AU REMBOURSEMENT DU CREDIT DE TAXE CUMULE", "page_imprimee": 678, "kind": "autre"}
+{"texte": "DECRET N° 2-15-263 DU 20 JOUMADA II 1436 (10 AVRIL 2015) RELATIF A L'EXCLUSION DES CONTRIBUABLES EXERÇANT CERTAINES PROFESSIONS, ACTIVITES ET PRESTATIONS DE SERVICE DU BENEFICE DU REGIME FISCAL APPLICABLE A L'AUTO-ENTREPRENEUR", "page_imprimee": 681, "kind": "autre"}
+{"texte": "DECRET N° 2-15-303 DU 18 RABII I 1437 (30 DECEMBRE 2015) FIXANT LA LISTE DES ACTIVITES INDUSTRIELLES, COMMERCIALES, ARTISANALES ET LA LISTE DES ACTIVITES CONSIDEREES COMME DES PRESTATIONS DE SERVICES, POUVANT ETRE EXERCEES DANS LE CADRE DU STATUT DE L'AUTO-ENTREPRENEUR", "page_imprimee": 683, "kind": "autre"}
+{"texte": "ANNEXE AU DECRET N° 2-15-303 DU 18 RABII I 1437 (30 DECEMBRE 2015) FIXANT LA LISTE DES ACTIVITES INDUSTRIELLES, COMMERCIALES, ARTISANALES ET LES PRESTATIONS DE SERVICES, POUVANT ETRE EXERCEES DANS LE CADRE DU STATUT DE L'AUTO-ENTREPRENEUR", "page_imprimee": 685, "kind": "autre"}
+{"texte": "DECRET N° 2-15-789 DU 9 RABII I 1437 (21 DECEMBRE 2015) PRIS POUR L'APPLICATION DE L'ARTICLE 179-III DU CODE GENERAL DES IMPOTS RELATIF AU RECOUVREMENT DE LA TAXE SPECIALE ANNUELLE SUR LES VEHICULES AUTOMOBILES", "page_imprimee": 694, "kind": "autre"}
+{"texte": "DECRET N° 2-16-571 DU 8 CHAOUAL 1438 (3 JUILLET 2017) FIXANT LES MODALITES DE CONCLUSION D'ACCORD PREALABLE SUR LES PRIX DE TRANSFERT", "page_imprimee": 695, "kind": "autre"}
+{"texte": "DECRET N° 2-18-02 DU 2 RAMADAN 1439 (18 MAI 2018) FIXANT LES MODALITES DE LA DECLARATION DE MISE EN ETAT D'ARRET DES VEHICULES PREVUE A L'ARTICLE 260 BIS DU CODE GENERAL DES IMPOTS", "page_imprimee": 699, "kind": "autre"}
+{"texte": "DECRET N° 2-17-743 DU 5 CHAOUAL 1439 (19 JUIN 2018) FIXANT LES ACTIVITES EXERCEES PAR LES SOCIETES INDUSTRIELLES BENEFICIANT DE L'EXONERATION TEMPORAIRE DE L'IMPOT SUR LES SOCIETES PREVUE A L'ARTICLE 6 (II-B-4°) DU CODE GENERAL DES IMPOTS", "page_imprimee": 701, "kind": "autre"}
+{"texte": "ANNEXE DU DECRET N°2-17-743 DU 5 CHAOUAL 1439 (19 JUIN 2018) FIXANT LES ACTIVITES EXERCEES PAR LES SOCIETES INDUSTRIELLES BENEFICIANT DE L'EXONERATION TEMPORAIRE DE L'IMPOT SUR LES SOCIETES PREVUE A L'ARTICLE 6 (II- B-4°) DU CODE GENERAL DES IMPOTS TEL QUE COMPLETE PAR LE DECRET N°2-24-966 DU 3 JOUMADA II 1446 (5 DECEMBRE 2024)", "page_imprimee": 702, "kind": "autre"}
+{"texte": "DECRET N° 2-18-660 DU 22 RABII I 1440 (30 NOVEMBRE 2018) FIXANT LA LISTE DES ENGINS SPECIAUX DE TRAVAUX PUBLICS EXONERES DE LA TAXE SPECIALE ANNUELLE SUR LES VEHICULES", "page_imprimee": 710, "kind": "autre"}
+{"texte": "DECRET N° 2.21.315 DU 9 HIJA 1442 (20 JUILLET 2021) FIXANT LES ACTIVITES DES ETABLISSEMENTS D'ANIMATION TOURISTIQUE BENEFICIANT DES INCITATIONS FISCALES PREVUES PAR LES ARTICLES 6 (I -B-3°) ET 31 (I-B-2°) DU CODE GENERAL DES IMPOTS", "page_imprimee": 713, "kind": "autre"}
+{"texte": "DECRET N° 2-22-1020 DU 6 JOUMADA II 1447 (27 NOVEMBRE 2025)", "page_imprimee": 714, "kind": "autre"}
+{"texte": "FIXANT LA LISTE ET LES MODALITES DE LA COMMUNICATION DE LA DOCUMENTATION DES PRIX DE TRANSFERT", "page_imprimee": 714, "kind": "autre"}
+{"texte": "ARRETE DU MINISTRE DE L'ECONOMIE ET DES FINANCES N° 1250-12 DU 27 RABII II 1433 (20 MARS 2012) RELATIF AU PLAN D'EPARGNE LOGEMENT", "page_imprimee": 715, "kind": "autre"}
+{"texte": "ARRETE DU MINISTRE DE L'ECONOMIE ET DES FINANCES N° 1251-12 DU 27 RABII II 1433 (20 MARS 2012) RELATIF AU PLAN D'EPARGNE EDUCATION", "page_imprimee": 719, "kind": "autre"}
+{"texte": "ARRETE DU MINISTRE DE L'ECONOMIE ET DES FINANCES N° 1252-12 DU 27 RABII II 1433 (20 MARS 2012) RELATIF AU PLAN D'EPARGNE EN ACTIONS", "page_imprimee": 722, "kind": "autre"}
+{"texte": "ARRETE DU MINISTRE DE L'ECONOMIE ET DES FINANCES N° 1053-12 DU 3 CHAOUAL 1433 (22 AOUT 2012) FIXANT LA COMPOSITION ET LES CONDITIONS DE FONCTIONNEMENT DE LA COMMISSION CHARGEE DE L'EXAMEN DES DEMANDES DU STATUT DE CONTRIBUABLE CATEGORISE", "page_imprimee": 727, "kind": "autre"}
+{"texte": "ARRETE DU MINISTRE DE L'ECONOMIE ET DES FINANCES N° 1054-12 DU 3 CHAOUAL 1433 FIXANT LA PROCEDURE D'OCTROI DU STATUT DE CONTRIBUABLE CATEGORISE. (B.O. N° 6084 DU 20 SEPTEMBRE 2012)", "page_imprimee": 729, "kind": "autre"}
+{"texte": "ARRETE DU MINISTRE DE L'ECONOMIE ET DES FINANCES N° 1167-14 DU 7 JOUMADA II 1435 (7 AVRIL 2014) RELATIF AU PLAN D'EPARGNE ENTREPRISE", "page_imprimee": 732, "kind": "autre"}
+{"texte": "ARRETE DU MINISTRE DE L'ECONOMIE ET DES FINANCES N° 4001-15 DU 9 RABII I", "page_imprimee": 1437, "kind": "autre"}
+{"texte": "(21 DECEMBRE 2015), FIXANT LES MODALITES DE RECOUVREMENT DE LA TAXE SPECIALE ANNUELLE SUR LES VEHICULES AUTOMOBILES POUR LE COMPTE DU COMPTABLE PUBLIC COMPETENT", "page_imprimee": 736, "kind": "autre"}
+{"texte": "DECISION DU MINISTRE DE L'ECONOMIE ET DES FINANCES N°699-18 DU 19 JOUMADA II 1439 (8 MARS 2018) PORTANT MODE DE RECOUVREMENT DES DROITS DE TIMBRE SUR LES COPIES D'ACTES ETABLIES PAR LES NOTAIRES", "page_imprimee": 737, "kind": "autre"}
+{"texte": "TABLEAU RELATIF AUX CŒFFICIENTS DE REEVALUATION DU PROFIT FONCIER FIXES PAR ARRETES DU MINISTRE DE L'ÉCONOMIE ET DES FINANCES POUR LES ANNEES 2015 A 2025", "page_imprimee": 738, "kind": "autre"}
+{"texte": "TAUX DE CHANGE, BASE DE CONVERSION DES REVENUS PERÇUS EN MONNAIE ETRANGERE AU COURS DES ANNEES 2007 A 2024", "page_imprimee": 741, "kind": "autre"}
+{"texte": "EVOLUTION DES TAUX DES INTERETS CREDITEURS APPLICABLES DE 1997 A 2025", "page_imprimee": 743, "kind": "autre"}
+{"texte": "TABLE DES MATIÈRES", "page_imprimee": 744, "kind": "autre"}

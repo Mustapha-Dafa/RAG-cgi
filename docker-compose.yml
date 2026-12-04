@@ -1,0 +1,53 @@
+# Optional. The supported way to run this project is `scripts/dev.ps1` / `scripts/dev.sh`
+# (see README, "Run the web app locally"); compose is here for a machine where you would
+# rather not install Python and Node.
+#
+#   docker compose up --build
+#   → API       http://127.0.0.1:8000/api/health
+#   → front end http://127.0.0.1:5173
+#
+# What it does NOT do, on purpose:
+#   * it does not download the ONNX models and it does not build the indexes. Both are bind
+#     mounted from ./data, so run `python scripts/fetch_models.py` and
+#     `python src/retrieval/build_index.py` on the host first (they are a one-off, ~40 min
+#     cold for the index). Mounting instead of baking keeps the image small and keeps the
+#     corpus - which is the real input of this project - out of a container layer.
+#   * it does not put a key in the image: OPENAI_API_KEY is read from your .env file.
+services:
+  api:
+    image: python:3.12-slim
+    working_dir: /app
+    command: >
+      sh -c "pip install --no-cache-dir -r requirements.txt &&
+             python app/backend/main.py --config config/retrieval.yaml --host 0.0.0.0 --port 8000"
+    environment:
+      # read from the host .env; never written into the image
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+    volumes:
+      - ./:/app
+      # keep the host's virtualenv and node_modules out of the container
+      - /app/.venv
+      - /app/app/frontend/node_modules
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/api/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 120s        # the first start loads bge-m3 and the reranker
+
+  web:
+    image: node:22-alpine
+    working_dir: /app/app/frontend
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0 --port 5173"
+    environment:
+      VITE_API_TARGET: http://api:8000
+    volumes:
+      - ./:/app
+      - /app/app/frontend/node_modules
+    ports:
+      - "5173:5173"
+    depends_on:
+      - api

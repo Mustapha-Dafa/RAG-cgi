@@ -1,0 +1,90 @@
+==============================================================================
+RAPPORT DE DÉCOUPAGE - stratégie « article » - CGI 2026
+==============================================================================
+MAX_TOKENS=800  MIN_TOKENS=60  overlap=1 phrase (≤ 80 tokens, découpes par phrases uniquement)
+Tokenizer : BAAI/bge-m3 (tokenizer.json, add_special_tokens=False)
+Tokenizer EXACT : oui
+
+## 1. Entrées (étape 1)
+Articles CGI en vigueur : 358 ; tokens min=14 médiane=292 moyenne=615.1 p95=2162 max=16995
+Articles au-dessus de chaque seuil : > 400: 138, > 512: 112, > 600: 100, > 800: 72, > 1000: 61, > 1200: 53
+Paragraphes (entrées plates de l'étape 1) : 2129 ; tokens médiane=60 p95=352 max=2138
+Articles avec paragraphes étiquetés : 204 ; avec tableaux : 8 ; avec notes : 262
+Annexes : 52 documents (51 indexés) ; tokens médiane=1213 max=16865 ; documents avec structure détectée : 47
+
+## 2. Résultat
+Chunks : 585  (cgi=358, table=176, annexe=51)
+Par type : article=409, table_row=165, table=11
+Par méthode : whole=410, row=165, table_rows=10
+Par impôt (un chunk peut en compter plusieurs) : (aucun)=227, IR=133, TVA=83, IS=76, COMMUN=64, DE=33, DT=18, TSAV=10, TCA=9, CSS_BENEFICES=7, CSS_JEUX=6, CSS_LASM=5, TASPT=5, TSC=5
+Tokens du texte brut (tous) : min=12 moyenne=557.3 médiane=226 p95=2038 max=16995
+Tokens du texte brut (CGI)  : min=14 moyenne=615.1 médiane=292 p95=2162 max=16995
+Tokens du texte contextuel (CGI, ce qui sera embeddé) : moyenne=857.6 médiane=442 p95=2703 max=19214 ; chunks dont le contextuel dépasse MAX_TOKENS : 147
+  (le contextuel ajoute l'en-tête de hiérarchie et les notes. Fenêtre du modèle d'embedding : bge-m3 = 8192 tokens -> aucun problème ; multilingual-e5-large = 512 tokens -> 205 chunks seraient tronqués, relancer avec --max-tokens 350 si ce modèle est retenu)
+Articles CGI indexés : 358 ; scindés : 0 ; chunks issus d'articles scindés : 0
+
+## 3. Contrôles
+OK Offsets parent.texte[char_start:char_end] == texte : 585/585 ; écarts : []
+OK Sans perte (couverture de 100 % du texte non blanc) : articles en échec : []
+OK Chunks vides : 0
+INFO Chunks > MAX_TOKENS (103) : voulu par la stratégie de référence (aucun découpage) ; les 10 plus gros : [('cgi:247:p0:c1', 16995), ('annexe:annexe-023:p0:c1', 16865), ('cgi:6:p0:c1', 6883), ('cgi:92:p0:c1', 5781), ('cgi:129:p0:c1', 4586), ('cgi:123:p0:c1', 3943), ('annexe:annexe-014:p0:c1', 3882), ('cgi:10:p0:c1', 3841), ('annexe:annexe-012:p0:c1', 3572), ('cgi:232:p0:c1', 3531)]
+INFO Chunks < MIN_TOKENS restants dans des parents scindés : 0 [] ; chunks uniques sous MIN (petits articles entiers) : 27
+OK Notes : 1920 notes des parents indexés ; non rattachées : [] ; rattachées plusieurs fois : [] ; rattachées au niveau article (appel dans un titre) : 120
+OK chunk_id uniques : 585/585 ; doublons : []
+OK Chaînage prev/next : anomalies [] ; OK chunk_index / n_chunks_in_parent : anomalies []
+OK Parents indexés sans chunk : []
+INFO notes_sans_marqueur_dans_texte : 120
+INFO faux_paragraphes_ignorés : 15
+
+## 4. Les 10 plus gros articles et leur découpage
+  - art. 247 : 16995 tokens -> 1 chunks (tokens min=16995 méd=16995 max=16995) ; méthodes : whole=1
+  - art. 6 : 6883 tokens -> 1 chunks (tokens min=6883 méd=6883 max=6883) ; méthodes : whole=1
+  - art. 92 : 5781 tokens -> 1 chunks (tokens min=5781 méd=5781 max=5781) ; méthodes : whole=1
+  - art. 129 : 4586 tokens -> 1 chunks (tokens min=4586 méd=4586 max=4586) ; méthodes : whole=1
+  - art. 123 : 3943 tokens -> 1 chunks (tokens min=3943 méd=3943 max=3943) ; méthodes : whole=1
+  - art. 10 : 3841 tokens -> 1 chunks (tokens min=3841 méd=3841 max=3841) ; méthodes : whole=1
+  - art. 232 : 3531 tokens -> 1 chunks (tokens min=3531 méd=3531 max=3531) ; méthodes : whole=1
+  - art. 133 : 3187 tokens -> 1 chunks (tokens min=3187 méd=3187 max=3187) ; méthodes : whole=1
+  - art. 93 : 3059 tokens -> 1 chunks (tokens min=3059 méd=3059 max=3059) ; méthodes : whole=1
+  - art. 73 : 2677 tokens -> 1 chunks (tokens min=2677 méd=2677 max=2677) ; méthodes : whole=1
+
+## 5. Parents exclus du découpage (listés pour l'accès direct)
+15 parents exclus (aucun chunk), portant 14 notes de bas de page (conservées dans parents.jsonl) : 
+  - cgi:42 (statut: abrogé) p.75 « (abrogé) »
+  - cgi:82-ter (statut: abrogé) p.135 « (abrogé) »
+  - cgi:97 (statut: abrogé) p.178 « (abrogé) »
+  - cgi:98 (statut: abrogé) p.178 « (abrogé) »
+  - cgi:100 (statut: abrogé) p.184 « (abrogé) »
+  - cgi:145-bis (statut: abrogé) p.274 « (abrogé) »
+  - cgi:165 (statut: abrogé) p.315 « (abrogé) »
+  - cgi:178 (statut: abrogé) p.335 « (abrogé) »
+  - cgi:197 (statut: abrogé) p.357 « (abrogé) »
+  - cgi:202 (statut: abrogé) p.360 « (abrogé) »
+  - cgi:212-bis (statut: abrogé) p.377 « (abrogé) »
+  - cgi:226-bis (statut: abrogé) p.418 « (abrogé) »
+  - cgi:229-bis (statut: abrogé) p.422 « (abrogé) »
+  - cgi:276 (statut: abrogé) p.513 « (abrogé) »
+  - annexe:annexe-001 (texte vide (page de garde)) p.531
+
+## 6. Comparaison des stratégies
+stratégie       chunks    cgi  tok moy  tok méd  tok p95  tok max  scindés
+article            585    358    615.1      292     2162    16995        0
+parent_child      1505    932    237.0      159      657      800       72
+(tokens = texte brut des chunks CGI ; « scindés » = articles CGI en plusieurs chunks)
+
+## 7. Anomalies / remarques
+  - art. 10: 'I-B-2° du présent article selon les cond' lu par l'étape 1 comme paragraphe 'I-B' (renvoi coupé en début de ligne) -> ignoré
+  - art. 57: 'C) ci-dessous[^295] ;\n2°- les allocation' lu par l'étape 1 comme paragraphe 'C' (renvoi coupé en début de ligne) -> ignoré
+  - art. 73: 'II-B ci-dessus qui ne font aucune opérat' lu par l'étape 1 comme paragraphe 'II' (renvoi coupé en début de ligne) -> ignoré
+  - art. 128: 'C) ci-dessus, sous réserve des dispositi' lu par l'étape 1 comme paragraphe 'I-C' (renvoi coupé en début de ligne) -> ignoré
+  - art. 133: '28°) ci-dessus et 247 (XII- A) ci-dessou' lu par l'étape 1 comme paragraphe 'I-B-28°' (renvoi coupé en début de ligne) -> ignoré
+  - art. 144: '4°) ci-dessus et/ou les produits non cou' lu par l'étape 1 comme paragraphe 'I-B-4°' (renvoi coupé en début de ligne) -> ignoré
+  - art. 174: '5°) ci-dessus, est effectuée par lesdits' lu par l'étape 1 comme paragraphe 'II-C-5°' (renvoi coupé en début de ligne) -> ignoré
+  - art. 179: 'F) ci-dessous[^1302] ;\nf) les fiches ant' lu par l'étape 1 comme paragraphe 'II-F' (renvoi coupé en début de ligne) -> ignoré
+  - art. 247: '1°-a)) et 165-III ci-dessus, les société' lu par l'étape 1 comme paragraphe 'XIII-1°-a' (renvoi coupé en début de ligne) -> ignoré
+  - art. 279: "4°), soumis aux obligations prévues à l'" lu par l'étape 1 comme paragraphe '4°' (renvoi coupé en début de ligne) -> ignoré
+  - annexe annexe-012: 'III-A ci-dessus, une contribution libéra' lu comme paragraphe 'Article 9 > III' (renvoi coupé en début de ligne) -> ignoré
+  - annexe annexe-021: 'I-A, 174-V, 194-I, 222-A et 228-I du cod' lu comme paragraphe 'Article 7 > I' (renvoi coupé en début de ligne) -> ignoré
+  - annexe annexe-023: '2°) du code général des impôts, est subo' lu comme paragraphe 'Article 1 > 2°' (renvoi coupé en début de ligne) -> ignoré
+  - annexe annexe-023: '22°) et article 92 (I-23°) du code génér' lu comme paragraphe 'Article 9 > 22°' (renvoi coupé en début de ligne) -> ignoré
+  - annexe annexe-023: '43°) du Code Général des Impôts, doivent' lu comme paragraphe 'Article 16 bis > 43°' (renvoi coupé en début de ligne) -> ignoré

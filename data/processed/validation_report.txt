@@ -1,0 +1,111 @@
+==============================================================================
+RAPPORT DE VALIDATION - corpus CGI 2026
+==============================================================================
+Source : CGI-2026.pdf  (765 pages)
+Sommaire : CGI-2026.pdf  pages (743, 765)
+Tableaux de référence : CGI-2026-Tableaux de référence.pdf
+Zones détectées (pages PDF, 1-based) : toc=(743, 765); preamble=(1, 4); code=(5, 530); annexes=(531, 736); ref=(737, 742)
+
+## 1. Numérotation des pages
+Décalage page PDF - folio imprimé (pages du code et des annexes) : {-1: 734}
+Pages dont le décalage diffère de -1 : 
+Pages sans folio détecté : 1, 566
+
+## 2. Bilan du texte (caractères) - rien n'est supprimé sans être compté
+  code: lignes de corps extraites                     863 559
+  code: -> texte des articles                         832 181
+  code: -> intitulés d'articles                        22 795
+  code: -> titres de hiérarchie                         8 015
+  code: -> préambule (annexes.jsonl)                      568
+  code: -> lignes hors article (signalées §9)               0
+  code: écart non expliqué                                  0
+  code: cellules de tableaux extraites                  4 186
+  code: -> tableaux dans les articles                   4 186
+  toutes zones: notes de bas de page (texte brut)     151 403
+  toutes zones: en-têtes courants supprimés            16 813
+  toutes zones: folios supprimés                        2 118
+  annexes+préambule: lignes extraites                 307 135
+
+## 3. Comparaison avec la table des matières
+Articles dans le sommaire : 372 (uniques : 372, doublons : [])
+Articles détectés dans le corps : 372 (uniques : 372)
+Absents du corpus mais dans le sommaire (0) : 
+Dans le corpus mais absents du sommaire (0) : 
+Pages : page imprimée du corpus (page PDF -1) comparée à la page du sommaire.
+  Articles dont la page diffère (0) : 
+  Intitulés différents du sommaire (similarité < 0,85) : 0
+Titres de hiérarchie du sommaire : 265 entrées ; retrouvés dans les titres détectés : 265 ; fragments d'intitulés d'articles coupés dans le sommaire : 0 ; NON retrouvés : 0
+Titres détectés par niveau : livre=3, partie=3, titre=20, sous_titre=3, chapitre=71, section=38, paragraphe=13, sous_paragraphe=17
+
+## 4. Séquence de numérotation
+Retours en arrière (0) : 
+Sauts (0) : 
+
+## 5. Statistiques des articles
+Longueur du texte (car.) : min=0 p10=247 médiane=1082 p90=5240 max=67169 total=856 172
+Distribution : <100: 17, 100-499: 83, 500-1999: 158, 2000-9999: 104, >=10000: 10
+Articles vides (14) : 42, 82-ter, 97, 98, 100, 145-bis, 165, 178, 197, 202, 212-bis, 226-bis, 229-bis, 276
+Articles « en vigueur » de moins de 60 car. (1) : 300
+    - 300: « Taux » texte='La contribution précitée est calculée selon le taux de 2%.'
+Articles de plus de 25000 car. (2) : 6 (25475), 247 (67169)
+Articles sans hiérarchie (0) : 
+Impôt (un article peut en avoir plusieurs) : IR=138, TVA=88, IS=78, COMMUN=68, DE=33, DT=18, TSAV=10, TCA=9, CSS_BENEFICES=7, CSS_LASM=6, CSS_JEUX=6, TASPT=5, TSC=5
+Articles sans impôt spécifique -> 'COMMUN' (68) (procédures, recouvrement, sanctions communes...) : 161, 161-bis, 161-ter, 161-quater, 161-quinquies, 162, 163, 164, 164-bis, 165, 166, 167, 168, 169, 169-bis, 169-ter, 180, 181, 182, 183, 207-ter, 208, 208-bis, 209, 210, 211, 212, 212-bis, 213, 214, 219, 220, 221, 221-bis, 221-ter, 225, 225-bis, 226, 226-bis, 228, ... (+28)
+Domaine : Assiette=201, Procédures fiscales=56, Autres droits et taxes=56, Sanctions=39, Recouvrement=20
+Statut : en vigueur=358, abrogé=14
+  Abrogés/réservés : 42, 82-ter, 97, 98, 100, 145-bis, 165, 178, 197, 202, 212-bis, 226-bis, 229-bis, 276
+Articles sur plusieurs pages : 196
+Articles sans paragraphe numéroté (I., A-, 1°...) : 154
+
+## 6. Notes de bas de page
+Notes extraites (toutes zones) : 1934 ; numéros 1..1934 ; ruptures de séquence : 0 ; doublons de numéro : []
+Notes rattachées aux articles du code : 1931 -> marqueur=1913, marqueur_titre_hierarchie=18
+Notes rattachées aux annexes/préambule : 3
+Notes non rattachées : 0 
+Notes continuant sur la page suivante (sans numéro en tête de zone) : 0
+  appels_sans_note : 0
+  appels_multiples_meme_note : 0
+  appels_note_autre_page : 0
+  appels_sans_drapeau_exposant : 2
+  exposants_avant_appel : 1
+  exposants_numeriques_non_appels : 1
+  pages_notes_sans_filet : 0
+  filets_rejetes_sans_note : 10
+  Notes rattachées par défaut (sans appel trouvé) : 
+
+## 7. Tableaux
+Tableaux dans les articles : 11 (multi-pages : 0)
+    - article 29, pages [64], 5 lignes x 3 colonnes
+    - article 40, pages [73], 24 lignes x 3 colonnes
+    - article 73, pages [119], 9 lignes x 3 colonnes
+    - article 131, pages [243], 9 lignes x 3 colonnes
+    - article 252, pages [493], 5 lignes x 2 colonnes
+    - article 252, pages [498], 3 lignes x 5 colonnes
+    - article 262, pages [506], 4 lignes x 5 colonnes
+    - article 262, pages [506], 8 lignes x 2 colonnes
+    - article 262, pages [507], 8 lignes x 2 colonnes
+    - article 269, pages [510], 5 lignes x 2 colonnes
+    - article 275, pages [513], 5 lignes x 2 colonnes
+Détections find_tables rejetées (fonds blancs sans filets) : 0
+Tableaux hors article (orphelins) : 0
+Tableaux dans les annexes : 0
+Tableaux de référence : 3
+    - ref-01 « TABLEAU RELATIF AUX CŒFFICIENTS DE REEVALUATION DU PROFIT FONCIER FIXES PAR ARRE » pages [1, 2, 3] (imprimées [738, 739, 740]) 80 lignes x 12 col. [grille] MULTI-PAGES
+    - ref-02 « TAUX DE CHANGE, BASE DE CONVERSION DES REVENUS PERÇUS EN MONNAIE ETRANGERE AU CO » pages [4, 5] (imprimées [741, 742]) 56 lignes x 3 col. [liste] MULTI-PAGES
+    - ref-03 « EVOLUTION DES TAUX DES INTERETS CREDITEURS APPLICABLES DE 1997 A 2025 » pages [6] (imprimées [743]) 29 lignes x 2 col. [grille]
+  Contrôle : 6/6 pages du PDF des tableaux identiques aux pages (737, 742) de la source
+
+## 8. Renvois
+Renvois extraits : 934 ; articles avec renvois : 271
+Renvois vers des ids inexistants (0) : 
+
+## 9. Lignes hors article, anomalies
+Lignes du code hors article (après un titre, avant l'article suivant) : 0
+Lignes de préambule avant le Livre premier (-> annexes.jsonl, id 'preambule') : 11
+Sous-titres non numérotés reconnus (niveau sous_paragraphe) : 17
+Doublons d'id d'article : 0
+Césures/tirets en fin de ligne : tiret_conserve=290, cesure_label_espace=14
+
+## 10. Annexes (hors articles du code, fichier annexes.jsonl)
+Documents détectés : 52 (dont préambule) ; entrées d'annexes au sommaire : 50
+Types : preambule=1, loi_de_finances=21, annexe=4, decret=18, arrete=7, decision=1

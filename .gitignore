@@ -1,0 +1,67 @@
+
+# ==============================
+# Virtual Environments
+# ==============================
+.venv/
+venv/
+env/
+ENV/
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# ==============================
+# Environment Variables & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+
+
+# ==============================
+# Logs & Temporary Files
+# ==============================
+*.log
+logs/
+tmp/
+temp/
+
+# ==============================
+# RAG / Vector Databases
+# ==============================
+chroma_db/
+chroma/
+.faiss/
+vector_store/
+vectorstore/
+embeddings/
+storage/
+
+# ==============================
+# Steps 3-4: generated indexes and downloaded models
+# (rebuildable: scripts/fetch_models.py + src/retrieval/build_index.py)
+# ==============================
+data/index/
+data/models/
+# per-request answer traces (questions, raw model output, prompt hashes)
+data/traces/
+
+
+# ==============================
+# Step 8: web application
+# ==============================
+# conversation history and feedback written at runtime (contains users' questions)
+data/app/
+# front-end dependencies and build output
+app/frontend/node_modules/
+app/frontend/dist/
+app/frontend/.vite/

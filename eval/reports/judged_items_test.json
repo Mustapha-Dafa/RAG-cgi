@@ -1,0 +1,2751 @@
+[
+ {
+  "qid": "D02",
+  "index": 0,
+  "segment": "Les produits de location soumis à la retenue à la source prévus à l'article 4-V ci-dessus, s'entendent des produits de location de biens immeubles bâtis et non bâtis et des constructions de toute nature.",
+  "quotes": [
+   "Les produits de location soumis à la retenue à la source prévus à l'article 4-V ci-dessus, s'entendent des produits de location de biens immeubles bâtis et non bâtis et des constructions de toute nature."
+  ],
+  "articles": [
+   "15 ter"
+  ],
+  "judge": "supported",
+  "reason": "Le texte B reprend intégralement l’affirmation de A.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "D04",
+  "index": 0,
+  "segment": "A- Par dérogation aux dispositions des articles 8, 33-II et 38-II ci-dessus, les personnes morales soumises à l'impôt sur les sociétés ou les contribuables soumis à l'impôt sur le revenu au titre de leurs revenus professionnels déterminés selon le régime du résultat net réel ou celui du résultat net simplifié qui procèdent à l'apport de biens immeubles inscrits à leur actif immobilisé à un organisme de placement collectif immobilier (O.P.C.I), bénéficient d'un sursis de paiement de l'impôt sur les sociétés ou de l'impôt sur le revenu correspondant à la plus-value nette réalisée à la suite dudit apport, sous réserve du respect des conditions suivantes:\n- l'entreprise doit souscrire une déclaration, par procédé électronique, selon un modèle établi par l'administration, dans un délai de soixante (60) jours suivant la date de l'acte d'apport, accompagnée de l'acte d'apport comportant :\n▪ le nombre et la nature des biens immeubles de l'entreprise concernée ;\n▪ leur prix d'acquisition, leur valeur nette comptable et leur valeur réelle à la date d'apport ;\n▪ la plus-value nette résultant de l'apport et le montant de l'impôt correspondant ayant fait l'objet du sursis du paiement ;\n▪ les nom et prénom ou la raison sociale de la personne ayant effectué l'apport et son numéro d'identification fiscale ;\n▪ le numéro d'identification fiscale de l'OPCI devenu propriétaire des biens immeubles apportés ;\n- les biens immeubles apportés doivent être évalués par un commissaire aux apports choisi parmi les personnes habilitées à exercer les fonctions de commissaire aux comptes ;\n- l'entreprise ayant effectué l'apport s'engage dans l'acte d'apport à payer spontanément l'impôt sur les sociétés ou l'impôt sur le revenu, au titre de la plus-value nette résultant de l'apport ayant fait l'objet de sursis du paiement, lors de la cession ultérieure totale ou partielle des titres, au prorata des titres cédés, dans le mois qui suit celui au cours duquel la cession a eu lieu.\nL'impôt sur les sociétés ou l'impôt sur le revenu objet du sursis de paiement précité est calculé sur la base des plus-values nettes réalisées aux taux en vigueur lors de la réalisation de l'opération d'apport.\nLorsqu'une entreprise réalise, au titre d'un même exercice, plusieurs opérations d'apport dont le montant global des plus-values nettes est supérieur ou égal à cent millions (100 000 000) dirhams, elle doit en outre, dans les trois (3) mois qui suivent la date de clôture de l'exercice concerné, souscrire une déclaration, par procédé électronique, selon un modèle établi par l'administration, comportant :\n- le montant des plus-values nettes réalisées par opération d'apport et le montant de l'impôt ayant fait l'objet de sursis du paiement pour chaque opération,\n- le montant de l'impôt objet de sursis du paiement déterminé sur la base du montant global des plus-values réalisées au titre de l'exercice, calculé au taux en vigueur au titre de cet exercice,\n- et éventuellement, le nombre de titres cédés ainsi que le montant de l'impôt payé spontanément.\nLorsque l'entreprise visée à l'alinéa précédent cède totalement ou partiellement les titres obtenus au cours du même exercice de l'apport, elle doit régulariser sa situation et verser spontanément, en même temps que la déclaration visée ci-dessus, le complément d'impôt.\nToutefois, en cas de non-respect des conditions citées ci-dessus, l'impôt sur les sociétés ou l'impôt sur le revenu, au titre de la plus-value nette résultant de l'apport ayant fait l'objet de sursis du paiement, devient exigible immédiatement, sans préjudice de l'application de la pénalité et des majorations prévues aux articles 186 et 208 ci-dessous.\nB- Par dérogation aux dispositions des articles 61-II et 161 bis-II ci-dessus, les personnes physiques qui procèdent à l'apport de leurs biens immeubles à l'actif immobilisé d'un OPCI, ne sont pas soumises à l'impôt sur le revenu au titre des profits fonciers réalisés suite audit apport, sous réserve du respect des conditions suivantes :\n- le contribuable doit déposer la déclaration prévue à l'article 83-II ci-dessus ;\n- les biens immeubles apportés doivent être évalués par un commissaire aux apports choisi parmi les personnes habilitées à exercer les fonctions de commissaire aux comptes ;\n- le contribuable s'engage dans l'acte d'apport à payer l'impôt sur le revenu au titre des profits fonciers lors de la cession ultérieure totale ou partielle des titres, au prorata des titres cédés, dans le mois qui suit celui au cours duquel la cession a eu lieu.\nLe profit foncier imposable est égal à la différence entre le prix d'acquisition desdits biens immeubles et la valeur de leur inscription à l'actif immobilisé de l'OPCI, sous réserve des dispositions de l'article 224 ci-dessous.\nToutefois, en cas de non-respect des conditions citées ci-dessus, la situation du contribuable est régularisée selon les règles de droit commun.",
+  "quotes": [
+   "A- Par dérogation aux dispositions des articles 8, 33-II et 38-II ci-dessus, les personnes morales soumises à l'impôt sur les sociétés ou les contribuables soumis à l'impôt sur le revenu au titre de leurs revenus professionnels déterminés selon le régime du résultat net réel ou celui du résultat net simplifié qui procèdent à l'apport de biens immeubles inscrits à leur actif immobilisé à un organisme de placement collectif immobilier (O.P.C.I), bénéficient d'un sursis de paiement de l'impôt sur les sociétés ou de l'impôt sur le revenu correspondant à la plus-value nette réalisée à la suite dudit apport, sous réserve du respect des conditions suivantes:\n- l'entreprise doit souscrire une déclaration, par procédé électronique, selon un modèle établi par l'administration, dans un délai de soixante (60) jours suivant la date de l'acte d'apport, accompagnée de l'acte d'apport comportant :\n▪ le nombre et la nature des biens immeubles de l'entreprise concernée ;\n▪ leur prix d'acquisition, leur valeur nette comptable et leur valeur réelle à la date d'apport ;\n▪ la plus-value nette résultant de l'apport et le montant de l'impôt correspondant ayant fait l'objet du sursis du paiement ;\n▪ les nom et prénom ou la raison sociale de la personne ayant effectué l'apport et son numéro d'identification fiscale ;\n▪ le numéro d'identification fiscale de l'OPCI devenu propriétaire des biens immeubles apportés ;\n- les biens immeubles apportés doivent être évalués par un commissaire aux apports choisi parmi les personnes habilitées à exercer les fonctions de commissaire aux comptes ;\n- l'entreprise ayant effectué l'apport s'engage dans l'acte d'apport à payer spontanément l'impôt sur les sociétés ou l'impôt sur le revenu, au titre de la plus-value nette résultant de l'apport ayant fait l'objet de sursis du paiement, lors de la cession ultérieure totale ou partielle des titres, au prorata des titres cédés, dans le mois qui suit celui au cours duquel la cession a eu lieu.\nL'impôt sur les sociétés ou l'impôt sur le revenu objet du sursis de paiement précité est calculé sur la base des plus-values nettes réalisées aux taux en vigueur lors de la réalisation de l'opération d'apport.\nLorsqu'une entreprise réalise, au titre d'un même exercice, plusieurs opérations d'apport dont le montant global des plus-values nettes est supérieur ou égal à cent millions (100 000 000) dirhams, elle doit en outre, dans les trois (3) mois qui suivent la date de clôture de l'exercice concerné, souscrire une déclaration, par procédé électronique, selon un modèle établi par l'administration, comportant :\n- le montant des plus-values nettes réalisées par opération d'apport et le montant de l'impôt ayant fait l'objet de sursis du paiement pour chaque opération,\n- le montant de l'impôt objet de sursis du paiement déterminé sur la base du montant global des plus-values réalisées au titre de l'exercice, calculé au taux en vigueur au titre de cet exercice,\n- et éventuellement, le nombre de titres cédés ainsi que le montant de l'impôt payé spontanément.\nLorsque l'entreprise visée à l'alinéa précédent cède totalement ou partiellement les titres obtenus au cours du même exercice de l'apport, elle doit régulariser sa situation et verser spontanément, en même temps que la déclaration visée ci-dessus, le complément d'impôt.\nToutefois, en cas de non-respect des conditions citées ci-dessus, l'impôt sur les sociétés ou l'impôt sur le revenu, au titre de la plus-value nette résultant de l'apport ayant fait l'objet de sursis du paiement, devient exigible immédiatement, sans préjudice de l'application de la pénalité et des majorations prévues aux articles 186 et 208 ci-dessous.\nB- Par dérogation aux dispositions des articles 61-II et 161 bis-II ci-dessus, les personnes physiques qui procèdent à l'apport de leurs biens immeubles à l'actif immobilisé d'un OPCI, ne sont pas soumises à l'impôt sur le revenu au titre des profits fonciers réalisés suite audit apport, sous réserve du respect des conditions suivantes :\n- le contribuable doit déposer la déclaration prévue à l'article 83-II ci-dessus ;\n- les biens immeubles apportés doivent être évalués par un commissaire aux apports choisi parmi les personnes habilitées à exercer les fonctions de commissaire aux comptes ;\n- le contribuable s'engage dans l'acte d'apport à payer l'impôt sur le revenu au titre des profits fonciers lors de la cession ultérieure totale ou partielle des titres, au prorata des titres cédés, dans le mois qui suit celui au cours duquel la cession a eu lieu.\nLe profit foncier imposable est égal à la différence entre le prix d'acquisition desdits biens immeubles et la valeur de leur inscription à l'actif immobilisé de l'OPCI, sous réserve des dispositions de l'article 224 ci-dessous.\nToutefois, en cas de non-respect des conditions citées ci-dessus, la situation du contribuable est régularisée selon les règles de droit commun."
+  ],
+  "articles": [
+   "161 quinquies"
+  ],
+  "judge": "supported",
+  "reason": "Le texte B reprend intégralement les dispositions exposées dans A.",
+  "figures": {
+   "checkable": 13,
+   "missing": 0,
+   "negated_skipped": [
+    "161",
+    "186",
+    "208",
+    "61"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "D05",
+  "index": 0,
+  "segment": "L'impôt sur les sociétés s'applique sur l'ensemble des produits, bénéfices et revenus prévus aux articles 4 et 8 ci-dessous, des sociétés et autres personnes morales visées à l'article 2 ci-après.",
+  "quotes": [
+   "L'impôt sur les sociétés s'applique sur l'ensemble des produits, bénéfices et revenus prévus aux articles 4 et 8 ci-dessous, des sociétés et autres personnes morales visées à l'article 2 ci-après."
+  ],
+  "articles": [
+   "premier"
+  ],
+  "judge": "supported",
+  "reason": "Le texte B reprend intégralement l’affirmation de A.",
+  "figures": {
+   "checkable": 5,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "D06",
+  "index": 0,
+  "segment": "XXIV[^1785]- A- Par dérogation aux dispositions de l'article 67-II ci-dessus, les personnes physiques qui procèdent à l'apport de l'ensemble des titres de capital qu'ils détiennent dans une ou plusieurs sociétés à une société holding résidente soumise à l'impôt sur les sociétés, ne sont pas imposables au titre de la plus-value nette réalisée suite audit apport, sous réserve du respect des conditions suivantes :\n- l'apport doit être effectué entre le 1er janvier 2014 et le 31 décembre 2015 ;\n- les titres de capital apportés doivent être évalués par un commissaire aux apports choisi parmi les personnes habilitées à exercer les fonctions de commissaire aux comptes ;\n- la société bénéficiaire dudit apport s'engage dans l'acte d'apport à conserver les titres reçus pendant une durée d'au moins quatre (4) ans à compter de la date dudit apport ;\n- la personne physique ayant procédé à l'apport de l'ensemble de ses titres de capital s'engage dans l'acte d'apport à payer l'impôt sur le revenu au titre de la plus-value nette résultant de l'opération d'apport, lors de la cession partielle ou totale ultérieure, de rachat, de remboursement ou d'annulation des titres reçus en contrepartie de l'opération d'apport.\nPour la société bénéficiaire de l'apport, la plus-value nette résultant de la cession des titres de capital susvisés après l'expiration du délai de quatre (4) ans, est déterminée par la différence entre le prix de cession et la valeur des titres au moment de l'apport.\nB- Les contribuables ayant effectué l'apport de l'ensemble de leurs titres de capital, doivent remettre contre récépissé, à l'inspecteur des impôts du lieu de leur domicile fiscal, une déclaration souscrite sur ou d'après un imprimé modèle établi par l'administration dans les soixante (60) jours qui suivent la date de l'acte de l'apport.\nCette déclaration doit être accompagnée de l'acte de l'apport comportant le nombre et la nature des titres apportés, leur prix d'acquisition, leur valeur d'apport, la plus-value nette résultant de l'apport et le montant de l'impôt y correspondant, la raison sociale, le numéro d'identification fiscale des sociétés dans lesquelles le contribuable détenait les titres apportés ainsi que la raison sociale, le numéro d'identification fiscale de la société holding devenue propriétaire des titres apportés.\nToutefois, en cas de non respect des conditions susvisées, la plus-value réalisée suite à l'opération d'apport est imposable dans les conditions de droit commun, sans préjudice de l'application des dispositions de l'article 208 ci-dessus.",
+  "quotes": [
+   "XXIV[^1785]- A- Par dérogation aux dispositions de l'article 67-II ci-dessus, les personnes physiques qui procèdent à l'apport de l'ensemble des titres de capital qu'ils détiennent dans une ou plusieurs sociétés à une société holding résidente soumise à l'impôt sur les sociétés, ne sont pas imposables au titre de la plus-value nette réalisée suite audit apport, sous réserve du respect des conditions suivantes :\n- l'apport doit être effectué entre le 1er janvier 2014 et le 31 décembre 2015 ;\n- les titres de capital apportés doivent être évalués par un commissaire aux apports choisi parmi les personnes habilitées à exercer les fonctions de commissaire aux comptes ;\n- la société bénéficiaire dudit apport s'engage dans l'acte d'apport à conserver les titres reçus pendant une durée d'au moins quatre (4) ans à compter de la date dudit apport ;\n- la personne physique ayant procédé à l'apport de l'ensemble de ses titres de capital s'engage dans l'acte d'apport à payer l'impôt sur le revenu au titre de la plus-value nette résultant de l'opération d'apport, lors de la cession partielle ou totale ultérieure, de rachat, de remboursement ou d'annulation des titres reçus en contrepartie de l'opération d'apport.\nPour la société bénéficiaire de l'apport, la plus-value nette résultant de la cession des titres de capital susvisés après l'expiration du délai de quatre (4) ans, est déterminée par la différence entre le prix de cession et la valeur des titres au moment de l'apport.\nB- Les contribuables ayant effectué l'apport de l'ensemble de leurs titres de capital, doivent remettre contre récépissé, à l'inspecteur des impôts du lieu de leur domicile fiscal, une déclaration souscrite sur ou d'après un imprimé modèle établi par l'administration dans les soixante (60) jours qui suivent la date de l'acte de l'apport.\nCette déclaration doit être accompagnée de l'acte de l'apport comportant le nombre et la nature des titres apportés, leur prix d'acquisition, leur valeur d'apport, la plus-value nette résultant de l'apport et le montant de l'impôt y correspondant, la raison sociale, le numéro d'identification fiscale des sociétés dans lesquelles le contribuable détenait les titres apportés ainsi que la raison sociale, le numéro d'identification fiscale de la société holding devenue propriétaire des titres apportés.\nToutefois, en cas de non respect des conditions susvisées, la plus-value réalisée suite à l'opération d'apport est imposable dans les conditions de droit commun, sans préjudice de l'application des dispositions de l'article 208 ci-dessus."
+  ],
+  "articles": [
+   "247"
+  ],
+  "judge": "supported",
+  "reason": "Le texte B reprend intégralement les dispositions exposées dans A.",
+  "figures": {
+   "checkable": 8,
+   "missing": 0,
+   "negated_skipped": [
+    "1785",
+    "208",
+    "67"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "D10",
+  "index": 0,
+  "segment": "4°- les engrais.\nPar engrais, il faut entendre les matières d'origine minérale, chimique, végétale ou animale, simples ou mélangées entre elles, utilisées pour fertiliser le sol.\nL'exonération s'applique également aux mélanges composés de produits antiparasitaires, de micro-éléments et d'engrais, dans lesquels ces derniers sont prédominants ;\n[...]\n6°- les biens d'investissement à inscrire dans un compte d'immobilisation et ouvrant droit à la déduction prévue à l'article 101 ci-dessous, acquis par les entreprises assujetties à la taxe sur la valeur ajoutée pendant une durée de trente six (36) mois[^578] à compter du début d'activité, à l'exclusion des véhicules acquis par les agences de location de voitures[^579].\nCette exonération s'applique également auxdits biens d'investissement acquis par les entreprises assujetties, dans le cadre de l'opération « Mourabaha»[^580].\nPar début d'activité, il faut entendre la date du premier acte commercial qui coïncide avec la première opération d'acquisition de biens et services à l'exclusion :\n• des frais de constitution des entreprises ;\n• et des premiers frais nécessaires à l'installation des entreprises dans la limite de trois (3) mois.\nPour les entreprises qui procèdent aux constructions de leurs projets d'investissement, le délai de trente six (36) mois[^581] commence à courir à partir de la date de délivrance de l'autorisation de construire.\nPour les entreprises existantes qui procèdent à la réalisation des projets d'investissement portant sur un montant égal ou supérieur à cinquante (50)[^582] millions de dirhams, dans le cadre d'une convention conclue avec l'Etat, le délai d'exonération précité commence à courir, soit à compter de la date de signature de ladite convention d'investissement, soit à compter de celle de la délivrance de l'autorisation de construire pour les entreprises qui procèdent aux constructions liées à leurs projets[^583].\nLe délai d'exonération de trente-six (36) mois précité peut être prorogé d'un délai supplémentaire de vingt-quatre (24) mois, pour les entreprises qui construisent leurs projets d'investissement et les entreprises qui réalisent des projets d'investissement dans le cadre d'une convention conclue avec l'Etat en cours de validité, à condition de souscrire une demande de prorogation, par procédé électronique selon un modèle établi par l'administration, avant l'expiration dudit délai de trente-six (36) mois[^584].\nPour bénéficier de l'exonération des biens d'investissement précités, à l'exception de ceux exonérés dans le cadre des conventions conclues avec l'Etat, l'assujetti doit fournir les garanties suffisantes conformément aux textes législatifs et réglementaires en vigueur[^585].\nLes biens d'investissement précités sont exonérés durant toute la durée d'acquisition ou de construction à condition que les demandes d'achat en exonération soient déposées, auprès du service local des impôts dont dépend le contribuable, dans le délai légal de trente six (36) mois précité[^586] ;\n[...]\n28°- les opérations de cession de logements sociaux à usage d'habitation principale dont la superficie couverte est comprise entre cinquante (50) et quatre vingts (80) m² [^601] et le prix de vente n'excède pas deux cent cinquante mille (250.000) dirhams, hors taxe sur la valeur ajoutée.\nCette exonération est subordonnée aux conditions prévues à l'article 93- I ci-après[^602] ;",
+  "quotes": [
+   "4°- les engrais.\nPar engrais, il faut entendre les matières d'origine minérale, chimique, végétale ou animale, simples ou mélangées entre elles, utilisées pour fertiliser le sol.\nL'exonération s'applique également aux mélanges composés de produits antiparasitaires, de micro-éléments et d'engrais, dans lesquels ces derniers sont prédominants ;\n[...]\n6°- les biens d'investissement à inscrire dans un compte d'immobilisation et ouvrant droit à la déduction prévue à l'article 101 ci-dessous, acquis par les entreprises assujetties à la taxe sur la valeur ajoutée pendant une durée de trente six (36) mois[^578] à compter du début d'activité, à l'exclusion des véhicules acquis par les agences de location de voitures[^579].\nCette exonération s'applique également auxdits biens d'investissement acquis par les entreprises assujetties, dans le cadre de l'opération « Mourabaha»[^580].\nPar début d'activité, il faut entendre la date du premier acte commercial qui coïncide avec la première opération d'acquisition de biens et services à l'exclusion :\n• des frais de constitution des entreprises ;\n• et des premiers frais nécessaires à l'installation des entreprises dans la limite de trois (3) mois.\nPour les entreprises qui procèdent aux constructions de leurs projets d'investissement, le délai de trente six (36) mois[^581] commence à courir à partir de la date de délivrance de l'autorisation de construire.\nPour les entreprises existantes qui procèdent à la réalisation des projets d'investissement portant sur un montant égal ou supérieur à cinquante (50)[^582] millions de dirhams, dans le cadre d'une convention conclue avec l'Etat, le délai d'exonération précité commence à courir, soit à compter de la date de signature de ladite convention d'investissement, soit à compter de celle de la délivrance de l'autorisation de construire pour les entreprises qui procèdent aux constructions liées à leurs projets[^583].\nLe délai d'exonération de trente-six (36) mois précité peut être prorogé d'un délai supplémentaire de vingt-quatre (24) mois, pour les entreprises qui construisent leurs projets d'investissement et les entreprises qui réalisent des projets d'investissement dans le cadre d'une convention conclue avec l'Etat en cours de validité, à condition de souscrire une demande de prorogation, par procédé électronique selon un modèle établi par l'administration, avant l'expiration dudit délai de trente-six (36) mois[^584].\nPour bénéficier de l'exonération des biens d'investissement précités, à l'exception de ceux exonérés dans le cadre des conventions conclues avec l'Etat, l'assujetti doit fournir les garanties suffisantes conformément aux textes législatifs et réglementaires en vigueur[^585].\nLes biens d'investissement précités sont exonérés durant toute la durée d'acquisition ou de construction à condition que les demandes d'achat en exonération soient déposées, auprès du service local des impôts dont dépend le contribuable, dans le délai légal de trente six (36) mois précité[^586] ;\n[...]\n28°- les opérations de cession de logements sociaux à usage d'habitation principale dont la superficie couverte est comprise entre cinquante (50) et quatre vingts (80) m² [^601] et le prix de vente n'excède pas deux cent cinquante mille (250.000) dirhams, hors taxe sur la valeur ajoutée.\nCette exonération est subordonnée aux conditions prévues à l'article 93- I ci-après[^602] ;"
+  ],
+  "articles": [
+   "92"
+  ],
+  "judge": "supported",
+  "reason": "Le texte B reprend intégralement les extraits présentés dans A.",
+  "figures": {
+   "checkable": 20,
+   "missing": 0,
+   "negated_skipped": [
+    "250",
+    "28",
+    "50",
+    "601",
+    "80"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "D12",
+  "index": 0,
+  "segment": "Les contribuables imposés sous le régime de la déclaration mensuelle doivent déposer avant le vingt (20) de chaque mois auprès du receveur de l'administration fiscale, une déclaration du chiffre d'affaires réalisé au cours du mois précédent et verser, en même temps, la taxe correspondante.\nToutefois, pour les contribuables qui effectuent leur déclaration par procédé électronique prévue à l'article 155 ci-dessous, celle-ci doit être souscrite avant l'expiration de chaque mois[^737].",
+  "quotes": [
+   "Les contribuables imposés sous le régime de la déclaration mensuelle doivent déposer avant le vingt (20) de chaque mois auprès du receveur de l'administration fiscale, une déclaration du chiffre d'affaires réalisé au cours du mois précédent et verser, en même temps, la taxe correspondante.\nToutefois, pour les contribuables qui effectuent leur déclaration par procédé électronique prévue à l'article 155 ci-dessous, celle-ci doit être souscrite avant l'expiration de chaque mois[^737]."
+  ],
+  "articles": [
+   "110"
+  ],
+  "judge": "supported",
+  "reason": "Le texte B reprend intégralement l’affirmation de A.",
+  "figures": {
+   "checkable": 4,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "D12",
+  "index": 1,
+  "segment": "Les contribuables imposés sous le régime de la déclaration trimestrielle doivent déposer, avant le vingt (20) du premier mois de chaque trimestre, auprès du receveur de l'administration fiscale, une déclaration du chiffre d'affaires réalisé au cours du trimestre écoulé et verser, en même temps, la taxe correspondante.\nToutefois, pour les contribuables qui effectuent leur déclaration par procédé électronique prévue à l'article 155 ci-dessous, celle-ci doit être souscrite avant l'expiration du premier mois de chaque trimestre[^738].",
+  "quotes": [
+   "Les contribuables imposés sous le régime de la déclaration trimestrielle doivent déposer, avant le vingt (20) du premier mois de chaque trimestre, auprès du receveur de l'administration fiscale, une déclaration du chiffre d'affaires réalisé au cours du trimestre écoulé et verser, en même temps, la taxe correspondante.\nToutefois, pour les contribuables qui effectuent leur déclaration par procédé électronique prévue à l'article 155 ci-dessous, celle-ci doit être souscrite avant l'expiration du premier mois de chaque trimestre[^738]."
+  ],
+  "articles": [
+   "111"
+  ],
+  "judge": "supported",
+  "reason": "Le texte B reprend intégralement les obligations et délais énoncés dans A.",
+  "figures": {
+   "checkable": 4,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "D14",
+  "index": 0,
+  "segment": "I.- Peuvent être réparées par l'administration :\na) les insuffisances, les erreurs et les omissions totales ou partielles constatées dans la détermination des bases d'imposition, le calcul de l'impôt, de la taxe ou des droits d'enregistrement ;\nb) les omissions au titre des impôts ou taxes lorsque le contribuable n'a pas déposé les déclarations qu'il était tenu de souscrire ;\nc) les insuffisances de prix ou des déclarations estimatives, exprimés dans les actes et conventions.\nLes réparations ci-dessus peuvent être effectuées par l'administration jusqu'au 31 décembre de la quatrième année suivant celle :\n- de la clôture de l'exercice concerné ou celle au cours de laquelle le contribuable a acquis le revenu imposable ou au titre de laquelle la taxe est due, pour les régularisations prévues au a) ci-dessus ;\n- au cours de laquelle la cession d'un bien ou d'un droit réel immobilier telle que définie à l'article 61 ci-dessus a été révélée à l'administration par l'enregistrement d'un acte ou d'une déclaration, ou par le dépôt de la déclaration prévue à l'article 83 ci-dessus ;\n- au cours de laquelle la cession des valeurs mobilières et autres titres de capital ou de créance a été révélée à l'administration par l'enregistrement d'un acte ou d'une déclaration ou par le dépôt de la déclaration prévue à l'article 84 ci-dessus.\nII.- Lorsque l'impôt est perçu par voie de retenue à la source, le droit de réparer peut s'exercer, à l'égard de la personne physique ou morale chargée d'opérer ou d'acquitter la retenue, jusqu'au 31 décembre de la quatrième année suivant celle au cours de laquelle les sommes dues devaient être versées au Trésor.\nIII.- Lorsque des déficits ou des crédits de taxe afférents à des périodes d'imposition ou des exercices comptables prescrits ont été imputés sur les revenus, les résultats ou la taxe due au titre d'une période non prescrite, le droit de réparer peut s'étendre aux quatre dernières périodes d'imposition ou exercices prescrits. Toutefois, le redressement ne peut excéder, dans ce cas, le montant des déficits ou des crédits imputés sur les résultats, les revenus ou la taxe exigible au titre de la période ou de l'exercice non prescrit.\nIV.- En ce qui concerne les droits d'enregistrement, le délai de prescription de quatre (4) ans court à compter de la date de l'enregistrement de l'acte ou de la convention.\nV.- La prescription est interrompue par la notification prévue à l'article 216 (I et III)[^1664], à l'article 220-I, à l'article 221-I, à l'article 221 bis[^1665] (I et II)[^1666], à l'article 222-A, à l'article 224, à l'article 228-I et au 1er alinéa de l'article 229 ci-dessus.\nLa prescription est également interrompue par l'envoi des demandes de renseignements prévues à l'article 212-I-11ème alinéa ci-dessus[^1667].\nVI.[^1668]- La prescription est suspendue pendant la période qui s'écoule :\n- entre la date d'introduction du pourvoi devant la commission locale de taxation, devant la commission régionale du recours fiscal[^1669] ou devant la commission nationale du recours fiscal[^1670] et l'expiration du délai de trois (3) mois suivant la date de notification de la décision prise par lesdites commissions ;\n- et entre la date d'introduction du recours judicaire et l'expiration du délai de trois (3) mois suivant la date de notification de la décision judiciaire ayant force de la chose jugée, sous réserve des dispositions du paragraphe VI de l'article 220 ci-dessus[^1671].\nVII.- Les insuffisances de perception, les erreurs et omissions totales ou partielles constatées par l'administration dans la liquidation et l'émission des impôts, droits ou taxes peuvent être réparées dans le délai de prescription prévu au présent article.\nCe délai de prescription est interrompu par la mise en recouvrement du rôle, de l'état de produits ou de l'ordre de recettes.\nVIII.- Par dérogation aux dispositions relatives aux délais de prescription visés ci-dessus :\n1°- les droits complémentaires ainsi que la pénalité et les majorations y afférentes dont sont redevables les contribuables contrevenants visés à l'article 164-II ci-dessus, sont immédiatement établis et exigibles en totalité pour toutes les années ayant fait l'objet d'une exonération ou d'une réduction, même si le délai de prescription a expiré.\nToutefois, sont immédiatement établies et exigibles les sommes visées à l'alinéa ci-dessus du présent paragraphe avant l'expiration du délai de dix (10) ans[^1672] ;\n2°- l'administration peut émettre les impôts ainsi que les amendes, les pénalités et les majorations y afférentes dont sont redevables les contribuables contrevenants visés à l'article 191-II ci-dessus, au cours des quatre (4) années suivant celle prévue pour la réalisation du programme de construction du logement social ou de l'opération de construction des cités, résidences et campus universitaires objet de la convention conclue avec l'Etat ;\n3°- lorsque la défaillance d'une partie au contrat relatif aux opérations de pension, de prêt de titres ou de titrisation[^1673] ou de vente à réméré[^1674] prévues à l'article 9 bis ci-dessus, ou lorsque la défaillance aux conditions visées à l'article 161 bis-I ci-dessus[^1675] intervient au cours d'un exercice prescrit, la régularisation s'y rapportant doit être effectuée sur le premier exercice de la période non prescrite, sans préjudice de l'application de la pénalité et des majorations de retard prévues à l'article 208 ci-dessus ;\n4°- le montant de l'impôt ainsi que la pénalité et les majorations y afférentes dont sont redevables les entreprises contrevenantes visées à l'article 247-XXXV ci-dessous, sont immédiatement établis et exigibles, même si le délai de prescription a expiré ;[^1676]\n5°- lorsque l'exercice auquel doit être rapportée la provision visée à l'article 10 (I-F-2°) ci-dessus devenue sans objet ou irrégulièrement constituée est prescrit, la régularisation est effectuée sur le premier exercice de la période non prescrite[^1677];\n6°- en cas de cessation totale d'activité d'une entreprise suivie de liquidation, la rectification des bases d'imposition prévue à l'article 221-III ci-dessus a lieu à la suite d'une vérification de comptabilité effectuée, sans que la prescription puisse être opposée à l'administration pour toute la période de liquidation [^1678];\n7°- lorsque l'exercice au cours duquel a eu lieu le changement d'affectation des éléments du stock prévus à l'article 162-III ci-dessus est prescrit, la régularisation est opérée sur le premier exercice de la période non prescrite[^1679] ;\n8°- les droits complémentaires, ainsi que la pénalité et les majorations y afférentes dont sont redevables les contribuables contrevenants visés à l'article 28-II ci-dessus, sont immédiatement établis et exigibles en totalité pour toutes les années ayant fait l'objet de restitution, même si le délai de prescription a expiré[^1680] ;\n9°- les droits complémentaires ainsi que la pénalité et les majorations y afférentes dont sont redevables les contribuables n'ayant pas respecté l'une des conditions prévues aux articles 161 ter et 162 ci-dessus[^1681] sont rattachés au premier exercice de la période non prescrite, même si le délai de prescription a expiré[^1682] ;\n10°- l'administration peut appliquer les sanctions visées à l'article 191-III ci-dessus, aux promoteurs immobiliers contrevenants et ce, dans un délai de quatre (4) ans suivant l'année fixée pour la réalisation du programme de construction de logements sociaux objet de la convention conclue avec l'Etat[^1683] ;\n11°- sont immédiatement exigibles, le montant versé de la taxe sur la valeur ajoutée, la pénalité et les sanctions pour paiement tardif prévues à l'article 191-IV, dont sont redevables les bénéficiaires contrevenants visés aux articles 92-I-28° et 93-I ci-dessus, même si le délai de prescription a expiré[^1684] ;\n12°- sont immédiatement exigibles, le montant de l'impôt sur les sociétés ou de l'impôt sur le revenu, la pénalité et les sanctions pour paiement tardif prévues à l'article 191-V susvisé, dont sont redevables les bailleurs contrevenants visés à l'article 247-XVI–B bis ci-dessous, même si le délai de prescription a expiré[^1685] ;\n13°- l'amende visée à l'article 191-VI ci-dessus, afférente aux promoteurs immobiliers n'ayant pas respecté les conditions prévues à l'article 247–XXII ci-dessous, est immédiatement exigible pour tous les exercices ayant fait l'objet d'infraction, même si le délai de prescription a expiré[^1686] ;\n14°- l'administration peut rectifier les irrégularités constatées lors de la liquidation du remboursement du crédit de taxe cumulé prévu par les dispositions de l'article 247-XXV ci-dessous, même si le délai de prescription a expiré[^1687] ;\n15°- les droits dus ainsi que la pénalité et les majorations y afférentes, dont sont redevables les contribuables n'ayant pas déposé leur déclaration, sont exigibles en totalité pour toutes les années n'ayant pas fait l'objet de déclaration, même si le délai de prescription a expiré[^1688].\nToutefois, ce délai ne peut être supérieur à dix (10) ans ;\n16°- le montant de l'impôt sur les sociétés et de l'impôt sur le revenu au titre des profits fonciers et des profits de capitaux mobiliers ainsi que la pénalité et les majorations y afférentes dont sont redevables les contribuables contrevenants visés à l'article 161 bis-II ci-dessus et à l'article 247-XXVI ci-dessous, sont immédiatement établis et exigibles en totalité, même si le délai de prescription a expiré[^1689] ;\n17°[^1690]- les droits dus ainsi que la pénalité et les majorations y afférentes, dont sont redevables les contribuables en infraction aux dispositions de l'article 150 bis ci-dessus, sont immédiatement établis et exigibles en totalité, même si le délai de prescription a expiré ;\n18°[^1691]- la pénalité et la majoration dont sont redevables les contrevenants aux obligations prévues à l'article 277-I ci-dessous, sont établies et exigibles même si le délai de prescription a expiré. Toutefois, ce délai ne doit pas dépasser dix (10) ans.\n19°[^1692]- le montant de l'impôt sur le revenu ainsi que la pénalité et les majorations y afférentes dont sont redevables les contribuables contrevenants visés à l'article 161 ter-III ci-dessus, sont immédiatement établis et exigibles, même si le délai de prescription a expiré ;\n20°[^1693]-le montant de l'impôt sur les sociétés ainsi que la pénalité et les majorations y afférentes dont sont redevables les associations de microfinance contrevenantes aux dispositions de l'article 161 quater ci-dessus, sont immédiatement établis et exigibles, même si le délai de prescription a expiré ;\n21°[^1694]- le montant de l'impôt sur les sociétés et de l'impôt sur le revenu ainsi que la pénalité et les majorations y afférentes dont sont redevables les contribuables contrevenants visés à l'article 161 quinquies ci-dessus, sont immédiatement établis et exigibles, même si le délai de prescription a expiré ;\n22°[^1695]- l'administration peut engager la procédure de taxation d'office prévue à l'article 228 ci-dessus à l'encontre des entreprises qui ne sont plus considérées comme inactives au sens des dispositions de l'article 228 bis ci-dessus, même si le délai de prescription a expiré.\nToutefois, ce délai ne peut être supérieur à dix (10) ans ;\n23°[^1696]- si l'exercice au titre duquel doit être rapportée la provision ou la part de la provision pour investissement non utilisée conformément à l'objet pour lequel elle a été constituée, visée par l'article 10-III-C-2° ci-dessus, est prescrit, la régularisation est effectuée sur le premier exercice de la période non prescrite ;\n24°[^1697]- les droits complémentaires ainsi que la pénalité et les majorations y afférentes dont sont redevables les sociétés n'ayant pas respecté leur engagement d'investir un montant d'au moins un milliard et cinq cent millions (1 500 000 000) dirhams durant la période de cinq (5) ans selon les conditions prévues par l'article 19-I-B ci-dessus, sont immédiatement établis et exigibles en totalité, même si le délai de prescription a expiré ;\n25°[^1698]- Nonobstant toutes dispositions contraires, lorsque les contribuables ayant fourni des garanties pour bénéficier des avantages fiscaux ne respectent pas l'une des conditions requises pour le bénéfice de ces avantages, l'administration peut émettre le montant des impôts, taxes et droits dus prévus par le présent code, ainsi que les amendes, les pénalités et les majorations y afférentes, même si le délai de prescription a expiré.\nIX.- En ce qui concerne la taxe spéciale annuelle sur les véhicules, les droits ainsi que les pénalités et majorations y afférentes sont prescrits à l'expiration du délai de quatre (4) ans qui court à compter de la date de son exigibilité[^1699].\nX.[^1700]- En ce qui concerne la taxe sur les contrats d'assurances, les droits ainsi que les pénalités, amendes et majorations y afférentes sont prescrits à l'expiration de la quatrième année qui suit celle au titre de laquelle la taxe est due.\nLorsque le crédit de taxe afférent à des exercices prescrits a été imputé sur des taxes dues au titre d'un exercice non prescrit, le droit de l'administration de vérifier la sincérité des déductions opérées s'étend aux cinq (5) derniers exercices prescrits. Toutefois, le redressement ne peut excéder le montant des crédits imputés sur la taxe exigible au titre de l'exercice non prescrit.",
+  "quotes": [
+   "I.- Peuvent être réparées par l'administration :\na) les insuffisances, les erreurs et les omissions totales ou partielles constatées dans la détermination des bases d'imposition, le calcul de l'impôt, de la taxe ou des droits d'enregistrement ;\nb) les omissions au titre des impôts ou taxes lorsque le contribuable n'a pas déposé les déclarations qu'il était tenu de souscrire ;\nc) les insuffisances de prix ou des déclarations estimatives, exprimés dans les actes et conventions.\nLes réparations ci-dessus peuvent être effectuées par l'administration jusqu'au 31 décembre de la quatrième année suivant celle :\n- de la clôture de l'exercice concerné ou celle au cours de laquelle le contribuable a acquis le revenu imposable ou au titre de laquelle la taxe est due, pour les régularisations prévues au a) ci-dessus ;\n- au cours de laquelle la cession d'un bien ou d'un droit réel immobilier telle que définie à l'article 61 ci-dessus a été révélée à l'administration par l'enregistrement d'un acte ou d'une déclaration, ou par le dépôt de la déclaration prévue à l'article 83 ci-dessus ;\n- au cours de laquelle la cession des valeurs mobilières et autres titres de capital ou de créance a été révélée à l'administration par l'enregistrement d'un acte ou d'une déclaration ou par le dépôt de la déclaration prévue à l'article 84 ci-dessus.\nII.- Lorsque l'impôt est perçu par voie de retenue à la source, le droit de réparer peut s'exercer, à l'égard de la personne physique ou morale chargée d'opérer ou d'acquitter la retenue, jusqu'au 31 décembre de la quatrième année suivant celle au cours de laquelle les sommes dues devaient être versées au Trésor.\nIII.- Lorsque des déficits ou des crédits de taxe afférents à des périodes d'imposition ou des exercices comptables prescrits ont été imputés sur les revenus, les résultats ou la taxe due au titre d'une période non prescrite, le droit de réparer peut s'étendre aux quatre dernières périodes d'imposition ou exercices prescrits. Toutefois, le redressement ne peut excéder, dans ce cas, le montant des déficits ou des crédits imputés sur les résultats, les revenus ou la taxe exigible au titre de la période ou de l'exercice non prescrit.\nIV.- En ce qui concerne les droits d'enregistrement, le délai de prescription de quatre (4) ans court à compter de la date de l'enregistrement de l'acte ou de la convention.\nV.- La prescription est interrompue par la notification prévue à l'article 216 (I et III)[^1664], à l'article 220-I, à l'article 221-I, à l'article 221 bis[^1665] (I et II)[^1666], à l'article 222-A, à l'article 224, à l'article 228-I et au 1er alinéa de l'article 229 ci-dessus.\nLa prescription est également interrompue par l'envoi des demandes de renseignements prévues à l'article 212-I-11ème alinéa ci-dessus[^1667].\nVI.[^1668]- La prescription est suspendue pendant la période qui s'écoule :\n- entre la date d'introduction du pourvoi devant la commission locale de taxation, devant la commission régionale du recours fiscal[^1669] ou devant la commission nationale du recours fiscal[^1670] et l'expiration du délai de trois (3) mois suivant la date de notification de la décision prise par lesdites commissions ;\n- et entre la date d'introduction du recours judicaire et l'expiration du délai de trois (3) mois suivant la date de notification de la décision judiciaire ayant force de la chose jugée, sous réserve des dispositions du paragraphe VI de l'article 220 ci-dessus[^1671].\nVII.- Les insuffisances de perception, les erreurs et omissions totales ou partielles constatées par l'administration dans la liquidation et l'émission des impôts, droits ou taxes peuvent être réparées dans le délai de prescription prévu au présent article.\nCe délai de prescription est interrompu par la mise en recouvrement du rôle, de l'état de produits ou de l'ordre de recettes.\nVIII.- Par dérogation aux dispositions relatives aux délais de prescription visés ci-dessus :\n1°- les droits complémentaires ainsi que la pénalité et les majorations y afférentes dont sont redevables les contribuables contrevenants visés à l'article 164-II ci-dessus, sont immédiatement établis et exigibles en totalité pour toutes les années ayant fait l'objet d'une exonération ou d'une réduction, même si le délai de prescription a expiré.\nToutefois, sont immédiatement établies et exigibles les sommes visées à l'alinéa ci-dessus du présent paragraphe avant l'expiration du délai de dix (10) ans[^1672] ;\n2°- l'administration peut émettre les impôts ainsi que les amendes, les pénalités et les majorations y afférentes dont sont redevables les contribuables contrevenants visés à l'article 191-II ci-dessus, au cours des quatre (4) années suivant celle prévue pour la réalisation du programme de construction du logement social ou de l'opération de construction des cités, résidences et campus universitaires objet de la convention conclue avec l'Etat ;\n3°- lorsque la défaillance d'une partie au contrat relatif aux opérations de pension, de prêt de titres ou de titrisation[^1673] ou de vente à réméré[^1674] prévues à l'article 9 bis ci-dessus, ou lorsque la défaillance aux conditions visées à l'article 161 bis-I ci-dessus[^1675] intervient au cours d'un exercice prescrit, la régularisation s'y rapportant doit être effectuée sur le premier exercice de la période non prescrite, sans préjudice de l'application de la pénalité et des majorations de retard prévues à l'article 208 ci-dessus ;\n4°- le montant de l'impôt ainsi que la pénalité et les majorations y afférentes dont sont redevables les entreprises contrevenantes visées à l'article 247-XXXV ci-dessous, sont immédiatement établis et exigibles, même si le délai de prescription a expiré ;[^1676]\n5°- lorsque l'exercice auquel doit être rapportée la provision visée à l'article 10 (I-F-2°) ci-dessus devenue sans objet ou irrégulièrement constituée est prescrit, la régularisation est effectuée sur le premier exercice de la période non prescrite[^1677];\n6°- en cas de cessation totale d'activité d'une entreprise suivie de liquidation, la rectification des bases d'imposition prévue à l'article 221-III ci-dessus a lieu à la suite d'une vérification de comptabilité effectuée, sans que la prescription puisse être opposée à l'administration pour toute la période de liquidation [^1678];\n7°- lorsque l'exercice au cours duquel a eu lieu le changement d'affectation des éléments du stock prévus à l'article 162-III ci-dessus est prescrit, la régularisation est opérée sur le premier exercice de la période non prescrite[^1679] ;\n8°- les droits complémentaires, ainsi que la pénalité et les majorations y afférentes dont sont redevables les contribuables contrevenants visés à l'article 28-II ci-dessus, sont immédiatement établis et exigibles en totalité pour toutes les années ayant fait l'objet de restitution, même si le délai de prescription a expiré[^1680] ;\n9°- les droits complémentaires ainsi que la pénalité et les majorations y afférentes dont sont redevables les contribuables n'ayant pas respecté l'une des conditions prévues aux articles 161 ter et 162 ci-dessus[^1681] sont rattachés au premier exercice de la période non prescrite, même si le délai de prescription a expiré[^1682] ;\n10°- l'administration peut appliquer les sanctions visées à l'article 191-III ci-dessus, aux promoteurs immobiliers contrevenants et ce, dans un délai de quatre (4) ans suivant l'année fixée pour la réalisation du programme de construction de logements sociaux objet de la convention conclue avec l'Etat[^1683] ;\n11°- sont immédiatement exigibles, le montant versé de la taxe sur la valeur ajoutée, la pénalité et les sanctions pour paiement tardif prévues à l'article 191-IV, dont sont redevables les bénéficiaires contrevenants visés aux articles 92-I-28° et 93-I ci-dessus, même si le délai de prescription a expiré[^1684] ;\n12°- sont immédiatement exigibles, le montant de l'impôt sur les sociétés ou de l'impôt sur le revenu, la pénalité et les sanctions pour paiement tardif prévues à l'article 191-V susvisé, dont sont redevables les bailleurs contrevenants visés à l'article 247-XVI–B bis ci-dessous, même si le délai de prescription a expiré[^1685] ;\n13°- l'amende visée à l'article 191-VI ci-dessus, afférente aux promoteurs immobiliers n'ayant pas respecté les conditions prévues à l'article 247–XXII ci-dessous, est immédiatement exigible pour tous les exercices ayant fait l'objet d'infraction, même si le délai de prescription a expiré[^1686] ;\n14°- l'administration peut rectifier les irrégularités constatées lors de la liquidation du remboursement du crédit de taxe cumulé prévu par les dispositions de l'article 247-XXV ci-dessous, même si le délai de prescription a expiré[^1687] ;\n15°- les droits dus ainsi que la pénalité et les majorations y afférentes, dont sont redevables les contribuables n'ayant pas déposé leur déclaration, sont exigibles en totalité pour toutes les années n'ayant pas fait l'objet de déclaration, même si le délai de prescription a expiré[^1688].\nToutefois, ce délai ne peut être supérieur à dix (10) ans ;\n16°- le montant de l'impôt sur les sociétés et de l'impôt sur le revenu au titre des profits fonciers et des profits de capitaux mobiliers ainsi que la pénalité et les majorations y afférentes dont sont redevables les contribuables contrevenants visés à l'article 161 bis-II ci-dessus et à l'article 247-XXVI ci-dessous, sont immédiatement établis et exigibles en totalité, même si le délai de prescription a expiré[^1689] ;\n17°[^1690]- les droits dus ainsi que la pénalité et les majorations y afférentes, dont sont redevables les contribuables en infraction aux dispositions de l'article 150 bis ci-dessus, sont immédiatement établis et exigibles en totalité, même si le délai de prescription a expiré ;\n18°[^1691]- la pénalité et la majoration dont sont redevables les contrevenants aux obligations prévues à l'article 277-I ci-dessous, sont établies et exigibles même si le délai de prescription a expiré. Toutefois, ce délai ne doit pas dépasser dix (10) ans.\n19°[^1692]- le montant de l'impôt sur le revenu ainsi que la pénalité et les majorations y afférentes dont sont redevables les contribuables contrevenants visés à l'article 161 ter-III ci-dessus, sont immédiatement établis et exigibles, même si le délai de prescription a expiré ;\n20°[^1693]-le montant de l'impôt sur les sociétés ainsi que la pénalité et les majorations y afférentes dont sont redevables les associations de microfinance contrevenantes aux dispositions de l'article 161 quater ci-dessus, sont immédiatement établis et exigibles, même si le délai de prescription a expiré ;\n21°[^1694]- le montant de l'impôt sur les sociétés et de l'impôt sur le revenu ainsi que la pénalité et les majorations y afférentes dont sont redevables les contribuables contrevenants visés à l'article 161 quinquies ci-dessus, sont immédiatement établis et exigibles, même si le délai de prescription a expiré ;\n22°[^1695]- l'administration peut engager la procédure de taxation d'office prévue à l'article 228 ci-dessus à l'encontre des entreprises qui ne sont plus considérées comme inactives au sens des dispositions de l'article 228 bis ci-dessus, même si le délai de prescription a expiré.\nToutefois, ce délai ne peut être supérieur à dix (10) ans ;\n23°[^1696]- si l'exercice au titre duquel doit être rapportée la provision ou la part de la provision pour investissement non utilisée conformément à l'objet pour lequel elle a été constituée, visée par l'article 10-III-C-2° ci-dessus, est prescrit, la régularisation est effectuée sur le premier exercice de la période non prescrite ;\n24°[^1697]- les droits complémentaires ainsi que la pénalité et les majorations y afférentes dont sont redevables les sociétés n'ayant pas respecté leur engagement d'investir un montant d'au moins un milliard et cinq cent millions (1 500 000 000) dirhams durant la période de cinq (5) ans selon les conditions prévues par l'article 19-I-B ci-dessus, sont immédiatement établis et exigibles en totalité, même si le délai de prescription a expiré ;\n25°[^1698]- Nonobstant toutes dispositions contraires, lorsque les contribuables ayant fourni des garanties pour bénéficier des avantages fiscaux ne respectent pas l'une des conditions requises pour le bénéfice de ces avantages, l'administration peut émettre le montant des impôts, taxes et droits dus prévus par le présent code, ainsi que les amendes, les pénalités et les majorations y afférentes, même si le délai de prescription a expiré.\nIX.- En ce qui concerne la taxe spéciale annuelle sur les véhicules, les droits ainsi que les pénalités et majorations y afférentes sont prescrits à l'expiration du délai de quatre (4) ans qui court à compter de la date de son exigibilité[^1699].\nX.[^1700]- En ce qui concerne la taxe sur les contrats d'assurances, les droits ainsi que les pénalités, amendes et majorations y afférentes sont prescrits à l'expiration de la quatrième année qui suit celle au titre de laquelle la taxe est due.\nLorsque le crédit de taxe afférent à des exercices prescrits a été imputé sur des taxes dues au titre d'un exercice non prescrit, le droit de l'administration de vérifier la sincérité des déductions opérées s'étend aux cinq (5) derniers exercices prescrits. Toutefois, le redressement ne peut excéder le montant des crédits imputés sur la taxe exigible au titre de l'exercice non prescrit."
+  ],
+  "articles": [
+   "232"
+  ],
+  "judge": "supported",
+  "reason": "Le texte B reprend intégralement le contenu de A.",
+  "figures": {
+   "checkable": 82,
+   "missing": 0,
+   "negated_skipped": [
+    "10",
+    "13",
+    "15",
+    "1500000000",
+    "161",
+    "162",
+    "1673",
+    "1674",
+    "1675",
+    "1676",
+    "1677",
+    "1678",
+    "1681",
+    "1682",
+    "1686",
+    "1688",
+    "1695",
+    "1697",
+    "1698",
+    "19",
+    "191",
+    "2",
+    "208",
+    "22",
+    "221",
+    "228",
+    "24",
+    "247",
+    "25",
+    "3",
+    "5",
+    "6",
+    "9"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "F01",
+  "index": 0,
+  "segment": "Pour une société dont le bénéfice net dépasse 100 millions de dirhams, le taux normal de l’impôt sur les sociétés est de 35 %. Le texte vise les sociétés dont le bénéfice net est « égal ou supérieur » à 100 millions de dirhams.",
+  "quotes": [
+   "B.- 35%[^150], en ce qui concerne les sociétés dont le montant du bénéfice net est égal ou supérieur à cent millions (100 000 000) dirhams"
+  ],
+  "articles": [
+   "19"
+  ],
+  "judge": "supported",
+  "reason": "B indique le taux de 35 % pour un bénéfice net égal ou supérieur à 100 000 000 dirhams.",
+  "figures": {
+   "checkable": 2,
+   "missing": 1,
+   "negated_skipped": [],
+   "missing_numbers": [
+    "100"
+   ],
+   "missing_refs": [],
+   "ok": false,
+   "verdict": "partial"
+  }
+ },
+ {
+  "qid": "F01",
+  "index": 1,
+  "segment": "Ce taux ne s’applique pas aux sociétés exclues par le texte : certaines sociétés de services ayant le statut « Casablanca Finance City », les sociétés exerçant dans les zones d’accélération industrielle et certaines sociétés constituées à compter du 1er janvier 2023 qui s’engagent à investir au moins 1 500 000 000 dirhams dans le cadre d’une convention avec l’État, sous les conditions prévues.",
+  "quotes": [
+   "à l'exclusion :\n1) des sociétés de services ayant le statut « Casablanca Finance City» bénéficiant du régime fiscal prévu à l'article 6 ci-dessus ;\n2) des sociétés qui exercent leurs activités dans les zones d'accélération industrielle prévues à l'article 6 (II-B-8°) ci-dessus ;\n3) des sociétés constituées à compter du 1er janvier 2023 qui s'engagent dans le cadre d'une convention signée avec l'Etat à investir un montant d'au moins un milliard et cinq cent millions (1 500 000 000) dirhams durant une période de cinq (5) ans à compter de la date de signature de ladite convention"
+  ],
+  "articles": [
+   "19"
+  ],
+  "judge": "partial",
+  "reason": "B prévoit les exclusions, mais A omet la condition de régime fiscal CFC et la période de cinq ans.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "F01",
+  "index": 2,
+  "segment": "Pour les exercices ouverts à compter du 1er janvier 2026, l’extrait transitoire indique également un taux de 35 % pour les sociétés dont le bénéfice net est égal ou supérieur à 100 000 000 dirhams.",
+  "quotes": [
+   "• Pour les sociétés dont le bénéfice net est égal ou supérieur à 100 000 000 dirhams, ce taux est majoré comme suit :\n- 32%, au titre de l'exercice ouvert à compter du 1er janvier 2023 ;\n- 33%, au titre de l'exercice ouvert à compter du 1er janvier 2024 ;\n- 34%, au titre de l'exercice ouvert à compter du 1er janvier 2025 ;\n- 35%, au titre de l'exercice ouvert à compter du 1er janvier 2026."
+  ],
+  "articles": [
+   "247"
+  ],
+  "judge": "supported",
+  "reason": "B mentionne le taux de 35 %, le seuil de 100 000 000 dirhams et l’exercice ouvert à compter du 1er janvier 2026.",
+  "figures": {
+   "checkable": 4,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "F04",
+  "index": 0,
+  "segment": "I.- Barème de calcul\nLe barème de calcul de l'impôt sur le revenu est fixé comme suit[^416] :\n- la tranche du revenu allant jusqu'à 40 000 dirhams est exonérée ;\n- 10% pour la tranche du revenu allant de 40.001 à 60.000 dirhams ;\n- 20% pour la tranche du revenu allant de 60.001 à 80.000 dirhams ;\n- 30% pour la tranche du revenu allant de 80.001 à 100.000 dirhams;\n- 34% pour la tranche du revenu allant de 100.001 à 180.000 dirhams ;\n- 37% pour le surplus[^417].\nII.- Taux spécifiques\nLe taux de l'impôt est fixé comme suit :\nA.- 5% pour les produits de location visés à l'article 15 ter ci-dessus, versés à des personnes physiques dont les revenus sont déterminés selon le régime du résultat net réel ou celui du résultat net simplifié.[^418]\nB.- 10 % :\n1°- pour le montant hors taxe sur la valeur ajoutée des produits bruts énoncés à l'article 15 ci-dessus ;\n2°- (abrogé)[^419]\n3°- (abrogé)[^420]\n4°- (abrogé)[^421]\n5°- pour le montant brut des revenus fonciers imposables, prévus à l'article 61-I ci-dessus, inférieur à cent vingt mille (120.000) dirhams [^422].\n6°-[^423] pour le montant du revenu professionnel déterminé selon le régime de la contribution professionnelle unique visé à l'article 40-I ci-dessus.\nCe montant de l'impôt est augmenté d'un droit complémentaire déterminé selon le tableau ci-après :\n\n| Tranches des droits annuels (en dirhams) | Montant trimestriel des droits complémentaires (en dirhams) | Montant annuel des droits complémentaires (en dirhams) |\n|---|---|---|\n| Moins de 500 | 300 | 1200 |\n| De 500 à 1000 | 390 | 1560 |\n| De 1 001 à 2500 | 570 | 2280 |\n| De 2501 à 5 000 | 720 | 2880 |\n| De 5001 à 10.000 | 1050 | 4200 |\n| De 10.001 à 25.000 | 1500 | 6000 |\n| De 25001 à 50.000 | 2250 | 9000 |\n| Supérieur à 50 000 | 3600 | 14400 |\n\n7°[^424]- pour le montant des produits des actions, parts sociales et revenus assimilés, énumérés à l'article 13 ci-dessus, sous réserve des dispositions du paragraphe XXXVII-C de l'article 247 ci-dessous ;\n8°[^425]- pour les rémunérations visées à l'article 15 bis ci-dessus, hors taxe sur la valeur ajoutée, allouées à des personnes soumises à l'impôt sur le revenu selon le régime du résultat net réel ou celui du résultat net simplifié.\nC.- 15% :\n1°- pour les profits nets résultant :\na) des cessions d'actions cotées en bourse [^426];\nb) des cessions d'actions ou parts d'O.P.C.V.M dont l'actif est investi en permanence à hauteur d'au moins 60% d'actions ;\nc) du rachat ou du retrait des titres ou de liquidités d'un plan d'épargne en actions ou d'un plan d'épargne entreprise avant la durée prévue à l'article 68 (VII ou VIII) [^427].\n2°- pour les revenus bruts de capitaux mobiliers de source étrangère[^428] ;\n3°- (abrogé) [^429];\n4°- pour le montant brut des revenus fonciers imposables prévus à l'article 61-I ci-dessus, égal ou supérieur à cent vingt mille (120.000) dirhams [^430] ;\n5°[^431]- pour le montant brut des rachats des cotisations et primes avant la durée de huit (8) ans ou avant l'âge de quarante cinq ans, prévu à l'article 28-III-A ci-dessus.\nD.- (abrogé)[^432]\nE.- (abrogé)[^433]\nF.- 20% :\n1°- pour les produits et revenus visés[^434] à l'article 66-I-B ci-dessus, en ce qui concerne les bénéficiaires personnes morales relevant de l'impôt sur le revenu ainsi que les personnes physiques autres que celles soumises au taux visé au 3° du G ci-dessous. Lesdits bénéficiaires doivent décliner lors de l'encaissement des intérêts ou produits susvisés :\n• le nom, prénom et adresse et le numéro de la carte d'identité nationale ou de la carte d'étranger ;\n• le numéro d'article d'imposition à l'impôt sur le revenu.\nL'impôt prélevé au taux de 20% prévu ci-dessus est imputable sur la cotisation de l'impôt sur le revenu avec droit à restitution.\n2°- pour les profits nets résultant des cessions :\n- d'obligations et autres titres de créance ;\n- d'actions non cotées et autres titres de capital ;\n- d'actions ou parts d'O.P.C.V.M autres que ceux visés ci-dessus[^435] ;\n3°- pour les profits nets résultant des cessions des valeurs mobilières émises par les fonds de placement collectif en titrisation (F.P.C.T)[^436] ;\n4°-pour les profits nets résultant des cessions de titres d'O.P.C.C visé à l'article 6-I-A-18° ci-dessus[^437] ;\n5°- pour les profits bruts de capitaux mobiliers de source étrangère[^438] ;\n6°- pour les profits nets fonciers réalisés ou constatés prévus à l'article 61-II ci-dessus, sous réserve des dispositions prévues à l'article 144-II-1° ci-dessous[^439];\n7°- (abrogé)[^440]\n8°- (abrogé)[^441]\n9°-pour les traitements, émoluments et salaires bruts versés aux salariés qui travaillent pour le compte des sociétés ayant le statut « Casablanca Finance City », conformément à la législation et la réglementation en vigueur, à l'exclusion des établissements de crédit et des entreprises d'assurances et de réassurance visés aux paragraphes 1 et 2 de l'article 4 du décret-loi n° 2-20-665 précité[^442], pour une période maximale de dix (10) ans[^443], à compter de la date de prise de leurs fonctions, qu'elle soit continue ou discontinue, sans tenir compte des périodes de travail effectué en dehors des sociétés ayant le statut «Casablanca Finance City »[^444].\nToutefois, les salariés précités peuvent opter, selon un modèle établi par l'administration, auprès de leur employeur à être imposés d'après les taux du barème prévu au I ci-dessus avant le 1er février de l'année concernée par la demande d'option [^445].\nPour mettre fin à l'option précitée, les salariés concernés doivent présenter une demande à leur employeur, selon un modèle établi par l'administration, avant le 1er février de l'année concernée[^446] ;\n10°- pour les profits nets résultant des cessions des valeurs mobilières non cotées émises par les organismes de placement collectif immobilier (OPCI)[^447] ;\n11°-[^448] pour les plus-values et indemnités visées à l'article 40-II ci-dessus ;\n12°-[^449] pour le montant brut des revenus fonciers imposables prévus à l'article 61-I ci-dessus, versé aux personnes ayant opté pour l'imposition selon le taux libératoire prévue à l'article 64-IV ci-dessus.\nG.-30% :\n1°- pour les rémunérations, les indemnités occasionnelles ou non prévues à l'article 58-II-C ci-dessus, si elles sont versées à des personnes ne faisant pas partie du personnel permanent de l'employeur autre que celui visé au 2° ci-après[^450] ;\n2°- pour les honoraires et rémunérations versés aux médecins non soumis à la taxe professionnelle[^451] qui effectuent des actes médicaux ou chirurgicaux dans les cliniques et établissements assimilés et pour les rémunérations et indemnités versées par les établissements publics ou privés d'enseignement ou de formation professionnelle à des enseignants ne faisant pas partie de leur personnel permanent, prévus à l'article 58 ci-dessus [^452];\n3°- pour les produits des placements à revenu fixe et les revenus des certificats de Sukuk visés[^453] à l'article 66-I-B ci-dessus, en ce qui concerne les bénéficiaires personnes physiques, à l'exclusion de celles qui sont assujetties audit impôt selon le régime du résultat net réel ou celui du résultat net simplifié ;\n4°- pour le montant brut des cachets, prévus à l'article 60-II ci-dessus, octroyés aux artistes exerçant à titre individuel ou constitués en troupes ;\n5°- pour les remises et appointements alloués aux voyageurs, représentants et placiers de commerce ou d'industrie prévus à l'article 58-\nII-B ci-dessus qui ne font aucune opération pour leur compte.\n6°- (abrogé)[^454]\n7°- (abrogé)[^455]\n8°[^456]- pour le surplus du chiffre d'affaires visé à l'article 45 bis-II ci-dessus ;\n9°[^457]- pour les gains de jeux de hasard par internet de source étrangère soumis à l'impôt sur le revenu conformément aux dispositions de l'article 160 ter ci-dessous.\nH.- (abrogé)[^458]\nIII.- Les personnes physiques exerçant leurs activités à titre individuel dans le cadre de l'auto entrepreneur prévu à l'article 42 bis sont soumises à l'impôt sur le revenu, selon l'un des taux suivants :\n- 0,5%[^459] du chiffre d'affaires encaissé dont le montant ne dépasse pas cinq cent mille (500 000) dirhams pour les activités commerciales, industrielles et artisanales ;\n- 1%[^460] du chiffre d'affaires encaissé dont le montant ne dépasse pas deux cent mille (200 000) dirhams pour les prestataires de services.[^461]\nCe montant de l'impôt est augmenté d'un droit complémentaire déterminé selon le tableau visé au paragraphe II-B-6° ci-dessus et ce, selon les modalités fixées par voie réglementaire[^462].\nLes prélèvements aux taux fixés aux B (1°, 6° et 7°)[^463], C (1° et 2°)[^464], F (2°, 3°, 4°, 5°, 6°, 9°, 10°, 11° et 12°)[^465], G (2°, 3° , 8° et 9°)[^466] du paragraphe II et au paragraphe III ci-dessus, sont libératoires de l'impôt sur le revenu.",
+  "quotes": [
+   "I.- Barème de calcul\nLe barème de calcul de l'impôt sur le revenu est fixé comme suit[^416] :\n- la tranche du revenu allant jusqu'à 40 000 dirhams est exonérée ;\n- 10% pour la tranche du revenu allant de 40.001 à 60.000 dirhams ;\n- 20% pour la tranche du revenu allant de 60.001 à 80.000 dirhams ;\n- 30% pour la tranche du revenu allant de 80.001 à 100.000 dirhams;\n- 34% pour la tranche du revenu allant de 100.001 à 180.000 dirhams ;\n- 37% pour le surplus[^417].\nII.- Taux spécifiques\nLe taux de l'impôt est fixé comme suit :\nA.- 5% pour les produits de location visés à l'article 15 ter ci-dessus, versés à des personnes physiques dont les revenus sont déterminés selon le régime du résultat net réel ou celui du résultat net simplifié.[^418]\nB.- 10 % :\n1°- pour le montant hors taxe sur la valeur ajoutée des produits bruts énoncés à l'article 15 ci-dessus ;\n2°- (abrogé)[^419]\n3°- (abrogé)[^420]\n4°- (abrogé)[^421]\n5°- pour le montant brut des revenus fonciers imposables, prévus à l'article 61-I ci-dessus, inférieur à cent vingt mille (120.000) dirhams [^422].\n6°-[^423] pour le montant du revenu professionnel déterminé selon le régime de la contribution professionnelle unique visé à l'article 40-I ci-dessus.\nCe montant de l'impôt est augmenté d'un droit complémentaire déterminé selon le tableau ci-après :\n\n| Tranches des droits annuels (en dirhams) | Montant trimestriel des droits complémentaires (en dirhams) | Montant annuel des droits complémentaires (en dirhams) |\n|---|---|---|\n| Moins de 500 | 300 | 1200 |\n| De 500 à 1000 | 390 | 1560 |\n| De 1 001 à 2500 | 570 | 2280 |\n| De 2501 à 5 000 | 720 | 2880 |\n| De 5001 à 10.000 | 1050 | 4200 |\n| De 10.001 à 25.000 | 1500 | 6000 |\n| De 25001 à 50.000 | 2250 | 9000 |\n| Supérieur à 50 000 | 3600 | 14400 |\n\n7°[^424]- pour le montant des produits des actions, parts sociales et revenus assimilés, énumérés à l'article 13 ci-dessus, sous réserve des dispositions du paragraphe XXXVII-C de l'article 247 ci-dessous ;\n8°[^425]- pour les rémunérations visées à l'article 15 bis ci-dessus, hors taxe sur la valeur ajoutée, allouées à des personnes soumises à l'impôt sur le revenu selon le régime du résultat net réel ou celui du résultat net simplifié.\nC.- 15% :\n1°- pour les profits nets résultant :\na) des cessions d'actions cotées en bourse [^426];\nb) des cessions d'actions ou parts d'O.P.C.V.M dont l'actif est investi en permanence à hauteur d'au moins 60% d'actions ;\nc) du rachat ou du retrait des titres ou de liquidités d'un plan d'épargne en actions ou d'un plan d'épargne entreprise avant la durée prévue à l'article 68 (VII ou VIII) [^427].\n2°- pour les revenus bruts de capitaux mobiliers de source étrangère[^428] ;\n3°- (abrogé) [^429];\n4°- pour le montant brut des revenus fonciers imposables prévus à l'article 61-I ci-dessus, égal ou supérieur à cent vingt mille (120.000) dirhams [^430] ;\n5°[^431]- pour le montant brut des rachats des cotisations et primes avant la durée de huit (8) ans ou avant l'âge de quarante cinq ans, prévu à l'article 28-III-A ci-dessus.\nD.- (abrogé)[^432]\nE.- (abrogé)[^433]\nF.- 20% :\n1°- pour les produits et revenus visés[^434] à l'article 66-I-B ci-dessus, en ce qui concerne les bénéficiaires personnes morales relevant de l'impôt sur le revenu ainsi que les personnes physiques autres que celles soumises au taux visé au 3° du G ci-dessous. Lesdits bénéficiaires doivent décliner lors de l'encaissement des intérêts ou produits susvisés :\n• le nom, prénom et adresse et le numéro de la carte d'identité nationale ou de la carte d'étranger ;\n• le numéro d'article d'imposition à l'impôt sur le revenu.\nL'impôt prélevé au taux de 20% prévu ci-dessus est imputable sur la cotisation de l'impôt sur le revenu avec droit à restitution.\n2°- pour les profits nets résultant des cessions :\n- d'obligations et autres titres de créance ;\n- d'actions non cotées et autres titres de capital ;\n- d'actions ou parts d'O.P.C.V.M autres que ceux visés ci-dessus[^435] ;\n3°- pour les profits nets résultant des cessions des valeurs mobilières émises par les fonds de placement collectif en titrisation (F.P.C.T)[^436] ;\n4°-pour les profits nets résultant des cessions de titres d'O.P.C.C visé à l'article 6-I-A-18° ci-dessus[^437] ;\n5°- pour les profits bruts de capitaux mobiliers de source étrangère[^438] ;\n6°- pour les profits nets fonciers réalisés ou constatés prévus à l'article 61-II ci-dessus, sous réserve des dispositions prévues à l'article 144-II-1° ci-dessous[^439];\n7°- (abrogé)[^440]\n8°- (abrogé)[^441]\n9°-pour les traitements, émoluments et salaires bruts versés aux salariés qui travaillent pour le compte des sociétés ayant le statut « Casablanca Finance City », conformément à la législation et la réglementation en vigueur, à l'exclusion des établissements de crédit et des entreprises d'assurances et de réassurance visés aux paragraphes 1 et 2 de l'article 4 du décret-loi n° 2-20-665 précité[^442], pour une période maximale de dix (10) ans[^443], à compter de la date de prise de leurs fonctions, qu'elle soit continue ou discontinue, sans tenir compte des périodes de travail effectué en dehors des sociétés ayant le statut «Casablanca Finance City »[^444].\nToutefois, les salariés précités peuvent opter, selon un modèle établi par l'administration, auprès de leur employeur à être imposés d'après les taux du barème prévu au I ci-dessus avant le 1er février de l'année concernée par la demande d'option [^445].\nPour mettre fin à l'option précitée, les salariés concernés doivent présenter une demande à leur employeur, selon un modèle établi par l'administration, avant le 1er février de l'année concernée[^446] ;\n10°- pour les profits nets résultant des cessions des valeurs mobilières non cotées émises par les organismes de placement collectif immobilier (OPCI)[^447] ;\n11°-[^448] pour les plus-values et indemnités visées à l'article 40-II ci-dessus ;\n12°-[^449] pour le montant brut des revenus fonciers imposables prévus à l'article 61-I ci-dessus, versé aux personnes ayant opté pour l'imposition selon le taux libératoire prévue à l'article 64-IV ci-dessus.\nG.-30% :\n1°- pour les rémunérations, les indemnités occasionnelles ou non prévues à l'article 58-II-C ci-dessus, si elles sont versées à des personnes ne faisant pas partie du personnel permanent de l'employeur autre que celui visé au 2° ci-après[^450] ;\n2°- pour les honoraires et rémunérations versés aux médecins non soumis à la taxe professionnelle[^451] qui effectuent des actes médicaux ou chirurgicaux dans les cliniques et établissements assimilés et pour les rémunérations et indemnités versées par les établissements publics ou privés d'enseignement ou de formation professionnelle à des enseignants ne faisant pas partie de leur personnel permanent, prévus à l'article 58 ci-dessus [^452];\n3°- pour les produits des placements à revenu fixe et les revenus des certificats de Sukuk visés[^453] à l'article 66-I-B ci-dessus, en ce qui concerne les bénéficiaires personnes physiques, à l'exclusion de celles qui sont assujetties audit impôt selon le régime du résultat net réel ou celui du résultat net simplifié ;\n4°- pour le montant brut des cachets, prévus à l'article 60-II ci-dessus, octroyés aux artistes exerçant à titre individuel ou constitués en troupes ;\n5°- pour les remises et appointements alloués aux voyageurs, représentants et placiers de commerce ou d'industrie prévus à l'article 58-\nII-B ci-dessus qui ne font aucune opération pour leur compte.\n6°- (abrogé)[^454]\n7°- (abrogé)[^455]\n8°[^456]- pour le surplus du chiffre d'affaires visé à l'article 45 bis-II ci-dessus ;\n9°[^457]- pour les gains de jeux de hasard par internet de source étrangère soumis à l'impôt sur le revenu conformément aux dispositions de l'article 160 ter ci-dessous.\nH.- (abrogé)[^458]\nIII.- Les personnes physiques exerçant leurs activités à titre individuel dans le cadre de l'auto entrepreneur prévu à l'article 42 bis sont soumises à l'impôt sur le revenu, selon l'un des taux suivants :\n- 0,5%[^459] du chiffre d'affaires encaissé dont le montant ne dépasse pas cinq cent mille (500 000) dirhams pour les activités commerciales, industrielles et artisanales ;\n- 1%[^460] du chiffre d'affaires encaissé dont le montant ne dépasse pas deux cent mille (200 000) dirhams pour les prestataires de services.[^461]\nCe montant de l'impôt est augmenté d'un droit complémentaire déterminé selon le tableau visé au paragraphe II-B-6° ci-dessus et ce, selon les modalités fixées par voie réglementaire[^462].\nLes prélèvements aux taux fixés aux B (1°, 6° et 7°)[^463], C (1° et 2°)[^464], F (2°, 3°, 4°, 5°, 6°, 9°, 10°, 11° et 12°)[^465], G (2°, 3° , 8° et 9°)[^466] du paragraphe II et au paragraphe III ci-dessus, sont libératoires de l'impôt sur le revenu."
+  ],
+  "articles": [
+   "73"
+  ],
+  "judge": "supported",
+  "reason": "Le texte B reprend intégralement le barème et les taux spécifiques énoncés dans A.",
+  "figures": {
+   "checkable": 125,
+   "missing": 0,
+   "negated_skipped": [
+    "05%",
+    "1",
+    "1%",
+    "10",
+    "2",
+    "20",
+    "200000",
+    "4",
+    "440",
+    "441",
+    "442",
+    "443",
+    "444",
+    "450",
+    "451",
+    "452",
+    "459",
+    "460",
+    "5",
+    "500000",
+    "58",
+    "665",
+    "7",
+    "8",
+    "9"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "F05",
+  "index": 0,
+  "segment": "En cas de paiement tardif, une pénalité de 10 % et une majoration de 5 % pour le premier mois de retard, puis de 0,50 % par mois ou fraction de mois supplémentaire, sont applicables. La pénalité est ramenée à 5 % si le paiement intervient dans un délai de retard ne dépassant pas trente jours ; elle est portée à 20 % en cas de défaut de versement ou de versement hors délai de la TVA due ou de certains droits retenus à la source.",
+  "quotes": [
+   "Une pénalité de 10% et une majoration de 5% pour le premier mois de retard et de 0,50% par mois ou fraction de mois supplémentaire est applicable",
+   "ramenée à 5%, si le paiement des droits dus est effectué dans un délai de retard ne dépassant pas trente (30) jours",
+   "portée à 20%, en cas de défaut de versement ou de versement hors délai du montant de la taxe sur la valeur ajoutée due ou des droits retenus à la source"
+  ],
+  "articles": [
+   "208",
+   "208",
+   "208"
+  ],
+  "judge": "supported",
+  "reason": "Les taux, conditions et délais de pénalité et de majoration figurent tous dans B.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [
+    "5%"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "F05",
+  "index": 1,
+  "segment": "Pour le recouvrement d’un rôle ou d’un état de produit, une majoration de 0,50 % par mois ou fraction de mois de retard s’applique entre le premier du mois suivant son émission et le paiement. Des minimums spécifiques de 100 dirhams sont prévus pour les droits d’enregistrement et la taxe spéciale annuelle sur les véhicules.",
+  "quotes": [
+   "Pour le recouvrement du rôle ou de l'état de produit, il est appliqué une majoration de 0,50% par mois ou fraction de mois de retard écoulé entre le premier du mois qui suit celui de la date d'émission du rôle ou de l'état de produit et celle du paiement de l'impôt.",
+   "la pénalité et la majoration visée au I ci-dessus[^1414] sont liquidées sur le principal des droits avec un minimum de cent (100) dirhams.",
+   "tout retard dans le paiement de ladite taxe entraîne l'application de la pénalité et de la majoration prévues au I ci-dessus avec un minimum de cent (100) dirhams."
+  ],
+  "articles": [
+   "208",
+   "208",
+   "208"
+  ],
+  "judge": "supported",
+  "reason": "B indique le calcul mensuel et les minimums de 100 dirhams pour les deux catégories.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "F08",
+  "index": 0,
+  "segment": "Pour les droits d’enregistrement, le délai de prescription est de quatre (4) ans à compter de la date de l’enregistrement de l’acte ou de la convention.",
+  "quotes": [
+   "En ce qui concerne les droits d'enregistrement, le délai de prescription de quatre (4) ans court à compter de la date de l'enregistrement de l'acte ou de la convention."
+  ],
+  "articles": [
+   "232"
+  ],
+  "judge": "supported",
+  "reason": "Le délai de quatre ans et son point de départ sont explicitement indiqués.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "F10",
+  "index": 0,
+  "segment": "Le taux de l’IS applicable aux établissements de crédit est de 40 %.",
+  "quotes": [
+   "C.- 40%[^152], en ce qui concerne les établissements de crédit et organismes assimilés, Bank Al Maghrib, la Caisse de dépôt et de gestion et les entreprises[^153] d'assurances et de réassurance."
+  ],
+  "articles": [
+   "19"
+  ],
+  "judge": "supported",
+  "reason": "B indique le taux de 40 % pour les établissements de crédit.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K01",
+  "index": 0,
+  "segment": "Les ventes, autrement qu'à consommer sur place, de pain, couscous, semoules et farines servant à l’alimentation humaine sont exonérées de la TVA. L’extrait vise également les pâtes alimentaires courtes non cuites et non farcies, les céréales servant à la fabrication de ces farines et les levures utilisées dans la panification, à l’exception des levures sèches.",
+  "quotes": [
+   "Les ventes, autrement qu'à consommer sur place, portant sur :\n1°- le pain, le couscous, les semoules, les pâtes alimentaires courtes non cuites et non farcies[^540] et les farines servant à l'alimentation humaine ainsi que les céréales servant à la fabrication de ces farines et les levures utilisées dans la panification à l'exception des levures sèches[^541]."
+  ],
+  "articles": [
+   "91"
+  ],
+  "judge": "partial",
+  "reason": "Les produits sont listés, mais B ne précise pas qu’ils sont exonérés de TVA.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K01",
+  "index": 1,
+  "segment": "Pour bénéficier de cette exonération, le pain doit être constitué uniquement de farine, de levure, d’eau et de sel ; les biscottes, bretzels, biscuits et produits similaires sont exclus de cette définition.",
+  "quotes": [
+   "Par pain, on doit entendre le produit qui ne renferme pas d'autres matières que la farine, la levure, l'eau et le sel, à l'exclusion des biscottes, bretzels, biscuits et autres produits similaires ;"
+  ],
+  "articles": [
+   "91"
+  ],
+  "judge": "partial",
+  "reason": "La composition et les exclusions sont données, mais B ne les rattache pas au bénéfice de l’exonération.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K01",
+  "index": 2,
+  "segment": "À l’importation, les marchandises visées à l’article 91 (I-A-1°) sont exonérées de la TVA, sous réserve de l’exclusion du maïs et de l’orge.",
+  "quotes": [
+   "1°- les marchandises visées à l'article 91 (I-A-1°, 2°, 3°, 8°[^767], 9°[^768] et\n10°[^769]) ci-dessus à l'exclusion du maïs et de l'orge [^770];"
+  ],
+  "articles": [
+   "123"
+  ],
+  "judge": "partial",
+  "reason": "L’exclusion du maïs et de l’orge est présente, mais « importation » et « TVA » ne figurent pas.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K04",
+  "index": 0,
+  "segment": "La charte du contribuable rappelle les droits et obligations prévus par le Code en matière de contrôle fiscal.",
+  "quotes": [
+   "L'avis de vérification précité[^1430] doit être accompagné de la charte du contribuable qui rappelle les droits et obligations prévus en matière de contrôle fiscal par le présent code[^1431].",
+   "L'avis d'examen précité doit être accompagné de la charte du contribuable qui rappelle ses droits et obligations prévus en matière de contrôle fiscal par le présent code[^1472]."
+  ],
+  "articles": [
+   "212",
+   "216"
+  ],
+  "judge": "supported",
+  "reason": "B indique que la charte rappelle les droits et obligations prévus par le Code en matière de contrôle fiscal.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K04",
+  "index": 1,
+  "segment": "Lors d’une vérification de comptabilité, l’avis doit être notifié au moins quinze jours avant la date fixée pour le contrôle et être accompagné de la charte.",
+  "quotes": [
+   "il est notifié au contribuable un avis de vérification, dans les formes prévues à l'article 219 ci-dessous, au moins (15) quinze jours avant la date fixée pour le contrôle.",
+   "L'avis de vérification précité[^1430] doit être accompagné de la charte du contribuable"
+  ],
+  "articles": [
+   "212",
+   "212"
+  ],
+  "judge": "supported",
+  "reason": "B précise le délai de quinze jours et que l’avis doit être accompagné de la charte.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K04",
+  "index": 2,
+  "segment": "En cas de défaut de notification de l’avis de vérification et/ou de la charte dans le délai prévu, la procédure de rectification est frappée de nullité, selon les extraits relatifs aux procédures normale et accélérée.",
+  "quotes": [
+   "La procédure de rectification est frappée de nullité :\n- en cas de défaut de notification[^1516] aux intéressés de l'avis de vérification et/ou de la charte du contribuable[^1517] dans le délai prévu à l'article 212-I (1eralinéa) ci-dessus ;",
+   "La procédure de rectification est frappée de nullité :\n- en cas de défaut de notification[^1542] aux intéressés de l'avis de vérification et/ou de la charte du contribuable dans le délai prévu à l'article 212-I (1eralinéa) ci-dessus ;"
+  ],
+  "articles": [
+   "220",
+   "221"
+  ],
+  "judge": "partial",
+  "reason": "La nullité est établie, mais les termes « procédures normale et accélérée » sont absents.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K06",
+  "index": 0,
+  "segment": "Le logement à faible valeur immobilière est défini comme une unité d’habitation dont la superficie couverte est de 50 à 60 m² et dont le prix de première vente ne dépasse pas 140 000 dirhams.",
+  "quotes": [
+   "On entend par logement à faible valeur immobilière, toute unité d'habitation dont la superficie couverte est de cinquante (50) à soixante (60) mètres carrés et dont le prix de la première vente ne doit pas excéder cent quarante mille (140.000) dirhams"
+  ],
+  "articles": [
+   "247"
+  ],
+  "judge": "supported",
+  "reason": "B énonce la superficie de 50 à 60 m² et le prix maximal de 140 000 dirhams.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [
+    "140000",
+    "50",
+    "60"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K06",
+  "index": 1,
+  "segment": "Les promoteurs immobiliers personnes morales ou physiques relevant du régime du résultat net réel peuvent bénéficier d’exonérations concernant les actes, activités et revenus afférents à la réalisation de ces logements, notamment en matière d’impôt sur les sociétés, d’impôt sur le revenu, de taxe sur la valeur ajoutée et de droits d’enregistrement. L’extrait prévoit notamment un programme intégré de 200 logements en milieu urbain et/ou 50 en milieu rural, dans le cadre d’une convention avec l’État assortie d’un cahier des charges.",
+  "quotes": [
+   "Les promoteurs immobiliers, personnes morales ou personnes physiques relevant du régime du résultat net réel, sont exonérés pour leurs actes, activités et revenus afférents à la réalisation de logements à faible valeur immobilière, tels que définis ci-après, destinés en particulier à la prévention et la lutte contre l'habitat insalubre, des impôts, droits et taxes ci-après :\n- l'impôt sur les sociétés ;\n- l'impôt sur le revenu ;\n- la taxe sur la valeur ajoutée ;\n- les droits d'enregistrement.",
+   "Peuvent bénéficier de ces exonérations, les promoteurs immobiliers précités qui s'engagent, dans le cadre d'une convention, à conclure avec l'Etat, assortie d'un cahier des charges, à réaliser un programme de construction intégré de deux cents (200) logements[^1741] en milieu urbain et/ou cinquante (50) logements[^1742] en milieu rural, compte tenu des critères retenus ci-dessus."
+  ],
+  "articles": [
+   "247",
+   "247"
+  ],
+  "judge": "supported",
+  "reason": "B précise les exonérations, les promoteurs concernés, les seuils de 200 et 50 logements, la convention avec l’État et le cahier des charges.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K06",
+  "index": 2,
+  "segment": "Les logements concernés sont destinés à l’habitation principale de citoyens ou d’étrangers résidents au Maroc en situation régulière, sous les conditions de revenu et de propriété indiquées dans l’extrait.",
+  "quotes": [
+   "Ces logements sont destinés, à titre d'habitation principale, à des citoyens ou des étrangers résidents au Maroc en situation régulière[^1743] dont le revenu mensuel ne dépasse pas deux fois (2)[^1744] le salaire minimum interprofessionnel garanti ou son équivalent, à condition qu'ils ne soient pas propriétaires d'un logement dans la commune considérée."
+  ],
+  "articles": [
+   "247"
+  ],
+  "judge": "supported",
+  "reason": "Les catégories de bénéficiaires et les conditions de revenu et de propriété figurent dans l’extrait.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K06",
+  "index": 3,
+  "segment": "L’extrait prévoit aussi une réduction de 100 % des droits d’enregistrement pour les actes portant première vente de logements à faible valeur immobilière. Il précise que les réductions mentionnées concernent les actes établis jusqu’au 30 juin 2021.",
+  "quotes": [
+   "- de 100%, les actes portant première vente de logements sociaux et de logements à faible valeur immobilière tels que définis, respectivement, aux articles 92 (I-28°) et 247 (XII-A) ci-dessus ainsi que les actes portant première acquisition desdits logements par les établissements de crédit et organismes assimilés, objet d'opérations commerciales ou financières, dans le cadre d'un contrat «Mourabaha », « Ijara Mountahia Bitamlik » ou « Moucharaka Moutanakissa » ;",
+   "Lesdites réductions sont accordées aux actes d'acquisition précités établis durant la période allant de la date de publication de la présente loi de finances rectificative au \" Bulletin officiel \" jusqu'au 30 juin 2021[^1821]."
+  ],
+  "articles": [
+   "247 bis",
+   "247 bis"
+  ],
+  "judge": "partial",
+  "reason": "La réduction de 100 % et la date limite figurent dans B, mais « droits d’enregistrement » n’y apparaît pas.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K08",
+  "index": 0,
+  "segment": "Un service fourni à distance de manière dématérialisée est une prestation rendue à travers un outil de communication à distance, y compris les biens incorporels et les autres biens immatériels.",
+  "quotes": [
+   "On entend par service fourni à distance de manière dématérialisée, toute prestation rendue à travers un outil de communication à distance, y compris les biens incorporels et les autres biens immatériels"
+  ],
+  "articles": [
+   "88"
+  ],
+  "judge": "supported",
+  "reason": "La définition reprend les éléments de l’extrait.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K08",
+  "index": 1,
+  "segment": "Une telle prestation est réputée faite au Maroc lorsqu’elle est fournie par une personne non résidente sans établissement au Maroc à un client ayant son siège, son établissement ou son domicile fiscal au Maroc. Pour les services visés à l’article 115 bis, la présence du client au Maroc peut être établie par l’un des indicateurs énumérés dans l’extrait.",
+  "quotes": [
+   "lorsque la prestation de service est fournie à distance de manière dématérialisée par une personne non résidente n'ayant pas d'établissement au Maroc à un client ayant son siège, son établissement ou son domicile fiscal au Maroc",
+   "Par dérogation aux dispositions de l'article 23-II ci-dessus, le client est considéré comme ayant un domicile fiscal au Maroc lorsqu'il acquiert les services visés à l'article 115 bis ci-dessous, si sa présence au Maroc est établie selon l'un des indicateurs suivants"
+  ],
+  "articles": [
+   "88",
+   "88"
+  ],
+  "judge": "partial",
+  "reason": "Les indicateurs de présence sont mentionnés, mais B n’établit pas explicitement que la prestation est réputée faite au Maroc.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K08",
+  "index": 2,
+  "segment": "À défaut d’accréditation d’un représentant fiscal, le prestataire non résident sans établissement au Maroc qui fournit ces prestations à des clients non assujettis ayant leur siège, leur établissement ou leur domicile fiscal au Maroc doit s’enregistrer sur la plateforme électronique dédiée et obtenir un identifiant fiscal. Il doit également déclarer le chiffre d’affaires concerné et verser la taxe correspondante dans le délai indiqué par l’extrait. Il doit tenir un registre des prestations, le mettre à disposition de l’administration sur demande par voie électronique et le conserver pendant dix ans.",
+  "quotes": [
+   "A défaut d'accréditation d'un représentant fiscal conformément aux dispositions de l'article 115 ci-dessus, toute personne non résidente n'ayant pas d'établissement au Maroc qui fournit des prestations de services à distance de manière dématérialisée, aux clients non assujettis ayant leur siège, leur établissement ou leur domicile fiscal au Maroc[^748], doit s'enregistrer sur la plateforme électronique dédiée à cet effet et obtenir un identifiant fiscal.",
+   "Elle doit également souscrire, sur ladite plateforme, avant l'expiration du premier mois de chaque trimestre[^749], la déclaration du chiffre d'affaires réalisé au Maroc au titre des prestations précitées fournies aux clients non assujettis, autres que ceux ayant opéré la retenue à la source prévue au 4ème alinéa de l'article 115 ci-dessus et à l'article 117-III ci-dessous, au cours du trimestre[^750] précédent et verser, en même temps, la taxe correspondante sans droit à déduction.",
+   "Un registre des prestations fournies doit être tenu par les personnes non résidentes précitées et mis à la disposition de l'administration, à sa demande, par voie électronique. Ce registre doit être conservé pendant dix (10) ans."
+  ],
+  "articles": [
+   "115 bis",
+   "115 bis",
+   "115 bis"
+  ],
+  "judge": "supported",
+  "reason": "L’enregistrement, la déclaration, le paiement de la taxe et la conservation du registre pendant dix ans sont indiqués.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K10",
+  "index": 0,
+  "segment": "Les contribuables imposables à l’impôt sur les sociétés ou à l’impôt sur le revenu au titre de revenus professionnels, y compris ceux qui en sont exonérés, ainsi que les contribuables imposables au titre de revenus agricoles, doivent déposer une déclaration d’existence. Pour les personnes physiques et groupements concernés, elle doit être déposée dans les trente jours suivant le début de l’activité ; pour les sociétés de droit marocain, suivant leur constitution ; et pour les entreprises non résidentes, suivant leur installation.",
+  "quotes": [
+   "Les contribuables, qu'ils soient imposables à l'impôt sur les sociétés ou à l'impôt sur le revenu au titre de revenus professionnels ou qu'ils en soient exonérés ainsi que les contribuables imposables au titre des revenus agricoles,[^1079] doivent adresser une déclaration d'existence",
+   "dans un délai maximum de trente (30) jours suivant la date :",
+   "soit de leur constitution, s'il s'agit d'une société de droit marocain ou de leur installation, s'il s'agit d'une entreprise non résidente ;",
+   "soit du début de l'activité, s'il s'agit de contribuables personnes physiques ou groupements de personnes physiques, ayant des revenus professionnels et/ou agricoles[^1080]."
+  ],
+  "articles": [
+   "148",
+   "148",
+   "148",
+   "148"
+  ],
+  "judge": "supported",
+  "reason": "Le délai de trente jours et les points de départ propres à chaque catégorie sont indiqués.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K10",
+  "index": 1,
+  "segment": "La déclaration est adressée par lettre recommandée avec accusé de réception ou remise contre récépissé au service local des impôts du lieu du siège social, du principal établissement au Maroc ou du domicile fiscal. Elle est établie sur ou d’après un imprimé-modèle de l’administration.",
+  "quotes": [
+   "sur ou d'après un imprimé-modèle établi par l'administration, par lettre recommandée avec accusé de réception ou remettre contre récépissé, au service local des impôts du lieu de leur siège social ou de leur principal établissement au Maroc ou de leur domicile fiscal"
+  ],
+  "articles": [
+   "148"
+  ],
+  "judge": "",
+  "reason": "",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K10",
+  "index": 2,
+  "segment": "Les renseignements à fournir varient selon la catégorie du contribuable. Pour une société de droit marocain soumise à l’impôt sur les sociétés, la déclaration comporte notamment sa forme juridique, sa raison sociale, son siège, ses établissements et succursales, ses activités et les renseignements concernant ses dirigeants ou représentants. Elle doit être accompagnée des statuts de la société et de la liste des actionnaires fondateurs.",
+  "quotes": [
+   "la forme juridique, la raison sociale et le lieu du siège social de la société",
+   "le lieu de tous les établissements et succursales de la société situés au Maroc et, le cas échéant, à l'étranger",
+   "les professions et activités exercées dans chaque établissement et succursale mentionnées dans la déclaration",
+   "les nom et prénoms, la qualité et l'adresse des dirigeants ou représentants de la société habilités à agir au nom de celle-ci"
+  ],
+  "articles": [
+   "148",
+   "148",
+   "148",
+   "148"
+  ],
+  "judge": "",
+  "reason": "",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K10",
+  "index": 3,
+  "segment": "Pour les contribuables relevant de l’impôt sur le revenu avec des revenus professionnels et/ou agricoles, la déclaration comporte notamment leur identité et domicile fiscal, la nature des activités et l’emplacement des établissements ou exploitations. Les contribuables soumis au régime de l’auto-entrepreneur souscrivent la déclaration auprès de l’organisme désigné à cet effet, dans les mêmes conditions visées au IV ; cet organisme en transmet une copie à l’administration fiscale.",
+  "quotes": [
+   "les nom, prénoms et le domicile fiscal",
+   "la nature des activités auxquelles il se livre",
+   "l'emplacement de ses établissements et ou de ses exploitations agricoles",
+   "Les contribuables soumis à l'impôt sur le revenu selon le régime de l'auto-entrepreneur prévu à l'article 42 bis ci-dessus, doivent souscrire une déclaration d'existence auprès de l'organisme désigné à cet effet conformément à la législation et la réglementation en vigueur, et dans les mêmes conditions visées au IV ci-dessus."
+  ],
+  "articles": [
+   "148",
+   "148",
+   "148",
+   "148"
+  ],
+  "judge": "",
+  "reason": "",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K10",
+  "index": 4,
+  "segment": "Toute personne assujettie à la taxe sur la valeur ajoutée doit également souscrire la déclaration d’existence prévue à l’article 148 auprès du service local des impôts dont elle dépend. Le défaut de dépôt dans le délai prescrit ou le dépôt d’une déclaration inexacte est passible d’une amende de 1 000 dirhams, émise par voie de rôle.",
+  "quotes": [
+   "Toute personne assujettie à la taxe sur la valeur ajoutée doit souscrire au service local des impôts dont elle dépend, la déclaration d'existence prévue à l'article 148 ci-dessous.",
+   "Est passible d'une amende de mille (1.000) dirhams, le contribuable qui ne dépose pas, dans le délai prescrit, la déclaration d'existence prévue à l'article 148 ci-dessus ou qui dépose une déclaration inexacte.",
+   "Cette amende est émise par voie de rôle."
+  ],
+  "articles": [
+   "109",
+   "188",
+   "188"
+  ],
+  "judge": "",
+  "reason": "",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "K12",
+  "index": 0,
+  "segment": "Le Code définit le sportif professionnel comme un sportif qui pratique contre rémunération, à titre principal ou exclusif, une activité sportive en vue de participer à des compétitions ou manifestations sportives.",
+  "quotes": [
+   "On entend par sportif professionnel, tout sportif qui pratique contre rémunération, à titre principal ou exclusif, une activité sportive en vue de participer à des compétitions ou manifestations sportives"
+  ],
+  "articles": [
+   "60"
+  ],
+  "judge": "",
+  "reason": "",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "K12",
+  "index": 1,
+  "segment": "Pour les salaires versés aux sportifs professionnels, la règle générale prévoit un abattement forfaitaire de 50 %, non cumulable avec une autre déduction. Toutefois, à titre transitoire, l’abattement applicable aux revenus versés en 2026 aux sportifs professionnels est de 60 %.",
+  "quotes": [
+   "Pour la détermination du revenu net soumis à l'impôt sur le revenu au titre des salaires versés aux sportifs professionnels et aux entraineurs, éducateurs et à l'équipe technique[^346], il est appliqué un abattement forfaitaire de 50%[^347] sur le montant brut imposable desdits salaires. Cet abattement n'est cumulable avec aucune autre déduction.",
+   "- 60% au titre de l'année 2026."
+  ],
+  "articles": [
+   "60",
+   "247"
+  ],
+  "judge": "",
+  "reason": "",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M02",
+  "index": 0,
+  "segment": "Le régime est une exonération de TVA pour les opérations de cession de logements sociaux remplissant les critères légaux. Le montant de TVA afférent au logement exonéré est toutefois versé au bénéfice de l’acquéreur selon la procédure prévue à l’article 93.",
+  "quotes": [
+   "les opérations de cession de logements sociaux à usage d'habitation principale dont la superficie couverte est comprise entre cinquante (50) et quatre vingts (80) m² [^601] et le prix de vente n'excède pas deux cent cinquante mille (250.000) dirhams, hors taxe sur la valeur ajoutée.",
+   "Le montant de la taxe sur la valeur ajoutée afférente au logement social exonéré en vertu de l'article 92-I-28° ci-dessus, est versé au bénéfice de l'acquéreur dans les conditions suivantes :"
+  ],
+  "articles": [
+   "92",
+   "93"
+  ],
+  "judge": "partial",
+  "reason": "L’exonération et le versement sont indiqués, mais la référence à l’article 93 n’apparaît pas.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M02",
+  "index": 1,
+  "segment": "Le logement doit être destiné à l’habitation principale, avoir une superficie couverte comprise entre 50 et 80 m² et être vendu à un prix ne dépassant pas 250.000 dirhams hors TVA. Pour la superficie retenue aux fins de l’exonération, l’article 93 indique qu’elle comprend les superficies brutes et certaines annexes ; pour un appartement en immeuble, elle inclut aussi une fraction des parties communes, comptée au minimum à 10 %.",
+  "quotes": [
+   "les opérations de cession de logements sociaux à usage d'habitation principale dont la superficie couverte est comprise entre cinquante (50) et quatre vingts (80) m² [^601] et le prix de vente n'excède pas deux cent cinquante mille (250.000) dirhams, hors taxe sur la valeur ajoutée.",
+   "La superficie de logement social bénéficiant de l'exonération de la T.V.A. en vertu de l'article 92-I-28° ci-dessus s'entend des superficies brutes, comprenant outre les murs et les pièces principales, les annexes suivantes : vestibule, salle de bain ou cabinet de toilette, clôtures et dépendances (cave, buanderie et garage) que celles-ci soient ou non comprises dans la construction principale.",
+   "Lorsqu'il s'agit d'un appartement constituant partie divise d'un immeuble, les superficies comprennent, outre la superficie des locaux d'habitation telle que définie ci-dessus, la fraction des parties communes affectées à l'appartement considéré, celle-ci étant comptée au minimum à 10 %."
+  ],
+  "articles": [
+   "92",
+   "93",
+   "93"
+  ],
+  "judge": "supported",
+  "reason": "Les conditions de vente, les superficies brutes, les annexes et le minimum de 10 % figurent dans B.",
+  "figures": {
+   "checkable": 4,
+   "missing": 0,
+   "negated_skipped": [
+    "250",
+    "50",
+    "80"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M02",
+  "index": 2,
+  "segment": "L’acquéreur doit s’engager, dans le contrat de vente définitif, à affecter le logement à son habitation principale pendant quatre ans à compter de la conclusion du contrat d’acquisition définitif et à consentir une hypothèque de premier ou deuxième rang au profit de l’État, en garantie du paiement de la TVA versée par l’État ainsi que des pénalités et majorations exigibles en cas de manquement à cet engagement.",
+  "quotes": [
+   "3°- Le contrat de vente définitif doit indiquer le prix de vente et le montant de la taxe sur la valeur ajoutée correspondant, ainsi que l'engagement de l'acquéreur à :\n- consentir au profit de l'Etat une hypothèque de premier ou deuxième rang en garantie du paiement de la taxe sur la valeur ajoutée versée par l'Etat, ainsi que des pénalités et majorations exigibles en vertu de l'article 191-IV ci-dessous, en cas de manquement à l'engagement précité ;\n- affecter le logement social à son habitation principale pendant une durée de quatre (4) années à compter de la date de conclusion du contrat d'acquisition définitif."
+  ],
+  "articles": [
+   "93"
+  ],
+  "judge": "supported",
+  "reason": "B mentionne l’hypothèque de premier ou deuxième rang, la durée de quatre ans et les pénalités et majorations.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "M02",
+  "index": 3,
+  "segment": "L’acquéreur ne doit pas être assujetti à l’impôt sur le revenu au titre des revenus fonciers, à la taxe d’habitation ni à la taxe des services communaux assise sur les immeubles soumis à la taxe d’habitation. Une exception est prévue pour le co-indivisaire dans le cas de propriété dans l’indivision soumis à ces taxes.",
+  "quotes": [
+   "A cet effet, l'acquéreur ne doit pas être assujetti à l'impôt sur le revenu au titre des revenus fonciers, à la taxe d'habitation[^624] et à la taxe des services communaux assises sur les immeubles soumis à la taxe d'habitation. Toutefois, peut également acquérir ce type de logement, le co-indivisaire dans le cas de propriété dans l'indivision soumis, à ce titre, à la taxe d'habitation et à la taxe de services communaux."
+  ],
+  "articles": [
+   "93"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les impôts concernés et l’exception pour le co-indivisaire soumis à ces taxes.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "M02",
+  "index": 4,
+  "segment": "La procédure implique notamment que le notaire demande l’éligibilité de l’acquéreur au service local des impôts et dépose ensuite la demande de bénéfice de la TVA au profit de l’acquéreur éligible, avec les pièces prévues par le texte. Le contrat définitif doit indiquer le prix de vente et le montant de TVA correspondant.",
+  "quotes": [
+   "Le notaire doit déposer, auprès du service local des impôts dont dépend le logement social, une demande d'éligibilité à l'exonération, selon un imprimé modèle établi par l'administration, comportant le nom, le prénom et le numéro de la carte nationale d'identité du futur acquéreur[^625].",
+   "Le notaire est tenu de déposer au service local des impôts dont relève le logement social objet de l'exonération, une demande du bénéfice de la taxe sur la valeur ajoutée au profit de l'acquéreur éligible[^627]selon un imprimé modèle établi par l'administration accompagnée des documents suivants :[^628]\n- une copie du compromis de vente ;\n- un engagement de produire une copie du contrat de vente définitif précité ;\n- une attestation bancaire indiquant le relevé de son identité bancaire (R.I.B).",
+   "3°- Le contrat de vente définitif doit indiquer le prix de vente et le montant de la taxe sur la valeur ajoutée correspondant"
+  ],
+  "articles": [
+   "93",
+   "93",
+   "93"
+  ],
+  "judge": "supported",
+  "reason": "B décrit les deux démarches du notaire, les pièces à joindre et les mentions du contrat définitif.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "M03",
+  "index": 0,
+  "segment": "Les sociétés non résidentes sont imposables au Maroc sur les produits, bénéfices et revenus liés aux biens qu’elles y possèdent, à l’activité qu’elles y exercent ou aux opérations lucratives qu’elles y réalisent, même occasionnellement. Elles sont également imposables lorsque le droit d’imposition est attribué au Maroc par une convention contre la double imposition. En outre, elles sont imposables sur les produits bruts énumérés à l’article 15 qu’elles perçoivent pour des travaux ou services rendus pour leurs succursales ou établissements au Maroc, ou pour des personnes indépendantes domiciliées ou exerçant une activité au Maroc.",
+  "quotes": [
+   "I.- Les sociétés, qu'elles aient ou non un siège au Maroc, sont imposables à raison de l'ensemble des produits, bénéfices et revenus :\n▪ se rapportant aux biens qu'elles possèdent, à l'activité qu'elles exercent et aux opérations lucratives qu'elles réalisent au Maroc, même à titre occasionnel ;\n▪ dont le droit d'imposition est attribué au Maroc en vertu des conventions tendant à éviter la double imposition en matière d'impôts sur le revenu.",
+   "II.- Les sociétés n'ayant pas leur siège au Maroc, appelées « sociétés non résidentes » dans le présent code sont en outre, imposables à raison des produits bruts énumérés à l'article 15 ci-dessous qu'elles perçoivent en contrepartie de travaux qu'elles exécutent ou de services qu'elles rendent, soit pour le compte de leurs propres succursales ou leurs établissements au Maroc, soit pour le compte de personnes physiques ou morales indépendantes, domiciliées ou exerçant une activité au Maroc."
+  ],
+  "articles": [
+   "5",
+   "5"
+  ],
+  "judge": "supported",
+  "reason": "B énonce les critères d’imposition au Maroc et les produits bruts de l’article 15 perçus par les sociétés non résidentes.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M03",
+  "index": 1,
+  "segment": "Lorsque les travaux ou services sont exécutés au Maroc par une succursale ou un établissement de la société non résidente sans intervention du siège étranger, les rémunérations sont comprises dans le résultat fiscal de cette succursale ou de cet établissement, imposé comme une société de droit marocain.",
+  "quotes": [
+   "Toutefois, les dispositions de l'alinéa précédent ne sont pas applicables lorsque les travaux sont exécutés ou les services sont rendus au Maroc par une succursale ou un établissement au Maroc de la société non résidente, sans intervention du siège étranger. Les rémunérations perçues à ce titre sont comprises dans le résultat fiscal de la succursale ou de l'établissement qui est, dans ce cas, imposé comme une société de droit marocain."
+  ],
+  "articles": [
+   "5"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les conditions, l’inclusion dans le résultat fiscal et l’imposition comme société de droit marocain.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "M03",
+  "index": 2,
+  "segment": "La retenue à la source sur les produits bruts visés à l’article 15 est opérée pour le compte du Trésor par les contribuables qui paient ou interviennent dans le paiement de ces produits aux personnes non résidentes. Si la personne non résidente est payée par un tiers non résident, l’impôt est dû par l’entreprise ou l’organisme client au Maroc.",
+  "quotes": [
+   "I.- La retenue à la source sur les produits bruts énumérés à l'article 15 ci-dessus, doit être opérée pour le compte du Trésor, par les contribuables payant ou intervenant dans le paiement desdits produits, à des personnes physiques ou morales non résidentes.",
+   "II.- Lorsque la personne physique ou morale non résidente est payée par un tiers non résident, l'impôt est dû par l'entreprise ou l'organisme client au Maroc."
+  ],
+  "articles": [
+   "160",
+   "160"
+  ],
+  "judge": "supported",
+  "reason": "B établit les deux règles, y compris la dette fiscale de l’entreprise ou de l’organisme client au Maroc.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M03",
+  "index": 3,
+  "segment": "Les sociétés non résidentes imposées forfaitairement en application de l’article 16 doivent déclarer leur chiffre d’affaires avant le 1er avril de chaque année. Les extraits ne précisent pas ici les taux ou le calcul de cette imposition.",
+  "quotes": [
+   "II.- Les sociétés non résidentes imposées forfaitairement, en application des dispositions de l'article 16 ci-dessus, doivent produire, avant le 1er avril de chaque année, une déclaration de leur chiffre d'affaires établie sur ou d'après un imprimé-modèle de l'administration"
+  ],
+  "articles": [
+   "20"
+  ],
+  "judge": "supported",
+  "reason": "B exige la déclaration du chiffre d’affaires avant le 1er avril et ne précise ni taux ni calcul.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M03",
+  "index": 4,
+  "segment": "Les sociétés non résidentes sans établissement au Maroc doivent déposer une déclaration de résultat fiscal pour les plus-values provenant de cessions d’immeubles et de valeurs mobilières réalisées au Maroc, dans les trente jours suivant le mois de la cession. Le versement de l’impôt correspondant doit accompagner le dépôt de cette déclaration; l’impôt est calculé sur la base des plus-values réalisées au taux prévu à l’article 19-I. Une exonération est prévue pour les plus-values de cessions de valeurs mobilières cotées à la bourse des valeurs du Maroc, à l’exclusion de celles résultant de la cession de titres de sociétés à prépondérance immobilière.",
+  "quotes": [
+   "III.- Les sociétés non résidentes, n'ayant pas d'établissement au Maroc, sont tenues de déposer une déclaration du résultat fiscal au titre des plus-values résultant des cessions d'immeubles[^169] et des valeurs mobilières réalisées au Maroc, selon un modèle établi[^170] par l'administration.\nCette déclaration doit être déposée dans les trente (30) jours qui suivent le mois au cours duquel lesdites cessions ont été réalisées.",
+   "VIII.- Le versement de l'impôt dû par les sociétés non résidentes au titre des plus-values résultant des cessions d'immeubles et[^1233] de valeurs mobilières réalisées au Maroc, doit être accompagné du dépôt de la déclaration du résultat fiscal prévue à l'article 20-III ci-dessus, sans préjudice de l'application de la pénalité et des majorations prévues aux articles 184 et 208 ci-dessous.\nL'impôt dû est calculé sur la base des plus-values réalisées au taux prévu à l'article 19-I[^1234] ci-dessus.",
+   "10°- les sociétés non résidentes au titre des plus-values réalisées sur les cessions de valeurs mobilières cotées à la bourse des valeurs du Maroc, à l'exclusion de celles résultant de la cession des titres des sociétés à prépondérance immobilière telles que définies à l'article 61- II ci-dessous ;"
+  ],
+  "articles": [
+   "20",
+   "170",
+   "6"
+  ],
+  "judge": "supported",
+  "reason": "B précise le délai, le paiement, le taux de calcul et l’exonération avec son exclusion.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M04",
+  "index": 0,
+  "segment": "Oui pour les catégories visées par les obligations des articles 155 et 169, mais pas indistinctement pour tous les contribuables. Pour les entreprises, la télédéclaration et le télépaiement sont obligatoires depuis le 1er janvier 2017, selon les modalités réglementaires.",
+  "quotes": [
+   "à compter du 1er janvier 2017 par toutes les entreprises, selon les modalités fixées par voie règlementaire",
+   "à compter du 1er janvier 2017 par toutes les entreprises, selon les modalités fixées par voie règlementaire"
+  ],
+  "articles": [
+   "155",
+   "169"
+  ],
+  "judge": "partial",
+  "reason": "B mentionne les entreprises, la date et les modalités, mais pas les articles 155 et 169 ni la limitation aux catégories visées.",
+  "figures": {
+   "checkable": 5,
+   "missing": 1,
+   "negated_skipped": [],
+   "missing_numbers": [
+    "169"
+   ],
+   "missing_refs": [],
+   "ok": false,
+   "verdict": "partial"
+  }
+ },
+ {
+  "qid": "M04",
+  "index": 1,
+  "segment": "Les contribuables soumis à l’impôt sur le revenu doivent en principe télédéclarer et télépayer cet impôt. Le régime de la contribution professionnelle unique constitue une dérogation : les contribuables concernés peuvent utiliser ces procédés électroniques.",
+  "quotes": [
+   "Les contribuables soumis à l'impôt sur le revenu, doivent souscrire auprès de l'administration fiscale, par procédé électronique, les déclarations prévues par le présent code en matière dudit impôt",
+   "Les contribuables visés à l'article 155-III ci-dessus doivent effectuer auprès de l'administration fiscale par procédé électronique, le versement de l'impôt sur le revenu prévu par le présent code.",
+   "Par dérogation aux dispositions des paragraphes I et III ci-dessus, les contribuables dont le revenu professionnel est déterminé selon le régime de la contribution professionnelle unique visé à l'article 40 ci-dessus, peuvent souscrire auprès de l'administration fiscale, par procédé électronique, les déclarations prévues par le présent code en matière d'impôt sur le revenu.",
+   "Par dérogation aux dispositions des paragraphes I et III ci-dessus, les contribuables dont le revenu professionnel est déterminé selon le régime de la contribution professionnelle unique visé à l'article 40 ci-dessus, peuvent effectuer auprès de l'administration fiscale par procédé électronique, les versements prévus par le présent code en matière d'impôt sur le revenu."
+  ],
+  "articles": [
+   "155",
+   "169",
+   "155",
+   "169"
+  ],
+  "judge": "partial",
+  "reason": "B soutient la télédéclaration et la dérogation, mais limite le télépaiement aux contribuables visés à l’article 155-III.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "M04",
+  "index": 2,
+  "segment": "Les professions libérales figurant sur la liste fixée par voie réglementaire sont également tenues de télédéclarer et de télépayer. Les auto-entrepreneurs, eux, peuvent effectuer ces démarches par voie électronique.",
+  "quotes": [
+   "Les contribuables exerçant des professions libérales dont la liste est fixée par voie réglementaire doivent souscrire auprès de l'Administration fiscale par procédé électronique les déclarations prévues au présent code.",
+   "Les contribuables exerçant des professions libérales dont la liste est fixée par voie réglementaire doivent également verser auprès de l'administration fiscale par procédé électronique, le montant de l'impôt et les versements prévus par le présent code dans les conditions fixées par voie réglementaire",
+   "Les contribuables exerçant une activité en tant qu'auto-entrepreneur tel que défini à l'article 42 bis ci-dessus, peuvent souscrire auprès de l'organisme visé à l'article 82 bis ci-dessus, par procédé électronique les déclarations prévues au présent code.",
+   "Les contribuables exerçant une activité en tant qu'auto-entrepreneur tel que défini à l'article 42 bis ci-dessus peuvent effectuer auprès de l'organisme visé à l'article 82 bis ci-dessus, par tout procédé électronique ou tout moyen en tenant lieu, les versements prévus au présent code."
+  ],
+  "articles": [
+   "155",
+   "169",
+   "155",
+   "169"
+  ],
+  "judge": "supported",
+  "reason": "Les déclarations et versements électroniques des professions libérales et des auto-entrepreneurs sont tous établis.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "M05",
+  "index": 0,
+  "segment": "Pour les déclarations visées à l’article 184, la majoration est de 5 % lorsque le retard ne dépasse pas 30 jours, de 15 % au-delà de 30 jours et de 20 % en cas d’imposition d’office pour défaut de dépôt, déclaration incomplète ou insuffisante.",
+  "quotes": [
+   "5% :\n• dans le cas de dépôt des déclarations, des actes et conventions, dans un délai ne dépassant pas trente (30) jours de retard ;",
+   "15%, dans le cas de dépôt des déclarations, des actes et conventions, après ledit délai de trente (30) jours ;",
+   "20%, dans le cas d'imposition d'office pour défaut de dépôt de déclaration, déclaration incomplète ou insuffisante."
+  ],
+  "articles": [
+   "184",
+   "184",
+   "184"
+  ],
+  "judge": "partial",
+  "reason": "Les taux et conditions sont établis, mais la référence à l’article 184 manque.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [
+    "15%",
+    "184",
+    "20%",
+    "30",
+    "5%"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M05",
+  "index": 1,
+  "segment": "Pour les cas visés aux 1°, 2°, 3° et 5° de l’article 184, la majoration ne peut être inférieure à 500 dirhams.",
+  "quotes": [
+   "• cinq cents (500) dirhams dans les cas visés aux 1°, 2°, 3° et 5° ci-dessus ;"
+  ],
+  "articles": [
+   "184"
+  ],
+  "judge": "supported",
+  "reason": "Les cas visés et le montant de 500 dirhams figurent dans B.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [
+    "1",
+    "184",
+    "2",
+    "3",
+    "5",
+    "500"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M05",
+  "index": 2,
+  "segment": "Pour un paiement tardif, l’article 208 prévoit en principe une pénalité de 10 %, une majoration de 5 % pour le premier mois de retard, puis de 0,50 % par mois ou fraction de mois supplémentaire. La pénalité de 10 % est ramenée à 5 % si les droits dus sont payés avec un retard ne dépassant pas 30 jours.",
+  "quotes": [
+   "Une pénalité de 10% et une majoration de 5% pour le premier mois de retard et de 0,50% par mois ou fraction de mois supplémentaire est applicable au montant :",
+   "ramenée à 5%, si le paiement des droits dus est effectué dans un délai de retard ne dépassant pas trente (30) jours ;"
+  ],
+  "articles": [
+   "208",
+   "208"
+  ],
+  "judge": "partial",
+  "reason": "Les pénalités et le seuil de 30 jours sont établis, mais la référence à l’article 208 manque.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [
+    "10%",
+    "30",
+    "5%"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M05",
+  "index": 3,
+  "segment": "En cas de défaut de versement ou de versement hors délai de la TVA due ou des droits retenus à la source mentionnés dans l’article 208, la pénalité est portée à 20 %.",
+  "quotes": [
+   "portée à 20%, en cas de défaut de versement ou de versement hors délai du montant de la taxe sur la valeur ajoutée due ou des droits retenus à la source, visés aux articles 110, 111, 116, 117 et 156 à 160 ter[^1411] ci-dessus."
+  ],
+  "articles": [
+   "208"
+  ],
+  "judge": "partial",
+  "reason": "La pénalité de 20 % et les situations sont établies, mais la référence à l’article 208 manque.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M06",
+  "index": 0,
+  "segment": "Le régime est un régime optionnel. Les personnes physiques visées à l’article 40 peuvent y opter. L’option est notamment soumise à une limite de chiffre d’affaires annuel : 2.000.000 de dirhams pour les activités commerciales, industrielles et artisanales, et 500.000 dirhams pour les prestataires de services, ainsi qu’à l’adhésion à l’assurance maladie obligatoire de base.",
+  "quotes": [
+   "Les personnes physiques visées à l'article 40 ci-dessus peuvent opter pour le régime de la contribution professionnelle unique, dans les conditions de forme et de délai prévues aux articles 43 et 44 ci-dessous.",
+   "deux millions (2.000.000) de dirhams, pour les activités commerciales, industrielles et artisanales ;\n- cinq cent mille (500.000) dirhams, pour les prestataires de services.",
+   "l'adhésion au régime de l'assurance maladie obligatoire de base, conformément à la législation et à la réglementation en vigueur."
+  ],
+  "articles": [
+   "41",
+   "41",
+   "41"
+  ],
+  "judge": "supported",
+  "reason": "B établit l’option, les deux seuils de chiffre d’affaires et l’adhésion à l’assurance maladie obligatoire.",
+  "figures": {
+   "checkable": 4,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M06",
+  "index": 1,
+  "segment": "L’option reste valable tant que le chiffre d’affaires n’a pas dépassé les limites pendant deux années consécutives. Si elles sont dépassées pendant deux années consécutives, le régime du résultat net réel s’applique aux revenus professionnels réalisés à compter du 1er janvier de l’année suivant celles du dépassement. Certaines professions, activités ou prestations de services fixées par voie réglementaire sont exclues.",
+  "quotes": [
+   "L'option précitée reste valable tant que le chiffre d'affaires réalisé n'a pas dépassé pendant deux années consécutives les limites prévues ci-dessus. Dans le cas contraire, le régime du résultat net réel est applicable en ce qui concerne les revenus professionnels réalisés à compter du 1er janvier de l'année suivant celles au cours desquelles lesdites limites ont été dépassées.",
+   "Sont exclus du régime de la contribution professionnelle unique, les contribuables exerçant des professions, activités ou prestations de services fixées par voie réglementaire."
+  ],
+  "articles": [
+   "41",
+   "41"
+  ],
+  "judge": "supported",
+  "reason": "Les deux années consécutives, la date d’application et les professions exclues figurent dans B.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M06",
+  "index": 2,
+  "segment": "Pour exercer l’option, la demande est écrite et adressée par lettre recommandée avec accusé de réception, ou remise contre récépissé, à l’inspecteur des impôts compétent. En cas de début d’activité, elle doit être présentée avant l’expiration des délais prévus à l’article 82 quater-I ; en cours d’activité, elle doit être formulée dans le délai de dépôt de la déclaration du revenu global de l’année précédente.",
+  "quotes": [
+   "doivent en formuler la demande par écrit et l'adresser par lettre recommandée avec accusé de réception ou la remettre contre récépissé à l'inspecteur des impôts du lieu de leur domicile fiscal ou de leur principal établissement:",
+   "en cas de début d'activité, avant l'expiration des délais prévus à l'article 82 quater-I ci-dessous",
+   "en cas d'exercice de l'option en cours d'activité, la demande d'option est formulée dans le délai de dépôt de déclaration du revenu global de l'année précédente, prévu à l'article 82 ci-dessous[^283]."
+  ],
+  "articles": [
+   "44",
+   "44",
+   "44"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les modalités de demande, l’inspecteur compétent et les deux délais indiqués.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M06",
+  "index": 3,
+  "segment": "L’impôt sur le revenu est calculé sur le chiffre d’affaires réalisé auquel s’applique un coefficient fixé par catégorie de profession, puis au taux visé à l’article 73-II-B-6°. Lorsque plusieurs activités relèvent de coefficients différents, les revenus sont déterminés séparément puis totalisés. À titre d’exemples, le coefficient indiqué pour l’alimentation générale est de 6 %, et celui des courtiers de 45 %.",
+  "quotes": [
+   "sont soumises à l'impôt sur le revenu selon le taux visé à l'article 73-II-B-6° ci-dessous, sur la base du chiffre d'affaires réalisé auquel s'applique un coefficient fixé pour chaque catégorie de professions conformément au tableau ci-après",
+   "Lorsque le contribuable exerce plusieurs professions ou activités relevant de coefficients différents, le revenu professionnel global est égal au total des revenus déterminés séparément pour chaque profession ou activité",
+   "| Commerce | Alimentation générale | 6% |",
+   "| Prestation de services | Courtiers | 45% |"
+  ],
+  "articles": [
+   "40",
+   "40",
+   "40",
+   "40"
+  ],
+  "judge": "supported",
+  "reason": "B donne le mode de calcul, la totalisation des activités et les coefficients de 6 % et 45 %.",
+  "figures": {
+   "checkable": 5,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M06",
+  "index": 4,
+  "segment": "Pour les prestations de services réalisées pour le compte d’un même client, lorsque le chiffre d’affaires annuel dépasse 80 000 dirhams, le surplus est soumis à l’impôt sur le revenu par retenue à la source opérée par ce client, au taux renvoyé à l’article 73-II-G-8°. Les extraits ne précisent pas ce taux.",
+  "quotes": [
+   "Toutefois, lorsque le chiffre d'affaires annuel au titre des prestations de service réalisées, pour le compte d'un même client, dépasse quatre-vingt mille (80 000) dirhams, le surplus est soumis à l'impôt sur le revenu, par voie de retenue à la source opérée par ledit client au taux prévu à l'article 73-II-G-8° ci-dessous"
+  ],
+  "articles": [
+   "40"
+  ],
+  "judge": "supported",
+  "reason": "B précise le seuil de 80 000 dirhams et la retenue à la source, sans indiquer le taux.",
+  "figures": {
+   "checkable": 4,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "M06",
+  "index": 5,
+  "segment": "Le régime prévoit également une imposition spécifique de certaines plus-values et indemnités liées aux biens affectés à la profession, à la cessation de l’activité ou au transfert de clientèle. Les contribuables concernés sont par ailleurs soumis à l’obligation prévue à l’article 146, dont le contenu n’est pas reproduit dans les extraits.",
+  "quotes": [
+   "Les personnes physiques précitées sont soumises à l'impôt sur le revenu selon le taux spécifique prévu à l'article 73-II-F-11° ci-dessous, au titre des plus-values et indemnités suivantes :",
+   "les indemnités reçues en contrepartie de la cessation de l'exercice de la profession ou du transfert de la clientèle.",
+   "sont soumis à l'obligation prévue à l'article 146 ci-dessus"
+  ],
+  "articles": [
+   "40",
+   "40",
+   "146 bis"
+  ],
+  "judge": "partial",
+  "reason": "B établit l’obligation de l’article 146 et cite les indemnités de cessation ou transfert, mais pas les biens affectés à la profession.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "P07",
+  "index": 0,
+  "segment": "Pour les ventes de pain autrement qu’à consommer sur place, la taxe sur la valeur ajoutée ne doit pas être facturée : ces ventes sont exonérées. Cette exonération concerne le pain défini comme ne renfermant que de la farine, de la levure, de l’eau et du sel, à l’exclusion des biscottes, bretzels, biscuits et produits similaires.",
+  "quotes": [
+   "Sont exonérées de la taxe sur la valeur ajoutée :\nI.- A) Les ventes, autrement qu'à consommer sur place, portant sur :\n1°- le pain",
+   "Par pain, on doit entendre le produit qui ne renferme pas d'autres matières que la farine, la levure, l'eau et le sel, à l'exclusion des biscottes, bretzels, biscuits et autres produits similaires ;"
+  ],
+  "articles": [
+   "91",
+   "91"
+  ],
+  "judge": "supported",
+  "reason": "B énonce l’exonération des ventes de pain hors consommation sur place et reprend la définition et les exclusions.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "P08",
+  "index": 0,
+  "segment": "En principe, oui : le revenu foncier brut d’un immeuble donné en location est constitué du montant brut total des loyers, sous réserve des dispositions de l’article 65.",
+  "quotes": [
+   "Sous réserve des dispositions de l'article 65 ci-après, le revenu foncier brut des immeubles donnés en location est constitué par le montant brut total des loyers."
+  ],
+  "articles": [
+   "64"
+  ],
+  "judge": "supported",
+  "reason": "B reprend le montant brut total des loyers, sous réserve de l’article 65.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "P08",
+  "index": 1,
+  "segment": "Pour les immeubles relevant des catégories indiquées à l’article 61 (I-A-1°, B, C et D), le revenu net imposable est obtenu après un abattement de 40 % sur le revenu foncier brut.",
+  "quotes": [
+   "Le revenu net imposable des immeubles visés à l'article 61 (I-A-1°, B, C et D) ci-dessus est obtenu en appliquant un abattement de 40% sur le montant du revenu foncier brut tel qu'il est défini au I ci-dessus."
+  ],
+  "articles": [
+   "64"
+  ],
+  "judge": "supported",
+  "reason": "B indique les mêmes catégories et l’abattement de 40 %.",
+  "figures": {
+   "checkable": 4,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "P09",
+  "index": 0,
+  "segment": "L’employeur domicilié ou établi au Maroc doit opérer la retenue à la source sur les revenus salariaux concernés, à chaque paiement, pour le compte du Trésor.",
+  "quotes": [
+   "La retenue à la source au titre des revenus salariaux définis à l'article 56 ci-dessus doit être opérée par l'employeur ou le débirentier domicilié ou établi au Maroc. Cette retenue est faite pour le compte du Trésor, sur chaque paiement effectué."
+  ],
+  "articles": [
+   "156"
+  ],
+  "judge": "supported",
+  "reason": "B confirme la retenue par l’employeur, pour le Trésor, sur chaque paiement.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "P09",
+  "index": 1,
+  "segment": "Il doit remettre chaque année, avant le 1er mars, une déclaration à l’inspecteur des impôts compétent, portant sur chaque bénéficiaire de revenus salariaux payés l’année précédente. La déclaration comprend notamment l’identité et l’adresse du bénéficiaire, les montants des traitements, salaires, indemnités, revenus imposables et retenues opérées.",
+  "quotes": [
+   "Les employeurs privés domiciliés ou établis au Maroc ainsi que les administrations et autres personnes morales de droit public sont tenus de remettre avant le 1er mars de chaque année à l'inspecteur des impôts de leur domicile fiscal, de leur siège social ou de leur principal établissement une déclaration présentant, pour chacun des bénéficiaires de revenus salariaux payés au cours de l'année précédente, les indications suivantes:",
+   "1°- nom, prénom et adresse ;",
+   "4°- montant brut des traitements, salaires et émoluments ;",
+   "13°- montant des retenues opérées au titre de l'impôt ;"
+  ],
+  "articles": [
+   "79",
+   "79",
+   "79",
+   "79"
+  ],
+  "judge": "partial",
+  "reason": "B ne mentionne pas les indemnités ni les revenus imposables.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "P09",
+  "index": 2,
+  "segment": "Lorsqu’il est chargé d’effectuer la retenue à la source, l’employeur doit tenir un livre spécial ou un document équivalent permettant le contrôle des déclarations. Sur réquisition des agents des impôts, il doit communiquer le montant des rémunérations allouées et en justifier l’exactitude. Les documents doivent être conservés jusqu’à l’expiration de la quatrième année suivant celle au titre de laquelle la retenue devait être effectuée et communiqués sur demande.",
+  "quotes": [
+   "Les employeurs ou débirentiers chargés d'effectuer la retenue à la source doivent tenir un livre spécial ou tout autre document en tenant lieu où doivent être mentionnées toutes les indications de nature à permettre le contrôle des déclarations prévues à l'article 79 ci-dessus et à l'article 81 ci-après.",
+   "Ils sont tenus, en outre, de faire connaître, à toute réquisition des agents des impôts, le montant des rémunérations qu'ils allouent aux personnes rétribuées par eux et de justifier de leur exactitude.",
+   "Les documents visés à l'alinéa précédent doivent être conservés jusqu'à l'expiration de la quatrième année suivant celle au titre de laquelle la retenue devait être effectuée, ils doivent être communiqués à toute époque sur leur demande aux agents des impôts."
+  ],
+  "articles": [
+   "80",
+   "80",
+   "80"
+  ],
+  "judge": "supported",
+  "reason": "B confirme les obligations de tenue, de justification, de conservation et de communication des documents.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "P09",
+  "index": 3,
+  "segment": "Le défaut ou le retard dans le dépôt des déclarations, ainsi que leur caractère incomplet ou insuffisant, expose l’employeur aux majorations prévues par le texte. Le retard dans les versements dus entraîne également les pénalités et majorations auxquelles l’article 200 renvoie.",
+  "quotes": [
+   "- 5% :\n• dans le cas de dépôt des déclarations prévues aux articles 79 et 81 ci-dessus, dans un délai ne dépassant pas trente (30) jours de retard ;\n• et dans le cas de dépôt d'une déclaration rectificative hors délai, donnant lieu au paiement de droits complémentaires ;\n- 15%, dans le cas de dépôt des déclarations susvisées, après ledit délai de trente (30) jours ;\n- 20%, dans le cas de défaut de déclaration, déclaration incomplète ou insuffisante.",
+   "Lorsque les versements prévus à l'article 174 ci-dessus sont effectués spontanément en totalité ou en partie en dehors des délais prescrits, les employeurs et débirentiers doivent acquitter, en même temps que les sommes dues, la pénalité et la majoration de retard prévues à l'article 208 ci-dessous."
+  ],
+  "articles": [
+   "200",
+   "200"
+  ],
+  "judge": "partial",
+  "reason": "Les conséquences du défaut de déclaration et du retard de versement sont citées, mais l’article 200 manque : B renvoie à l’article 208.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "P14",
+  "index": 0,
+  "segment": "En principe, oui : la taxe spéciale annuelle concerne les véhicules automobiles répondant aux critères indiqués dans le texte et immatriculés au Maroc. Certains véhicules en sont toutefois exclus ou exonérés, notamment les véhicules agricoles à moteur, les motocycles à deux roues, les tricycles et quadricycles à moteur, ainsi que les véhicules électriques ou hybrides.",
+  "quotes": [
+   "Sont soumis à la taxe spéciale annuelle sur les véhicules, les véhicules automobiles, circulant sur la voie publique sans être liés à une voie ferrée et servant au transport de personnes ou de marchandises, ou à la traction, sur la voie publique, des véhicules utilisés pour le transport des personnes ou de marchandises, et immatriculés au Maroc.",
+   "- Les véhicules agricoles à moteur y compris les tracteurs ;\n- Les motocycles à deux roues avec ou sans side-car, les tricycles à moteur et les quadricycles à moteur.",
+   "15°- les véhicules à moteur électrique et les véhicules à moteur hybride (électrique et thermique)"
+  ],
+  "articles": [
+   "259",
+   "259",
+   "260"
+  ],
+  "judge": "partial",
+  "reason": "Le champ des véhicules et les catégories sont cités, mais leur exclusion ou exonération n’est pas explicitement indiquée.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "P14",
+  "index": 1,
+  "segment": "Le tarif varie selon les caractéristiques du véhicule, notamment sa puissance fiscale, son type de moteur et, pour certaines catégories, son poids. L’article 260 marque les dispositions 2°, 4° et 6° comme « abrogé » ; elles ne sont pas présentées ici comme des exonérations en vigueur.",
+  "quotes": [
+   "| PUISSANCE FISCALE Catégorie de véhicule | PUISSANCE FISCALE inférieure à 8 C.V | PUISSANCE FISCALE de 8 à 10 C.V | PUISSANCE FISCALE de 11 à 14 C.V | PUISSANCE FISCALE égale ou supérieure à 15 C.V |",
+   "| Poids total en charge du véhicule (en kilos) | Tarifs (en dirhams) |",
+   "2°- (abrogé)[^1873] ;\n3°- les automobiles de places ou taxis régulièrement autorisés ;\n4°-(abrogé)[^1874] ;",
+   "6°-(abrogé)"
+  ],
+  "articles": [
+   "262",
+   "262",
+   "260",
+   "260"
+  ],
+  "judge": "partial",
+  "reason": "La puissance fiscale, le poids et les mentions « abrogé » figurent dans B, mais pas le type de moteur.",
+  "figures": {
+   "checkable": 5,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "P16",
+  "index": 0,
+  "segment": "Oui, sous conditions : les intérêts d’un prêt peuvent être déduits du revenu global imposable pour l’acquisition ou la construction d’un logement destiné à l’habitation principale, dans la limite de 10 % du revenu global imposable. Le prêt doit être accordé par l’un des organismes ou prêteurs visés par le texte.",
+  "quotes": [
+   "II.- Dans la limite de 10% du revenu global imposable, en vue de l'acquisition ou de la construction de logements à usage d'habitation principale :",
+   "- le montant des intérêts afférents aux prêts accordés aux contribuables par les institutions spécialisées ou les établissements de crédit et organismes assimilés, dûment autorisés à effectuer ces opérations, par les œuvres sociales du secteur public, semi-public ou privé ainsi que par les entreprises ;"
+  ],
+  "articles": [
+   "28",
+   "28"
+  ],
+  "judge": "supported",
+  "reason": "La limite de 10 %, l’usage d’habitation principale et les prêteurs visés figurent dans B.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "P16",
+  "index": 1,
+  "segment": "La déduction est soumise à des conditions de justificatifs qui diffèrent selon la situation du contribuable : pour les salariés et assimilés concernés, les remboursements doivent être retenus et versés mensuellement par l’employeur ou le débirentier ; pour les autres contribuables, le contrat et les justificatifs de versement doivent être joints à la déclaration annuelle.",
+  "quotes": [
+   "en ce qui concerne les titulaires de revenus salariaux et assimilés, imposés par voie de retenue à la source, à ce que les montants des remboursements en principal et intérêts des prêts, ou du coût d'acquisition et de la rémunération convenue d'avance versée au titre du contrat « Mourabaha » ou du coût d'acquisition et de la marge locative payée dans le cadre du contrat « Ijara Mountahia Bitamlik [^201]» soient retenus et versés mensuellement par l'employeur ou le débirentier aux organismes prêteurs ;",
+   "en ce qui concerne les autres contribuables, à la production de la copie certifiée conforme du contrat de prêt ou de « Mourabaha » ou « d'Ijara Mountahia Bitamlik [^202]» et des quittances de versement ou des avis de débit établis par les établissements de crédit et organismes assimilés. Ces documents doivent être joints à la déclaration annuelle prévue à l'article 82 ci-dessous[^203]."
+  ],
+  "articles": [
+   "28",
+   "28"
+  ],
+  "judge": "supported",
+  "reason": "B précise les versements mensuels par l’employeur et les documents à joindre à la déclaration annuelle.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "S04",
+  "index": 0,
+  "segment": "Le barème de calcul de l’impôt sur le revenu est le suivant : jusqu’à 40 000 dirhams, exonération ; de 40.001 à 60.000 dirhams, 10% ; de 60.001 à 80.000 dirhams, 20% ; de 80.001 à 100.000 dirhams, 30% ; de 100.001 à 180.000 dirhams, 34% ; et 37% pour le surplus.",
+  "quotes": [
+   "Le barème de calcul de l'impôt sur le revenu est fixé comme suit[^416] :\n- la tranche du revenu allant jusqu'à 40 000 dirhams est exonérée ;\n- 10% pour la tranche du revenu allant de 40.001 à 60.000 dirhams ;\n- 20% pour la tranche du revenu allant de 60.001 à 80.000 dirhams ;\n- 30% pour la tranche du revenu allant de 80.001 à 100.000 dirhams;\n- 34% pour la tranche du revenu allant de 100.001 à 180.000 dirhams ;\n- 37% pour le surplus[^417]."
+  ],
+  "articles": [
+   "73"
+  ],
+  "judge": "supported",
+  "reason": "Toutes les tranches et tous les taux du barème de A figurent dans B.",
+  "figures": {
+   "checkable": 14,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S05",
+  "index": 0,
+  "segment": "Le taux marginal maximal de l’impôt sur le revenu est de 37 % pour le surplus.",
+  "quotes": [
+   "37% pour le surplus"
+  ],
+  "articles": [
+   "73"
+  ],
+  "judge": "supported",
+  "reason": "B indique exactement « 37% pour le surplus ».",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S08",
+  "index": 0,
+  "segment": "Le taux dépend de la catégorie concernée : 0,25 % en règle générale ; 0,15 % pour certaines ventes commerciales énumérées dans l’article ; et 4 % pour les professions visées, exercées par des personnes soumises à l’impôt sur le revenu.",
+  "quotes": [
+   "Le taux de la cotisation minimale est fixé à :\n- 0,25%[^1044] ;\n- 0,15%[^1045] pour les opérations effectuées par les entreprises commerciales au titre des ventes portant sur :\n- les produits pétroliers ;\n- le gaz ;\n- le beurre ;\n- l'huile ;\n- le sucre ;\n- la farine ;\n- l'eau ;\n- l'électricité ;\n- les médicaments[^1046].\n- 4%[^1047], pour les professions définies aux articles 89-I-12° et 91-VI-1° ci-dessus, exercées par les personnes soumises à l'impôt sur le revenu."
+  ],
+  "articles": [
+   "144"
+  ],
+  "judge": "",
+  "reason": "",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S08",
+  "index": 1,
+  "segment": "Pour les profits fonciers mentionnés dans l’article, le minimum d’imposition est de 3 % du prix de cession, ou de 3 % de la fraction qui dépasse quatre millions (4 000 000) de dirhams dans le cas indiqué.",
+  "quotes": [
+   "1° [^1052]- Les contribuables qui réalisent les opérations imposables visées à l'article 61-II ci-dessus sont tenus d'acquitter un minimum d'imposition, même en l'absence de profit, qui ne peut être inférieur à 3 % du prix de cession.\n2°- Les contribuables qui réalisent des opérations de cession d'immeuble ou partie d'immeuble visées à l'article 63-II-B ci-dessus, dont le prix de cession excède quatre millions (4 000 000) de dirhams, sont tenus d'acquitter un minimum d'imposition de 3 % au titre de la fraction du prix de cession supérieure audit montant [^1053]."
+  ],
+  "articles": [
+   "144"
+  ],
+  "judge": "",
+  "reason": "",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S09",
+  "index": 0,
+  "segment": "En règle générale, le paiement tardif entraîne une pénalité de 10 %, ainsi qu’une majoration de 5 % pour le premier mois de retard et de 0,50 % par mois ou fraction de mois supplémentaire.",
+  "quotes": [
+   "I.- Une pénalité de 10% et une majoration de 5% pour le premier mois de retard et de 0,50% par mois ou fraction de mois supplémentaire est applicable au montant :"
+  ],
+  "articles": [
+   "208"
+  ],
+  "judge": "",
+  "reason": "",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S09",
+  "index": 1,
+  "segment": "La pénalité de 10 % est ramenée à 5 % si le paiement est effectué dans un délai de retard ne dépassant pas trente jours. Elle est portée à 20 % en cas de défaut de versement ou de versement hors délai de la TVA due ou des droits retenus à la source visés par le texte.",
+  "quotes": [
+   "- ramenée à 5%, si le paiement des droits dus est effectué dans un délai de retard ne dépassant pas trente (30) jours ;",
+   "- portée à 20%, en cas de défaut de versement ou de versement hors délai du montant de la taxe sur la valeur ajoutée due ou des droits retenus à la source, visés aux articles 110, 111, 116, 117 et 156 à 160 ter[^1411] ci-dessus."
+  ],
+  "articles": [
+   "208",
+   "208"
+  ],
+  "judge": "",
+  "reason": "",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [
+    "10%",
+    "5%"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S10",
+  "index": 0,
+  "segment": "Pour les déclarations visées à l’article 184, le retard allant jusqu’à trente jours entraîne une majoration de 5 % ; au-delà de trente jours, elle est de 15 %. En cas d’imposition d’office pour défaut de dépôt, ou de déclaration incomplète ou insuffisante, la majoration est de 20 %. Le dépôt tardif d’une déclaration rectificative donnant lieu au paiement de droits complémentaires est également visé par le taux de 5 %.",
+  "quotes": [
+   "Des majorations de 5%, 15% et 20% sont applicables en matière de déclaration du résultat fiscal, des plus-values, du revenu global, des profits immobiliers[^1321], des profits de capitaux mobiliers, des revenus et profits de capitaux mobiliers de source étrangère[^1322], du chiffre d'affaires, de la taxe sur les contrats d'assurances[^1323] et des actes et conventions, dans les cas suivants[^1324] :",
+   "- 5% :\n• dans le cas de dépôt des déclarations, des actes et conventions, dans un délai ne dépassant pas trente (30) jours de retard ;\n• et dans le cas de dépôt d'une déclaration rectificative hors délai, donnant lieu au paiement de droits complémentaires ;\n- 15%, dans le cas de dépôt des déclarations, des actes et conventions, après ledit délai de trente (30) jours ;\n- 20%, dans le cas d'imposition d'office pour défaut de dépôt de déclaration, déclaration incomplète ou insuffisante."
+  ],
+  "articles": [
+   "184",
+   "184"
+  ],
+  "judge": "",
+  "reason": "",
+  "figures": {
+   "checkable": 5,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S10",
+  "index": 1,
+  "segment": "Dans ce régime, la majoration est calculée sur les montants énumérés par l’article 184 et son montant ne peut être inférieur à 500 dirhams dans les cas visés aux 1°, 2°, 3° et 5°.",
+  "quotes": [
+   "Les majorations précitées sont calculées sur le montant :\n1°- soit des droits correspondant au bénéfice, au revenu global, aux plus-values[^1325], aux profits immobiliers [^1326] ou de capitaux mobiliers, aux revenus et profits de capitaux mobiliers de source étrangère[^1327] ou au chiffre d'affaires de l'exercice comptable, soit des droits complémentaires dus[^1328];\n2°- soit de la cotisation minimale prévue à l'article 144 ci-dessus lorsqu'elle est supérieure à ces droits, ou lorsque la déclaration incomplète ou déposée hors délai fait ressortir un résultat nul ou déficitaire ;\n3°- soit de la taxe fraudée, éludée ou compromise ;\n4°- soit des droits simples exigibles ;\n5°- soit des droits théoriques correspondant aux revenus et profits exonérés.",
+   "Le montant de la majoration précitée ne peut être inférieur à :\n• cinq cents (500) dirhams dans les cas visés aux 1°, 2°, 3° et 5° ci-dessus ;"
+  ],
+  "articles": [
+   "184",
+   "184"
+  ],
+  "judge": "",
+  "reason": "",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [
+    "1",
+    "184",
+    "2",
+    "3",
+    "5",
+    "500"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S10",
+  "index": 2,
+  "segment": "Des régimes particuliers figurent dans les extraits : pour certains actes et conventions exonérés des droits d’enregistrement, la majoration est de 0,5 %, ramenée à 0,25 % lorsque le dépôt intervient dans un délai ne dépassant pas trente jours de retard. Pour la déclaration visée à l’article 277-I, le dépôt dans ce délai entraîne une amende de 500 dirhams ; en cas de défaut de dépôt ou de déclaration indiquant un montant global inférieur au coût de revient visé, une majoration de 2 % du coût de la construction est prévue pour les personnes précisées dans l’extrait.",
+  "quotes": [
+   "Une majoration de 0,5% est appliquée en cas de défaut de dépôt ou de dépôt en dehors des délais prévus à l'article 128 ci-dessus, des actes et conventions exonérés des droits d'enregistrement et se rapportant aux opérations visées à l'article 127 (I- A- 1°, 2°, 3° et B- 2° et 6°) ci-dessus.\nToutefois, la majoration de 0.5% est ramenée à 0.25% dans le cas de dépôt des actes et conventions visés ci-dessus dans un délai ne dépassant pas trente (30) jours de retard.",
+   "1°.- une amende de cinq cents (500) dirhams est appliquée dans le cas de dépôt de la déclaration précitée dans un délai ne dépassant pas trente (30) jours de retard ;\n2°.- une majoration de 2% du coût de la construction est appliquée, pour les personnes physiques et les personnes visées à l'article 274 (2°,3° et\n4°), soumis aux obligations prévues à l'article 277-I ci-dessus, dans le cas de défaut de dépôt de la déclaration précitée ou de dépôt de déclarations qui indiquent un montant global inférieur au coût de revient contenu dans le marché ou l'attestation de l'architecte visés à l'article 277-I ci-dessus."
+  ],
+  "articles": [
+   "184",
+   "279"
+  ],
+  "judge": "supported",
+  "reason": "Les taux, le délai de trente jours, l’amende de 500 dirhams, la majoration de 2 % et les personnes visées figurent dans B.",
+  "figures": {
+   "checkable": 4,
+   "missing": 0,
+   "negated_skipped": [
+    "025%",
+    "05%"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S13",
+  "index": 0,
+  "segment": "La déclaration trimestrielle doit être déposée avant le vingt (20) du premier mois de chaque trimestre. Pour une déclaration effectuée par procédé électronique, elle doit être souscrite avant l’expiration du premier mois de chaque trimestre.",
+  "quotes": [
+   "Les contribuables imposés sous le régime de la déclaration trimestrielle doivent déposer, avant le vingt (20) du premier mois de chaque trimestre, auprès du receveur de l'administration fiscale, une déclaration du chiffre d'affaires réalisé au cours du trimestre écoulé et verser, en même temps, la taxe correspondante.",
+   "Toutefois, pour les contribuables qui effectuent leur déclaration par procédé électronique prévue à l'article 155 ci-dessous, celle-ci doit être souscrite avant l'expiration du premier mois de chaque trimestre[^738]."
+  ],
+  "articles": [
+   "111",
+   "111"
+  ],
+  "judge": "supported",
+  "reason": "Les deux échéances, y compris celle de la déclaration électronique, sont expressément indiquées dans B.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S14",
+  "index": 0,
+  "segment": "En règle générale, les actes et conventions concernés doivent être présentés à l’enregistrement dans les 30 jours à compter de leur date. Pour les actes établis par les adoul, le délai de 30 jours court à compter de la réception de la déclaration des parties.",
+  "quotes": [
+   "Sont assujettis à l'enregistrement et au paiement des droits dans le délai de trente (30) jours :\nA.- A compter de leur date :\n- les actes et les conventions énumérés à l'article 127 (I- A- B et\nC) ci-dessus, sous réserve des dispositions citées au B du présent paragraphe et au II ci-après ;",
+   "B.-A compter de la date de réception de la déclaration des parties, pour ce qui concerne les actes établis par les adoul."
+  ],
+  "articles": [
+   "128",
+   "128"
+  ],
+  "judge": "supported",
+  "reason": "B indique le délai de trente jours à compter de la date et, pour les actes adoul, de la réception de la déclaration.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S14",
+  "index": 1,
+  "segment": "Certaines catégories relèvent d’un délai de trois mois : les actes de libéralité pour cause de mort, à compter du décès du testateur, et les ordonnances, jugements et arrêts, à compter de leur date.",
+  "quotes": [
+   "II.- Sont assujettis à l'enregistrement dans le délai de trois (3) mois :\n- à compter de la date du décès du testateur, pour les actes de libéralité pour cause de mort ;\n- à compter de leur date pour les ordonnances, jugements et arrêts des diverses juridictions."
+  ],
+  "articles": [
+   "128"
+  ],
+  "judge": "supported",
+  "reason": "B mentionne les deux catégories et leurs points de départ respectifs.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "S15",
+  "index": 0,
+  "segment": "En règle générale, l’administration peut réparer les insuffisances jusqu’au 31 décembre de la quatrième année suivant l’année de référence. Pour les régularisations visées au a), cette année est celle de la clôture de l’exercice concerné, celle au cours de laquelle le contribuable a acquis le revenu imposable ou celle au titre de laquelle la taxe est due.",
+  "quotes": [
+   "Les réparations ci-dessus peuvent être effectuées par l'administration jusqu'au 31 décembre de la quatrième année suivant celle :\n- de la clôture de l'exercice concerné ou celle au cours de laquelle le contribuable a acquis le revenu imposable ou au titre de laquelle la taxe est due, pour les régularisations prévues au a) ci-dessus ;"
+  ],
+  "articles": [
+   "232"
+  ],
+  "judge": "partial",
+  "reason": "B établit la règle pour les régularisations du a), mais pas la portée générale des insuffisances affirmée par A.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S15",
+  "index": 1,
+  "segment": "Le point de départ varie selon la situation : pour les retenues à la source, le délai court à partir de l’année au cours de laquelle les sommes dues devaient être versées au Trésor ; pour les droits d’enregistrement, le délai de quatre ans court à compter de la date d’enregistrement de l’acte ou de la convention.",
+  "quotes": [
+   "II.- Lorsque l'impôt est perçu par voie de retenue à la source, le droit de réparer peut s'exercer, à l'égard de la personne physique ou morale chargée d'opérer ou d'acquitter la retenue, jusqu'au 31 décembre de la quatrième année suivant celle au cours de laquelle les sommes dues devaient être versées au Trésor.",
+   "IV.- En ce qui concerne les droits d'enregistrement, le délai de prescription de quatre (4) ans court à compter de la date de l'enregistrement de l'acte ou de la convention."
+  ],
+  "articles": [
+   "232",
+   "232"
+  ],
+  "judge": "supported",
+  "reason": "B confirme les deux points de départ et le délai de quatre ans pour les droits d’enregistrement.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "S15",
+  "index": 2,
+  "segment": "Pour les insuffisances de perception, erreurs et omissions constatées dans la liquidation et l’émission des impôts, droits ou taxes, le délai est celui prévu par cet article ; il est interrompu par la mise en recouvrement du rôle, de l’état de produits ou de l’ordre de recettes.",
+  "quotes": [
+   "VII.- Les insuffisances de perception, les erreurs et omissions totales ou partielles constatées par l'administration dans la liquidation et l'émission des impôts, droits ou taxes peuvent être réparées dans le délai de prescription prévu au présent article.\nCe délai de prescription est interrompu par la mise en recouvrement du rôle, de l'état de produits ou de l'ordre de recettes."
+  ],
+  "articles": [
+   "232"
+  ],
+  "judge": "supported",
+  "reason": "B établit le délai de prescription prévu à l’article et son interruption par les mêmes actes.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "S16",
+  "index": 0,
+  "segment": "Pour une réclamation ordinaire, le délai est de six mois : en cas de paiement spontané, il court après l’expiration des délais prescrits ; en cas d’imposition par voie de rôle, état de produits ou ordre de recettes, il court à compter de la date de mise en recouvrement.",
+  "quotes": [
+   "a) en cas de paiement spontané de l'impôt, dans les six (6) mois qui suivent l'expiration des délais prescrits ;",
+   "b) en cas d'imposition par voie de rôle, état de produits ou ordre de recettes dans les six (6) mois suivant celui de la date de leur mise en recouvrement."
+  ],
+  "articles": [
+   "235",
+   "235"
+  ],
+  "judge": "supported",
+  "reason": "B précise six mois pour les deux situations et les points de départ correspondants.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "S16",
+  "index": 1,
+  "segment": "Pour une réclamation relative à des pertes de récoltes, le délai est de trente jours suivant la date du sinistre.",
+  "quotes": [
+   "Les réclamations pour pertes de récoltes doivent être présentées à l'inspecteur des impôts dont dépendent les exploitations dans les trente (30) jours suivant la date du sinistre."
+  ],
+  "articles": [
+   "238"
+  ],
+  "judge": "supported",
+  "reason": "B indique trente jours suivant la date du sinistre.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "S18",
+  "index": 0,
+  "segment": "La période d’imposition va du 1er janvier au 31 décembre, et la taxe doit normalement être payée au mois de janvier de chaque année.",
+  "quotes": [
+   "La période d'imposition s'étend du 1er janvier au 31 décembre de chaque année et la taxe doit être payée au mois de janvier de chaque année d'imposition"
+  ],
+  "articles": [
+   "261"
+  ],
+  "judge": "supported",
+  "reason": "B indique la période du 1er janvier au 31 décembre et le paiement en janvier.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S18",
+  "index": 1,
+  "segment": "Pour un véhicule mis en circulation en cours d’année, le paiement doit intervenir dans les 60 jours qui suivent la date du récépissé de dépôt du dossier pour la délivrance de la carte grise. Pour les véhicules de plus de 9 000 kilos visés au paragraphe II, des délais particuliers s’appliquent : deux versements, avant la fin février et avant la fin août ; des règles spécifiques sont prévues selon le semestre de mise en circulation.",
+  "quotes": [
+   "Toutefois, pour les véhicules mis en circulation en cours d'année, la taxe doit être payée dans les soixante (60) [^1887] jours qui suivent[^1888] la date du récépissé de dépôt du dossier pour la délivrance de la carte grise",
+   "Pour les véhicules dont le poids total en charge ou le poids total maximum en charge tracté est supérieur à 9.000 kilos, le paiement de la taxe peut être effectué en deux versements égaux à acquitter respectivement avant l'expiration du mois de février et avant l'expiration du mois d'août de chaque année",
+   "Pour les véhicules mis en circulation au cours du premier semestre de l'année, le premier versement de la taxe doit être effectué dans les trente (30) jours qui suivent la date du récépissé de dépôt du dossier pour la délivrance de la carte grise, et le deuxième versement au plus tard à la fin du mois d'août de la même année.",
+   "Pour les véhicules mis en circulation au cours du deuxième semestre de l'année, la taxe doit être acquittée dans les trente (30) jours qui suivent la date du récépissé de dépôt du dossier pour la délivrance de la carte grise."
+  ],
+  "articles": [
+   "261",
+   "261",
+   "261",
+   "261"
+  ],
+  "judge": "partial",
+  "reason": "Les délais et règles semestrielles sont cités, mais « visés au paragraphe II » manque et B dit que le paiement peut être fractionné.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S20",
+  "index": 0,
+  "segment": "Les taux de la contribution sociale de solidarité sur les bénéfices sont progressifs selon le montant du bénéfice soumis à la contribution :",
+  "quotes": [
+   "Il est institué, une contribution sociale de solidarité sur les bénéfices et les revenus mise à la charge :",
+   "La contribution précitée est calculée selon les taux proportionnels ci-après:"
+  ],
+  "articles": [
+   "267",
+   "269"
+  ],
+  "judge": "unsupported",
+  "reason": "B indique des taux « proportionnels », non des taux progressifs selon le montant du bénéfice.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "S20",
+  "index": 1,
+  "segment": "De 1 million à moins de 5 millions de dirhams : 1,5 %.",
+  "quotes": [
+   "D'un million à moins de 5 millions | 1,5%"
+  ],
+  "articles": [
+   "269"
+  ],
+  "judge": "partial",
+  "reason": "Les seuils et le taux figurent dans B, mais l’unité « dirhams » est absente.",
+  "figures": {
+   "checkable": 3,
+   "missing": 1,
+   "negated_skipped": [],
+   "missing_numbers": [
+    "1"
+   ],
+   "missing_refs": [],
+   "ok": false,
+   "verdict": "partial"
+  }
+ },
+ {
+  "qid": "S20",
+  "index": 2,
+  "segment": "De 5 millions à moins de 10 millions de dirhams : 2,5 %.",
+  "quotes": [
+   "De 5 millions à moins de 10 millions | 2,5%"
+  ],
+  "articles": [
+   "269"
+  ],
+  "judge": "partial",
+  "reason": "Les seuils et le taux figurent dans B, mais l’unité « dirhams » est absente.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S20",
+  "index": 3,
+  "segment": "De 10 millions à moins de 40 millions de dirhams : 3,5 %.",
+  "quotes": [
+   "De 10 millions à moins de 40 millions | 3,5%"
+  ],
+  "articles": [
+   "269"
+  ],
+  "judge": "partial",
+  "reason": "Les seuils et le taux figurent dans B, mais l’unité « dirhams » est absente.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S20",
+  "index": 4,
+  "segment": "À partir de 40 millions de dirhams : 5 %.",
+  "quotes": [
+   "De 40 millions et plus | 5%"
+  ],
+  "articles": [
+   "269"
+  ],
+  "judge": "partial",
+  "reason": "Le seuil et le taux figurent dans B, mais l’unité « dirhams » est absente.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S21",
+  "index": 0,
+  "segment": "Sont soumis à un droit de timbre fixe de 500 dirhams : la carte d'immatriculation dans la série W 18 et chaque renouvellement ; le procès-verbal de réception, par type, de véhicules à chenilles, de tracteurs à pneus et de machines agricoles automotrices non susceptibles de dépasser par construction la vitesse horaire de 30 kilomètres ; les passeports et chacune de leurs prorogations.",
+  "quotes": [
+   "B.- Sont soumis au droit fixe de 500 DH :\n- la carte d'immatriculation dans la série W 18 et chaque renouvellement ;\n- le procès-verbal de réception, par type, de véhicules à chenilles, de tracteurs à pneus et de machines agricoles automotrices non susceptibles de dépasser par construction la vitesse horaire de 30 kilomètres[^1846] ;\n- les passeports et chacune de leurs prorogations[^1847]."
+  ],
+  "articles": [
+   "252"
+  ],
+  "judge": "supported",
+  "reason": "Le droit fixe de 500 DH et les trois catégories citées figurent dans B.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S23",
+  "index": 0,
+  "segment": "Le logement social exonéré de TVA doit avoir une superficie couverte comprise entre 50 et 80 m², et son prix de vente ne doit pas excéder 250 000 dirhams hors TVA.",
+  "quotes": [
+   "28°- les opérations de cession de logements sociaux à usage d'habitation principale dont la superficie couverte est comprise entre cinquante (50) et quatre vingts (80) m² [^601] et le prix de vente n'excède pas deux cent cinquante mille (250.000) dirhams, hors taxe sur la valeur ajoutée."
+  ],
+  "articles": [
+   "92"
+  ],
+  "judge": "partial",
+  "reason": "Les critères de superficie et de prix figurent dans B, mais l’exonération de TVA n’est pas explicitée.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [
+    "250000",
+    "50",
+    "80"
+   ],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "S25",
+  "index": 0,
+  "segment": "Selon l’extrait, sont soumis au taux de 6 % :",
+  "quotes": [
+   "A.- Sont soumis au taux de 6% :"
+  ],
+  "articles": [
+   "133"
+  ],
+  "judge": "supported",
+  "reason": "B indique que les éléments suivants sont soumis au taux de 6 %.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S25",
+  "index": 1,
+  "segment": "Les actes et conventions prévus à l’article 127 (I-A-1-b)) ;",
+  "quotes": [
+   "1°- les actes et conventions prévus à l'article 127 (I-A-1-b))[^957] ci-dessus ;"
+  ],
+  "articles": [
+   "133"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les actes et conventions prévus à l’article 127 (I-A-1-b)).",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S25",
+  "index": 2,
+  "segment": "Les baux à rentes perpétuelles de biens immeubles, les baux dont la durée est supérieure à dix ans, ceux à vie et ceux dont la durée est illimitée, visés à l’article 127 (I-A-2°) ;",
+  "quotes": [
+   "3°- les baux à rentes perpétuelles de biens immeubles, baux dont la durée est supérieure à dix (10) ans[^959], ceux à vie et ceux dont la durée est illimitée, visés à l'article 127 (I-A-2°) ci-dessus ;"
+  ],
+  "articles": [
+   "133"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les catégories de baux et la référence à l’article 127 (I-A-2°).",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S25",
+  "index": 3,
+  "segment": "Les cessions de droit au bail ou du bénéfice d’une promesse de bail, visées à l’article 127 (I-A-3°) ;",
+  "quotes": [
+   "4°- les cessions de droit au bail ou du bénéfice d'une promesse de bail, visées à l'article 127 (I- A- 3°) ci-dessus ;"
+  ],
+  "articles": [
+   "133"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les cessions et la référence à l’article 127 (I-A-3°).",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S25",
+  "index": 4,
+  "segment": "Les retraits de réméré exercés en matière immobilière après expiration des délais prévus pour l’exercice du droit de réméré ;",
+  "quotes": [
+   "5°- les retraits de réméré exercés en matière immobilière après expiration des délais prévus pour l'exercice du droit de réméré ;"
+  ],
+  "articles": [
+   "133"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les retraits de réméré après expiration des délais d’exercice.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "S25",
+  "index": 5,
+  "segment": "Sous réserve des dispositions du B-7°, F-1° et G du paragraphe, les actes et conventions portant acquisition d’immeubles par les établissements de crédit et organismes assimilés, Bank Al Maghrib, la Caisse de dépôt et de gestion et les entreprises d’assurances et de réassurance, que ces immeubles soient destinés à usage d’habitation, commercial, professionnel ou administratif.",
+  "quotes": [
+   "7°- Sous réserve des dispositions du B-7°, F-1° et G du présent paragraphe[^961], les actes et conventions portant acquisition d'immeubles par les établissements de crédit et organismes assimilés, Bank Al Maghrib, la Caisse de dépôt et de gestion et les entreprises[^962] d'assurances et de réassurance, que ces immeubles soient destinés à usage d'habitation, commercial, professionnel ou administratif[^963]."
+  ],
+  "articles": [
+   "133"
+  ],
+  "judge": "supported",
+  "reason": "B reprend les acquisitions, les organismes concernés, les réserves et les usages des immeubles.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S25",
+  "index": 6,
+  "segment": "Les numéros 2° et 6° de cette liste sont indiqués comme abrogés dans l’extrait.",
+  "quotes": [
+   "2°- (abrogé)"
+  ],
+  "articles": [
+   "133"
+  ],
+  "judge": "partial",
+  "reason": "Le 2° est indiqué comme abrogé, mais le 6° n’apparaît pas dans l’extrait.",
+  "figures": {
+   "checkable": 2,
+   "missing": 1,
+   "negated_skipped": [],
+   "missing_numbers": [
+    "6"
+   ],
+   "missing_refs": [],
+   "ok": false,
+   "verdict": "partial"
+  }
+ },
+ {
+  "qid": "S27",
+  "index": 0,
+  "segment": "En règle générale, la société verse pendant l’exercice quatre acomptes provisionnels, chacun égal à 25 % de l’impôt dû au titre du dernier exercice clos. Elle les paie spontanément au receveur de l’administration fiscale du lieu de son siège social ou de son principal établissement au Maroc, avant l’expiration des 3e, 6e, 9e et 12e mois suivant l’ouverture de l’exercice. Chaque versement est accompagné d’un bordereau-avis daté et signé.",
+  "quotes": [
+   "L'impôt sur les sociétés donne lieu, au titre de l'exercice comptable en cours, au versement par la société de quatre (4) acomptes provisionnels dont chacun est égal à 25% du montant de l'impôt dû au titre du dernier exercice clos, appelé \"exercice de référence\".",
+   "Les versements des acomptes provisionnels visés ci-dessus sont effectués spontanément auprès du receveur de l'administration fiscale du lieu du siège social ou du principal établissement au Maroc de la société avant l'expiration des 3e, 6e, 9e et 12e mois suivant la date d'ouverture de l'exercice comptable en cours.",
+   "Chaque versement est accompagné d'un bordereau-avis conforme à l'imprimé-modèle établi par l'administration, daté et signé par la partie versante."
+  ],
+  "articles": [
+   "170",
+   "170",
+   "170"
+  ],
+  "judge": "supported",
+  "reason": "Les quatre acomptes, leur montant, échéances, lieu de paiement et bordereau sont indiqués.",
+  "figures": {
+   "checkable": 5,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S27",
+  "index": 1,
+  "segment": "Pour un exercice en cours de moins de douze mois, toute période de cet exercice égale ou inférieure à trois mois donne lieu à un acompte avant l’expiration de cette période. Le texte prévoit aussi une règle particulière pour le paiement de la cotisation minimale : un seul versement avant l’expiration du 3ème mois suivant l’ouverture de l’exercice.",
+  "quotes": [
+   "Lorsque l'exercice en cours est d'une durée inférieure à douze (12) mois, toute période dudit exercice égale ou inférieure à trois (3) mois donne lieu au versement d'un acompte avant l'expiration de ladite période.",
+   "Toutefois, le paiement du montant de la cotisation minimale prévu à l'article 144-I-D (dernier alinéa) ci-dessus doit être effectué en un seul versement avant l'expiration du 3ème mois suivant la date d'ouverture de l'exercice comptable en cours"
+  ],
+  "articles": [
+   "170",
+   "170"
+  ],
+  "judge": "supported",
+  "reason": "Les deux règles et leurs délais sont explicitement énoncés.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "S27",
+  "index": 2,
+  "segment": "La société peut se dispenser de nouveaux acomptes si elle estime que les acomptes déjà versés atteignent ou dépassent l’impôt dont elle sera finalement redevable, à condition de remettre la déclaration prévue au texte quinze jours avant l’échéance du prochain versement.",
+  "quotes": [
+   "La société qui estime que le montant d'un ou de plusieurs acomptes versés au titre d'un exercice est égal ou supérieur à l'impôt dont elle sera finalement redevable pour cet exercice, peut se dispenser d'effectuer de nouveaux versements d'acomptes en remettant à l'inspecteur des impôts du lieu de son siège social ou de son principal établissement au Maroc, quinze (15) jours avant la date d'exigibilité du prochain versement à effectuer, une déclaration datée et signée, conforme à l'imprimé-modèle établi par l'administration."
+  ],
+  "articles": [
+   "170"
+  ],
+  "judge": "supported",
+  "reason": "La dispense, sa condition et le délai de quinze jours figurent dans l’extrait.",
+  "figures": {
+   "checkable": 0,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "no_figure"
+  }
+ },
+ {
+  "qid": "T02",
+  "index": 0,
+  "segment": "Le taux de change de l’euro retenu pour 2015 est de 10,83 DH.",
+  "quotes": [
+   "Année: 2015; Devise: 1 Euro; Cours en dirhams (DH): 10,83"
+  ],
+  "articles": [],
+  "judge": "supported",
+  "reason": "L’extrait indique 2015, l’euro et le cours de 10,83 DH.",
+  "figures": {
+   "checkable": 2,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "T03",
+  "index": 0,
+  "segment": "Pour 2007, le cours indiqué pour 1 livre sterling (anglaise) est de 16,391 DH.",
+  "quotes": [
+   "Année: 2007; Devise: 1 livre sterling (anglaise); Cours en dirhams (DH): 16,391"
+  ],
+  "articles": [],
+  "judge": "supported",
+  "reason": "L’extrait indique 2007, la livre sterling anglaise et le cours de 16,391 DH.",
+  "figures": {
+   "checkable": 3,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "T07",
+  "index": 0,
+  "segment": "Le coefficient de réévaluation applicable est 46,347.",
+  "quotes": [
+   "Années: 1946; Cœfficients pour l'année 2015: 46,347"
+  ],
+  "articles": [],
+  "judge": "supported",
+  "reason": "Le coefficient 46,347 et l’année 2015 figurent dans B.",
+  "figures": {
+   "checkable": 1,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "T08",
+  "index": 0,
+  "segment": "Le coefficient de réévaluation indiqué pour un bien acquis en 1945 ou avant est de 3 % pour l’année 2025.",
+  "quotes": [
+   "Cœfficients pour l'année 2025: 3%"
+  ],
+  "articles": [],
+  "judge": "partial",
+  "reason": "B confirme 3 % pour 2025, mais ne précise pas « acquis en 1945 ou avant ».",
+  "figures": {
+   "checkable": 3,
+   "missing": 1,
+   "negated_skipped": [],
+   "missing_numbers": [
+    "1945"
+   ],
+   "missing_refs": [],
+   "ok": false,
+   "verdict": "partial"
+  }
+ },
+ {
+  "qid": "X05",
+  "index": 0,
+  "segment": "L'article 97 est abrogé. Article 8 de la loi de finances n° 70-15 pour l'année budgétaire 2016.",
+  "quotes": [
+   "Article 8 de la loi de finances n° 70-15 pour l'année budgétaire 2016"
+  ],
+  "articles": [
+   "97"
+  ],
+  "judge": "unsupported",
+  "reason": "B ne dit pas que l’article 97 est « abrogé ».",
+  "figures": {
+   "checkable": 7,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ },
+ {
+  "qid": "X07",
+  "index": 0,
+  "segment": "L'article 145 bis est abrogé. Article 6 de la loi de finances n° 100.14 pour l'année budgétaire 2015.",
+  "quotes": [
+   "Article 6 de la loi de finances n° 100.14 pour l'année budgétaire 2015"
+  ],
+  "articles": [
+   "145 bis"
+  ],
+  "judge": "unsupported",
+  "reason": "B ne dit pas que l’article 145 bis est « abrogé ».",
+  "figures": {
+   "checkable": 6,
+   "missing": 0,
+   "negated_skipped": [],
+   "missing_numbers": [],
+   "missing_refs": [],
+   "ok": true,
+   "verdict": "supported"
+  }
+ }
+]
